@@ -1,0 +1,250 @@
+// The Cerniera portfolio. Every fact here comes from the app's own repository
+// (README, AndroidManifest.xml, source). Edit this file, then run `node build.js`.
+
+const GH = 'https://github.com/cerniera-studio';
+
+// How a build is published: 'release' (GitHub Releases, APK attached) or 'actions' (Actions artifact).
+const releases = (repo) => ({ kind: 'release', url: `${GH}/${repo}/releases/latest` });
+const actions = (repo) => ({ kind: 'actions', url: `${GH}/${repo}/actions` });
+
+const OPEN_METEO = {
+  name: 'Open-Meteo',
+  url: 'https://open-meteo.com/',
+  policy: 'https://open-meteo.com/en/terms',
+};
+
+module.exports = [
+  {
+    slug: 'solco',
+    name: 'Solco',
+    repo: 'Solco',
+    kind: 'Live wallpaper',
+    line: 'A live wallpaper of grain and light, moved only by the fold, your finger and the sun.',
+    intro: 'Nothing on it moves unless something moves it. Opening the phone stirs the grain one way along rings centred on the hinge, closing it the other; the sun or moon rides a ring round the crease, low at dawn and highest at noon.',
+    features: [
+      ['Ten styles, seven finishes', 'Solco, Tronco, Marea, Duna, Polvere, Delta, Pioggia, Stagione, Sentiero and Deserto, in Visconti, Carbonio, Notte, Tabacco, Grafite, Bronzo or Verderame: a different pairing for each day.'],
+      ['The sky at your place', 'The disc is the sun by day and the moon by night, with tonight’s true phase. Pioggia draws the weather outside now as a long exposure.'],
+      ['Concentrato', 'A fast fold, read from the hinge sensor, leaves the bands emptier for a moment.'],
+      ['Sipario', 'A second wallpaper of five scenes drawn at the Fold’s own scale: unfold, and the door swings away from what was standing beside it.'],
+      ['Still at rest', 'Frames run only while grain is moving, after a fold or a touch, and once a minute for the sun.'],
+    ],
+    download: releases('Solco'),
+    permissions: [
+      ['Approximate location', 'Optional. Places the sun and moon, and fetches the weather for Pioggia. Without it, Solco uses Leeds.'],
+      ['Internet', 'Only for Pioggia’s weather.'],
+      ['Live wallpaper', 'So Solco can be set as your wallpaper.'],
+    ],
+    sent: [
+      { to: OPEN_METEO, what: 'Your latitude and longitude, rounded to two decimal places (about a kilometre), at most every 20 minutes and only while the Pioggia style is on screen.' },
+    ],
+    kept: [
+      'Your chosen style and finish.',
+      'Tronco’s daily rings (how long the phone was unfolded each day) and Delta’s week of charges.',
+      'Sentiero’s touches on the home screen: today only, raked away at midnight, and only while Sentiero is chosen.',
+      'If Fold Widgets is installed, Copertina takes two colours from the artwork of what is playing. Only the colours pass between the two apps, on the phone.',
+    ],
+  },
+  {
+    slug: 'fold-widgets',
+    name: 'Fold Widgets',
+    repo: 'fold-widgets',
+    kind: 'Cover-screen widgets',
+    line: 'Music, agenda, weather and the month for the cover screen, in glass that reads the wallpaper behind it.',
+    intro: 'Widgets drawn for each screen of the Fold. Every one resizes freely and is redrawn at its exact size, choosing between four arrangements by shape: stack, poster, wide and, when very small, a tile.',
+    features: [
+      ['Music', 'Whatever is playing, from whichever player is active: Spotify, Poweramp, any app with a media session.'],
+      ['Agenda and Month', 'Today, then the next two weeks from your calendars. The month, Monday first, busy days dotted.'],
+      ['Weather', 'Temperature, sky and the day’s range, with the coming hours on the large widget.'],
+      ['Glass finishes', 'Cristallo, Vetro, Smoked glass, Membrane, Rosso lacquer, Avorio, Carbonio and Ceramica adapt to the wallpaper behind each widget; Visconti and Paper are fixed.'],
+    ],
+    download: actions('fold-widgets'),
+    permissions: [
+      ['Notification access', 'The only way Android lets an app see other apps’ media sessions, for the Music widget. No notification content is read.'],
+      ['Calendar', 'For the Agenda and Month widgets. Read on the phone only.'],
+      ['All-files access', 'Since Android 13, the only way to read the wallpaper image, so the glass can show what is behind it. Nothing else is read.'],
+      ['Accessibility service (Live mode)', 'Optional. Notices the launcher scrolling between home-screen pages so the glass keeps matching the wallpaper behind it.'],
+      ['Location', 'Optional. “Use my location” for the weather; “Allow all the time” only if you turn on Partenza’s leave-by times.'],
+      ['Internet', 'For the weather and, if you set it up, Partenza.'],
+    ],
+    sent: [
+      { to: OPEN_METEO, what: 'The latitude and longitude of your weather place (for the forecast and air quality), and the words you type when searching for a place.' },
+      { to: { name: 'TomTom', url: 'https://www.tomtom.com/', policy: 'https://www.tomtom.com/privacy/' }, what: 'Only if you add your own TomTom key for Partenza: where a drive starts and where it is going, to work out when to leave. The key stays on the phone.' },
+    ],
+    kept: [
+      'Your widget settings, finishes and places.',
+      'A wallpaper image you choose yourself for the glass, if you choose one.',
+    ],
+  },
+  {
+    slug: 'nastro',
+    name: 'Nastro',
+    repo: 'Nastro',
+    kind: 'Music player',
+    line: 'A cassette Walkman for the music on your phone. The fold is the door.',
+    intro: 'Folded, the cover screen is the Walkman’s face: the tape behind smoked acrylic, a tape counter, four round keys. Unfolding swings that face open on the crease, with your tapes kept on the inside of the door. Folding shuts it with a clunk.',
+    features: [
+      ['Every album on tape', 'Each album is dubbed onto the shortest cassette that holds it, C60, C90 or C120, split into sides at the track nearest half way, its label written by hand.'],
+      ['Tape physics', 'Tape runs at 4.76 cm/s, the nearly empty hub spins fastest, and the counter counts turns of the take-up reel. Spin a reel with your finger to wind it.'],
+      ['Mixtapes', 'Name a blank, choose a shell and put songs on in your own order.'],
+      ['Where you left it', 'Position and side are kept for every tape. Opening the door stops the tape; shutting it plays.'],
+    ],
+    download: actions('Nastro'),
+    permissions: [
+      ['Music and audio', 'To find the albums on your phone and play them.'],
+      ['Notifications', 'So the tape carries on with the screen off, with lock-screen and headset controls.'],
+      ['Media playback in the background', 'The same: playing on while the screen is off.'],
+    ],
+    sent: [],
+    kept: [
+      'Each tape’s position and side, your mixtapes, and the switches you set.',
+    ],
+  },
+  {
+    slug: 'sveglia',
+    name: 'Sveglia',
+    repo: 'sveglia',
+    kind: 'Alarm clock',
+    line: 'An alarm that wakes you with a dawn, and stops when you fold the phone.',
+    intro: 'Up to thirty minutes before the alarm, the wake screen rises like a sunrise: the sky warms from the horizon and the sun climbs out of the hinge. The sound starts at the alarm’s time, almost inaudible, and swells over a minute.',
+    features: [
+      ['Dawn first, sound second', 'Light before sound, with a soft vibration after thirty seconds.'],
+      ['Fold to stop', 'Folding or unfolding the phone stops the alarm. A tap anywhere snoozes for nine minutes.'],
+      ['Your morning', 'The wake screen can show the weather and your first event of the day.'],
+      ['Bedside clock', 'The time over the night sky, dimmed to the room and drifting a few pixels each minute against burn-in. Also Android’s screen saver while charging.'],
+    ],
+    download: releases('sveglia'),
+    permissions: [
+      ['Alarms and full-screen alerts', 'To ring on time and show the wake screen over the lock screen.'],
+      ['Calendar', 'Optional. Shows your first event on the wake screen.'],
+      ['Approximate location and internet', 'Optional. The morning’s weather on the wake screen.'],
+      ['Notifications, display over other apps', 'For the alarm itself and the dawn that comes before it.'],
+    ],
+    sent: [
+      { to: OPEN_METEO, what: 'Your approximate latitude and longitude, for the morning’s weather.' },
+    ],
+    kept: [
+      'Your alarms and settings. They survive restarts and clock changes.',
+    ],
+  },
+  {
+    slug: 'cielo',
+    name: 'Cielo',
+    repo: 'Cielo',
+    kind: 'Weather',
+    line: 'The week’s weather, drawn as a sky.',
+    intro: 'The temperature, then the one thing worth knowing about the next twelve hours. The screen has one light, and the sky sets every property of it: it sits where the sun is, dims under cloud, cools in rain, and is a faint ember at night.',
+    features: [
+      ['The day as one line', 'Slide a finger along the temperature curve and the screen travels to that hour. Rain is a bead per hour, as full as its chance.'],
+      ['The week', 'Seven days on one scale. Tap a day and the curve flows into its hours.'],
+      ['Now', 'Wind, sun and feels-like always; rain, UV, air quality and visibility only on days they matter.'],
+      ['The fold', 'Unfolding, the page re-forms in two columns that come out of the crease, nearest first.'],
+    ],
+    download: actions('Cielo'),
+    permissions: [
+      ['Approximate location', 'Optional. “Use my location” for the forecast. You can search for places instead.'],
+      ['Internet', 'For the forecast.'],
+    ],
+    sent: [
+      { to: OPEN_METEO, what: 'The latitude and longitude of each of your places (for the forecast and air quality), and the words you type when searching for a place.' },
+    ],
+    kept: [
+      'Your places, and recent forecasts kept as a cache.',
+    ],
+  },
+  {
+    slug: 'fold-motion',
+    name: 'Fold Motion',
+    repo: 'fold-motion',
+    kind: 'Fold transitions',
+    line: 'A membrane that parts at the crease each time the phone opens.',
+    intro: 'A transition drawn over the screen as the Fold opens and closes. It learns your closing speed and fits itself inside it, measures its own frame timing, and restarts itself if the phone stops it.',
+    features: [
+      ['Membrana', 'One membrane parts on two hanging curves from the hinge, thins where it is stretched, and snaps taut; closing, it seals into a last point of light.'],
+      ['Visconti, Giulietta, Fanale', 'A lacquer arch, a pair of rear lamps, a car locking: three more ways to open and close.'],
+      ['Concentrato', 'Every style reads how fast you folded and keeps less detail the faster you go; the movement itself always stays.'],
+    ],
+    download: releases('fold-motion'),
+    permissions: [
+      ['Display over other apps', 'To draw the transition over whatever is on screen.'],
+      ['Notifications and a foreground service', 'A silent notification shows the animation is running, so Android keeps it alive.'],
+      ['Ignore battery optimisation, start at boot', 'So the transition is still there after a restart or a long sleep.'],
+    ],
+    sent: [],
+    kept: [
+      'Your style and settings, and the closing speed it has learned.',
+    ],
+  },
+  {
+    slug: 'nodo',
+    name: 'Nodo',
+    repo: 'nodo',
+    kind: 'Reminders',
+    line: 'Reminders as knots on one thread. The crease is now.',
+    intro: 'What’s done lies on one side of the crease, what’s to come on the other. An overdue knot gathers against the crease in rosso until it is done or moved.',
+    features: [
+      ['Tie a knot', 'Pull the loose end and type what to remember. A time in the words (“Friday 9”, “in 20 min”) moves the knot there.'],
+      ['Drag to move, cross to finish', 'Drag a knot along the thread to move it, or across the crease to mark it done.'],
+      ['Stretch the thread', 'Spread today out, or squeeze next week in.'],
+      ['When I’m home', 'A knot can wait until the phone joins your home Wi-Fi.'],
+    ],
+    download: releases('nodo'),
+    permissions: [
+      ['Notifications and exact alarms', 'So a knot falls due on time.'],
+      ['Location, “Allow all the time”', 'Optional. Android hides Wi-Fi names unless an app has location. Nodo only reads the network’s name when Wi-Fi connects, to tell whether you are home. No location is recorded.'],
+      ['All-files access', 'Optional. Lets the widget’s glass finish show the wallpaper behind it.'],
+    ],
+    sent: [],
+    kept: [
+      'Your knots, and the name of the Wi-Fi you set as home.',
+    ],
+  },
+  {
+    slug: 'riserva',
+    name: 'Riserva',
+    repo: 'Riserva',
+    kind: 'Battery gauge',
+    line: 'A fuel gauge for the two screens, with a reserve lamp that says when to stay folded.',
+    intro: 'One UI gives a single “time left”. It doesn’t know that an hour unfolded costs far more than an hour on the cover. Riserva learns both rates from how this phone is actually used.',
+    features: [
+      ['Two figures, one tank', 'Hours of battery left on the main screen and on the cover.'],
+      ['Reserve lamp', 'Lights rosso when the main screen has less than one, two or three hours left, with Power saving one tap away.'],
+      ['Today', 'The charge from midnight, each stretch in the colour of the screen that spent it.'],
+      ['Widget', 'The gauge at the widget’s own size.'],
+    ],
+    download: releases('Riserva'),
+    permissions: [
+      ['Notifications', 'For the reserve lamp’s quiet notification.'],
+    ],
+    sent: [],
+    kept: [
+      'Battery readings (which screen was on, the charge, the current) from Fold Taskbar, for two weeks, in Riserva’s own files.',
+    ],
+    notes: 'Riserva’s readings come from Fold Taskbar, which can be switched off in Fold Taskbar’s settings.',
+  },
+  {
+    slug: 'fold-taskbar',
+    name: 'Fold Taskbar',
+    repo: 'fold-taskbar',
+    kind: 'Taskbar',
+    line: 'A taskbar that works with any launcher, and rests as a single line of trim.',
+    intro: 'One UI switches its own taskbar off when another launcher is the default. Fold Taskbar replaces it on the main screen, home screen included, and vanishes the instant the phone starts to fold.',
+    features: [
+      ['Pinned and recent apps', 'Pinned on the left, recent on the right, an all-apps grid in between. Hold an app for split screen, a pop-up, or to pin it.'],
+      ['True split screen', 'Drag any app out of the bar and One UI’s own drop zones, picker and divider take over. Save two apps as a pair.'],
+      ['Trim', 'The bar rests as a fine line of trim; the first touch wakes it, icons rising from your finger.'],
+      ['Spia', 'A car’s tell-tale lamps in the trim: one per person you name, work, deliveries and the Cerniera apps, lit until dealt with.'],
+    ],
+    download: actions('fold-taskbar'),
+    permissions: [
+      ['Accessibility service', 'The only way an ordinary app can draw over every app, know which app is on screen and ask for split screen. It listens for window changes only and does not read text or content inside apps.'],
+      ['Notification access', 'Optional. For now playing and Spia’s lamps, worked out in memory from the notifications showing. Nothing is kept or sent.'],
+      ['Calendar', 'Optional. For cues from your calendar in the bar.'],
+      ['Quick Settings tile', 'Shows whether the bar is running, and brings it back with a tap.'],
+    ],
+    sent: [],
+    kept: [
+      'Your pinned apps, pairs, and the bar’s settings.',
+      'If Riserva is installed, battery readings handed straight to Riserva on the phone. Switch this off in Settings.',
+    ],
+  },
+];
