@@ -377,3 +377,5 @@ body.page { min-height: 100vh; display: flex; flex-direction: column; }
   .preview.is-tall .preview-glass { width: 160px; }
   .preview.is-wide .preview-glass { width: 300px; }
 }
+.preview.is-bare .preview-glass { width: 240px; border: none; background: none; box-shadow: none; border-radius: 22px; }
+@media (max-width: 759px) { .preview.is-bare .preview-glass { width: 190px; } }

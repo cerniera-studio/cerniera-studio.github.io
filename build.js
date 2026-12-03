@@ -195,12 +195,12 @@ function previewStrip(a) {
   <section class="previews" aria-labelledby="previews-title">
     <h2 class="eyebrow" id="previews-title">On the screen</h2>
     <ul class="preview-row">
-${p.shots.map((s) => `      <li><figure class="preview ${s.w > s.h ? 'is-wide' : 'is-tall'}">
+${p.shots.map((s) => `      <li><figure class="preview ${s.bare ? 'is-bare' : s.w > s.h ? 'is-wide' : 'is-tall'}">
         <a href="../${esc(s.src)}" class="preview-glass"><img src="../${esc(s.src)}" width="${s.w}" height="${s.h}" loading="lazy" alt="${esc(a.name)}: ${esc(s.label)}"></a>
         <figcaption class="caps">${esc(s.label)}</figcaption>
       </figure></li>`).join('\n')}
     </ul>
-    <p class="fine">From the emulator's run of build ${p.build}, the newest on main.</p>
+    <p class="fine">From the emulator's test runs${p.build ? ` (build ${p.build} on main)` : ''}.</p>
   </section>
 `;
 }
@@ -365,7 +365,7 @@ ${siteFooter('')}
 // of the app in its four shapes are preferred, and test pictures (settings, touches, logs) left out.
 const PREVIEWS_FILE = path.join(__dirname, 'content', 'previews.json');
 const PLAN_FILE = path.join(__dirname, 'content', 'previews-plan.json');
-const SHAPES = [['cover-turned', 'Cover screen, turned'], ['main-turned', 'Main screen, turned'], ['cover', 'Cover screen'], ['main', 'Main screen'], ['unfolded', 'Main screen'], ['folded', 'Cover screen']];
+const SHAPES = [['cover-turned', 'Cover screen, turned'], ['cover-landscape', 'Cover screen, turned'], ['main-turned', 'Main screen, turned'], ['main-landscape', 'Main screen, turned'], ['cover', 'Cover screen'], ['main', 'Main screen'], ['unfolded', 'Main screen'], ['folded', 'Cover screen']];
 function previewLabel(name) {
   const n = name.toLowerCase();
   for (const [k, words] of SHAPES) if (n.includes(k)) return words;
@@ -373,21 +373,24 @@ function previewLabel(name) {
 }
 function choosePreviews(a, b) {
   const shots = (b && b.shots) || [];
-  if (a.previews) return a.previews.map((n) => shots.find((s) => s.name === n)).filter(Boolean);
-  const bad = /(settings|touch|scroll|after|before|test|log|crash|debug|preview-touch|diag|access|perm)/i;
+  if (a.previews) {
+    return a.previews.map((p) => {
+      if (p.from === 'branch') return { name: `${p.branch}:${p.path}`, url: `https://raw.githubusercontent.com/${ORG}/${a.repo}/${p.branch}/${p.path}`, label: p.label, bare: !!p.bare };
+      const s = shots.find((x) => x.name === p.path);
+      return s ? { ...s, label: p.label, bare: !!p.bare } : null;
+    }).filter(Boolean);
+  }
+  const bad = /(settings|touch|scroll|after|before|test|log|crash|debug|diag|access|perm|matrix)/i;
   const score = (n) => (/cover|main|fold|shape/i.test(n) ? 3 : 0) + (/shape/i.test(n) ? 1 : 0) - (bad.test(n) ? 10 : 0);
-  const order = ['cover', 'main', 'cover-turned', 'main-turned'];
-  const rank = (n) => { const l = n.toLowerCase(); const i = order.findIndex((k) => l.includes(k) && !(k.length < 6 && l.includes(k + '-turned'))); return i < 0 ? 9 : i; };
   return shots.filter((s) => score(s.name) > 0)
-    .sort((x, y) => (score(y.name) - score(x.name)) || (rank(x.name) - rank(y.name)) || x.name.localeCompare(y.name))
-    .slice(0, 4)
-    .sort((x, y) => rank(x.name) - rank(y.name));
+    .sort((x, y) => (score(y.name) - score(x.name)) || x.name.length - y.name.length)
+    .slice(0, 3).map((s) => ({ ...s, label: previewLabel(s.name) }));
 }
 function writePlan() {
   const plan = {};
   apps.forEach((a) => {
     const b = builds[a.slug];
-    plan[a.slug] = { build: b ? b.number : null, shots: choosePreviews(a, b).map((s) => ({ ...s, label: previewLabel(s.name) })) };
+    plan[a.slug] = { build: b ? b.number : null, shots: choosePreviews(a, b) };
   });
   fs.writeFileSync(PLAN_FILE, JSON.stringify(plan, null, 2) + '\n');
 }
