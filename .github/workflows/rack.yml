@@ -6,6 +6,11 @@ on:
   schedule:
     - cron: '17 * * * *'        # hourly
   workflow_dispatch:
+    inputs:
+      force:
+        description: Remake every app's previews now
+        type: boolean
+        default: false
   repository_dispatch:
     types: [app-released]       # an app's build can ask for an immediate refresh
   push:
@@ -31,6 +36,13 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node build.js --fetch
+      - name: Make the previews
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          pip install --quiet pillow
+          python3 tools/previews.py ${{ github.event.inputs.force == 'true' && '--force' || '' }}
+          node build.js
       - name: Commit if anything changed
         run: |
           if git diff --quiet; then echo "Nothing new."; exit 0; fi

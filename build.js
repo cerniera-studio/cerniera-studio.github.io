@@ -103,7 +103,7 @@ function home() {
 
 <header class="topbar">
   <span class="caps">${esc(SITE.studio)}</span>
-  <button class="fold-toggle caps" id="toggle" type="button" aria-controls="device" aria-expanded="false">Open</button>
+  <button class="fold-toggle caps" id="toggle" type="button" aria-controls="device" aria-expanded="false">Unfold</button>
 </header>
 
 <main class="device" id="device" data-state="closed">
@@ -124,11 +124,14 @@ function home() {
       <span class="eyebrow">Studio · ${esc(SITE.place)}</span>
       <h1 class="display cover-title" id="studio-title">Cerniera</h1>
     </div>
-    <div class="stack-18">
+    <div class="stack-18 cover-foot">
       <div class="rule" aria-hidden="true"></div>
       <p class="lede">${esc(lede)}</p>
-      <button class="open-cue" id="openCue" type="button" aria-controls="device"><span>Open</span><span class="open-hinge" aria-hidden="true"></span></button>
     </div>
+    <button class="unfold" id="openCue" type="button" aria-controls="device" aria-label="Unfold: open the studio">
+      <span class="unfold-words" aria-hidden="true"><span class="unfold-word"><span class="unfold-arrow">←</span> Unfold</span><span class="unfold-hint unfold-touch">swipe left</span><span class="unfold-hint unfold-pointer">drag left</span></span>
+      <span class="unfold-grip" aria-hidden="true"></span>
+    </button>
   </section>
 
   <div class="screen inner" id="inner">
@@ -185,6 +188,23 @@ function downloadBlock(a) {
     <p class="soon"><span class="lamp" aria-hidden="true"></span>Google Play: coming soon</p>`;
 }
 
+function previewStrip(a) {
+  const p = previews[a.slug];
+  if (!p || !p.shots || !p.shots.length) return '';
+  return `
+  <section class="previews" aria-labelledby="previews-title">
+    <h2 class="eyebrow" id="previews-title">On the screen</h2>
+    <ul class="preview-row">
+${p.shots.map((s) => `      <li><figure class="preview ${s.w > s.h ? 'is-wide' : 'is-tall'}">
+        <a href="../${esc(s.src)}" class="preview-glass"><img src="../${esc(s.src)}" width="${s.w}" height="${s.h}" loading="lazy" alt="${esc(a.name)}: ${esc(s.label)}"></a>
+        <figcaption class="caps">${esc(s.label)}</figcaption>
+      </figure></li>`).join('\n')}
+    </ul>
+    <p class="fine">From the emulator's run of build ${p.build}, the newest on main.</p>
+  </section>
+`;
+}
+
 function appPage(a, i) {
   const prev = apps[(i - 1 + count) % count];
   const next = apps[(i + 1) % count];
@@ -203,7 +223,7 @@ function appPage(a, i) {
     <div class="rule" aria-hidden="true"></div>
     <p class="app-intro">${esc(a.intro)}</p>
   </section>
-
+${previewStrip(a)}
   <div class="spread">
     <section class="spread-left" aria-labelledby="features">
       <h2 class="eyebrow" id="features">On the fold</h2>
@@ -339,6 +359,40 @@ ${siteFooter('')}
 `;
 }
 
+/* ------------------------------------------------------------------ previews */
+// Each app page shows a few screens from the emulator's pictures of its newest build on main.
+// An app can name its own in content/apps.js (previews: ['shot-….png', …]); otherwise the screens
+// of the app in its four shapes are preferred, and test pictures (settings, touches, logs) left out.
+const PREVIEWS_FILE = path.join(__dirname, 'content', 'previews.json');
+const PLAN_FILE = path.join(__dirname, 'content', 'previews-plan.json');
+const SHAPES = [['cover-turned', 'Cover screen, turned'], ['main-turned', 'Main screen, turned'], ['cover', 'Cover screen'], ['main', 'Main screen'], ['unfolded', 'Main screen'], ['folded', 'Cover screen']];
+function previewLabel(name) {
+  const n = name.toLowerCase();
+  for (const [k, words] of SHAPES) if (n.includes(k)) return words;
+  return name.replace(/^shot-/, '').replace(/\.png$/i, '').replace(/[-_]+/g, ' ').replace(/^./, (c) => c.toUpperCase());
+}
+function choosePreviews(a, b) {
+  const shots = (b && b.shots) || [];
+  if (a.previews) return a.previews.map((n) => shots.find((s) => s.name === n)).filter(Boolean);
+  const bad = /(settings|touch|scroll|after|before|test|log|crash|debug|preview-touch|diag|access|perm)/i;
+  const score = (n) => (/cover|main|fold|shape/i.test(n) ? 3 : 0) + (/shape/i.test(n) ? 1 : 0) - (bad.test(n) ? 10 : 0);
+  const order = ['cover', 'main', 'cover-turned', 'main-turned'];
+  const rank = (n) => { const l = n.toLowerCase(); const i = order.findIndex((k) => l.includes(k) && !(k.length < 6 && l.includes(k + '-turned'))); return i < 0 ? 9 : i; };
+  return shots.filter((s) => score(s.name) > 0)
+    .sort((x, y) => (score(y.name) - score(x.name)) || (rank(x.name) - rank(y.name)) || x.name.localeCompare(y.name))
+    .slice(0, 4)
+    .sort((x, y) => rank(x.name) - rank(y.name));
+}
+function writePlan() {
+  const plan = {};
+  apps.forEach((a) => {
+    const b = builds[a.slug];
+    plan[a.slug] = { build: b ? b.number : null, shots: choosePreviews(a, b).map((s) => ({ ...s, label: previewLabel(s.name) })) };
+  });
+  fs.writeFileSync(PLAN_FILE, JSON.stringify(plan, null, 2) + '\n');
+}
+let previews = {};
+
 /* ------------------------------------------------------------------ builds */
 // The newest release on main for each app: a release, not a pre-release (branch builds are
 // pre-releases, and only main is the build). Same source Officina reads.
@@ -360,6 +414,8 @@ async function fetchBuilds() {
         published: r.published_at,
         page: r.html_url,
         apk: apk ? apk.browser_download_url : null,
+        // The emulator's pictures from that build: the previews are chosen from these
+        shots: (r.assets || []).filter((x) => /\.png$/i.test(x.name)).map((x) => ({ name: x.name, url: x.browser_download_url })),
       };
       console.log(`  ${a.repo}: ${r.tag_name}${apk ? '' : ' (no APK attached)'}`);
     } catch (e) {
@@ -391,9 +447,11 @@ function appsJson() {
   if (process.argv.includes('--fetch')) {
     console.log('reading the newest releases');
     builds = await fetchBuilds();
+    writePlan();
   } else if (fs.existsSync(BUILDS_FILE)) {
     builds = JSON.parse(fs.readFileSync(BUILDS_FILE, 'utf8'));
   }
+  if (fs.existsSync(PREVIEWS_FILE)) previews = JSON.parse(fs.readFileSync(PREVIEWS_FILE, 'utf8'));
   write('index.html', home());
   apps.forEach((a, i) => write(`apps/${a.slug}.html`, appPage(a, i)));
   apps.forEach((a) => write(`privacy/${a.slug}.html`, privacyPage(a)));

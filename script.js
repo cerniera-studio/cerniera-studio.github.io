@@ -28,6 +28,7 @@
   const clamp = (v) => Math.min(1, Math.max(0, v));
   const seg = (t, a, b) => clamp((t - a) / (b - a));
   const ease = (t) => t * t * (3 - 2 * t);
+  const unease = (y) => { let lo = 0, hi = 1; for (let i = 0; i < 20; i++) { const m = (lo + hi) / 2; if (ease(m) < y) lo = m; else hi = m; } return (lo + hi) / 2; };
   const EASE = 'cubic-bezier(.2, 0, 0, 1)';            // the Kit's ease
 
   // The screen is itself a cover screen when it is narrow (a phone, the Fold folded) or short
@@ -41,7 +42,7 @@
     state = s;
     device.dataset.state = s;
     const open = s === 'open';
-    toggle.textContent = open ? 'Close' : 'Open';
+    toggle.textContent = open ? 'Fold' : 'Unfold';
     toggle.setAttribute('aria-expanded', String(open));
   }
 
@@ -122,6 +123,47 @@
     inner.style.visibility = '';
   }
 
+  /* ---------- turning: one path for a tap, a drag and closing ---------- */
+  let turn = null;   // the turn under way: its measures, and where it has got to (t)
+
+  // The cover leaves the page and becomes the turning leaf.
+  function prepare(forward) {
+    const wide = !coverScreen();
+    const { C, T, pad } = measure();
+    dressCover(pad);
+    setState('moving');
+    if (!wide) inner.style.visibility = 'visible';
+    turn = { C, T, wide, t: forward ? 0 : 1 };
+    drawBook(turn.t, C, T, wide);
+  }
+
+  // Carry the turn on from wherever it is to `to` (1 open, 0 closed), then land.
+  function settle(to) {
+    const { C, T, wide } = turn;
+    const from = turn.t;
+    const duration = (wide ? 1500 : 1300) * Math.max(0.25, Math.abs(to - from));
+    const start = performance.now();
+    const frame = (now) => {
+      const k = clamp((now - start) / duration);
+      turn.t = from + (to - from) * (1 - (1 - k) * (1 - k));   // eases out: it keeps the hand's speed, then slows
+      drawBook(turn.t, C, T, wide);
+      if (k < 1) { requestAnimationFrame(frame); return; }
+      land(to === 1, from);
+    };
+    requestAnimationFrame(frame);
+  }
+
+  function land(opened, from) {
+    const wide = turn.wide;
+    turn = null;
+    resetLeaves();
+    setState(opened ? 'open' : 'closed');
+    const arriving = opened ? inner : cover;
+    // On a cover screen the page was already showing beneath the cover; elsewhere it fades in
+    if (wide || !opened || from === 1) arriving.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 280, easing: EASE });
+    done(opened);
+  }
+
   function run(forward) {
     if (busy) return;
     const target = forward ? 'open' : 'closed';
@@ -135,38 +177,15 @@
       done(forward);
       return;
     }
-
-    const wide = !coverScreen();
-    const { C, T, pad } = measure();
-    const duration = wide ? 1500 : 1300;
-
-    const begin = () => {
-      dressCover(pad);
-      setState('moving');
-      if (!wide) inner.style.visibility = 'visible';
-      const start = performance.now();
-      const frame = (now) => {
-        const k = clamp((now - start) / duration);
-        drawBook(forward ? k : 1 - k, C, T, wide);
-        if (k < 1) { requestAnimationFrame(frame); return; }
-        resetLeaves();
-        setState(target);
-        const arriving = forward ? inner : cover;
-        if (wide || !forward) arriving.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 280, easing: EASE });
-        done(forward);
-      };
-      drawBook(forward ? 0 : 1, C, T, wide);
-      requestAnimationFrame(frame);
-    };
-
-    if (forward) { begin(); return; }
+    if (forward) { prepare(true); settle(1); return; }
     // Closing: the main screen's content falls away first, quickly (Concentrato)
     const fade = inner.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160, easing: EASE, fill: 'forwards' });
-    fade.onfinish = () => { begin(); fade.cancel(); };
+    fade.onfinish = () => { prepare(false); fade.cancel(); settle(0); };
   }
 
   function done(forward) {
     busy = false;
+    window.scrollTo(0, 0);
     history.replaceState(null, '', forward ? '#apps' : location.pathname);
     if (forward) {
       const first = inner.querySelector('.eyebrow');
@@ -180,18 +199,60 @@
   const close = () => run(false);
 
   toggle.addEventListener('click', () => (state === 'open' ? close() : open()));
-  openCue.addEventListener('click', open);
+  openCue.addEventListener('click', () => { if (!dragged) open(); });
 
-  // Reaching to scroll the cover opens it.
-  window.addEventListener('wheel', (e) => { if (state === 'closed' && e.deltaY > 6) open(); }, { passive: true });
-  let touchY = null;
-  window.addEventListener('touchstart', (e) => { touchY = e.touches[0].clientY; }, { passive: true });
-  window.addEventListener('touchmove', (e) => {
-    if (state === 'closed' && touchY !== null && touchY - e.touches[0].clientY > 36) { touchY = null; open(); }
-  }, { passive: true });
+  /* ---------- the hand: pull the cover's free edge to the left, as on the phone ---------- */
+  // The cover turns on its left edge, so it opens the way the Fold does: from the right-hand edge,
+  // drawn leftwards. The turn follows the finger; let go past a third and it carries on open,
+  // short of that and it settles back shut.
+  let drag = null, dragged = false;
+  cover.addEventListener('pointerdown', (e) => {
+    if (state !== 'closed' || busy || reduce.matches || (e.pointerType === 'mouse' && e.button !== 0)) return;
+    // A mouse would otherwise start selecting or dragging what's under it, which cancels the turn
+    if (e.pointerType === 'mouse') e.preventDefault();
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY, on: false, last: [{ x: e.clientX, at: e.timeStamp }] };
+    dragged = false;
+  });
+  // Once the turn starts the cover itself is hidden (the leaf is drawn instead), so the hand is
+  // followed on the window.
+  window.addEventListener('pointermove', (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const dx = drag.x - e.clientX, dy = e.clientY - drag.y;
+    if (!drag.on) {
+      if (Math.abs(dy) > 12 && Math.abs(dy) > Math.abs(dx)) { drag = null; return; }   // a scroll, not a turn
+      if (dx < 8) return;
+      drag.on = true; dragged = true; busy = true;
+      window.scrollTo(0, 0);
+      prepare(true);
+    }
+    // The cover's free edge stays under the finger: from where the finger is against the spine,
+    // the angle the cover must be at; past the spine it carries on over.
+    const rel = (e.clientX - turn.C.x) / Math.max(40, drag.x - turn.C.x);
+    const turned = rel >= 0 ? Math.acos(Math.min(1, rel)) / Math.PI : 0.5 + Math.min(0.5, -rel * 0.5);
+    const reach = turn.wide ? 0.72 : 1;            // on wide screens the drag turns the cover; letting go settles the book
+    turn.t = unease(turned) * reach;
+    drawBook(turn.t, turn.C, turn.T, turn.wide);
+    drag.last.push({ x: e.clientX, at: e.timeStamp });
+    if (drag.last.length > 6) drag.last.shift();
+  });
+  const release = (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const was = drag; drag = null;
+    if (!was.on) return;
+    const a = was.last[0], b = was.last[was.last.length - 1];
+    const v = b.at - a.at >= 30 ? (a.x - b.x) / (b.at - a.at) : 0;     // px per ms, leftwards
+    const reach = turn.wide ? 0.72 : 1;
+    settle(turn.t > reach * 0.25 || v > 0.45 ? 1 : 0);
+    setTimeout(() => { dragged = false; }, 0);
+  };
+  window.addEventListener('pointerup', release);
+  window.addEventListener('pointercancel', release);
+
+  // A trackpad's sideways swipe, and the left arrow key, turn it too.
+  window.addEventListener('wheel', (e) => { if (state === 'closed' && e.deltaX > 30 && Math.abs(e.deltaX) > Math.abs(e.deltaY)) open(); }, { passive: true });
   window.addEventListener('keydown', (e) => {
-    if (state !== 'closed' || e.target.closest('button, a, input')) return;
-    if (['ArrowDown', 'PageDown', ' ', 'Spacebar'].includes(e.key)) { e.preventDefault(); open(); }
+    if (state !== 'closed' || e.target.closest('input')) return;
+    if (e.key === 'ArrowLeft') { e.preventDefault(); open(); }
   });
 
   // Unfolding the phone itself: the screen goes from cover-narrow to main-wide. Open the book.

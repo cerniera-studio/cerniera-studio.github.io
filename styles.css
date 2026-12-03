@@ -330,3 +330,50 @@ body.page { min-height: 100vh; display: flex; flex-direction: column; }
 @media (max-height: 520px) and (min-width: 601px) {
   .face-front { flex-direction: row; align-items: flex-end; gap: 32px; }
 }
+
+/* The handle: halfway down the cover's free, right-hand edge, where a hand opens the Fold.
+   Pull it left and the cover turns on its spine. */
+.cover { touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.unfold {
+  appearance: none; background: none; border: none; font: inherit; cursor: grab;
+  position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+  min-height: 96px; min-width: 64px; padding: 8px 10px 8px 16px;
+  display: flex; align-items: center; gap: 14px; color: var(--brass);
+}
+.unfold:active { cursor: grabbing; }
+.unfold:focus-visible { outline: 1px solid var(--brass); outline-offset: 2px; border-radius: 8px; }
+.unfold-words { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.unfold-word { font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--brass); white-space: nowrap; }
+.unfold-arrow { display: inline-block; letter-spacing: 0; margin-right: 4px; animation: nudge 3.2s cubic-bezier(.2, 0, 0, 1) 1.2s infinite; }
+.unfold-hint { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(246, 241, 230, 0.6); white-space: nowrap; }
+.unfold-pointer { display: none; }
+@media (hover: hover) and (pointer: fine) { .unfold-pointer { display: inline; } .unfold-touch { display: none; } }
+.unfold-grip {
+  width: 4px; height: 64px; border-radius: 2px;
+  background: linear-gradient(180deg, rgba(217, 187, 134, 0.25), rgba(217, 187, 134, 0.95) 50%, rgba(217, 187, 134, 0.25));
+  box-shadow: 0 0 14px 1px rgba(217, 187, 134, 0.35);
+}
+.unfold:hover .unfold-word { color: var(--paper); }
+/* Kept clear of the phone's own edge, where Android's back gesture lives */
+@media (max-width: 600px), (max-height: 520px) { .unfold { right: 18px; } }
+@keyframes nudge { 0%, 70%, 100% { transform: translateX(0); } 80% { transform: translateX(-6px); } 90% { transform: translateX(0); } }
+@media (prefers-reduced-motion: reduce) { .unfold-arrow { animation: none; } }
+[tabindex="-1"]:focus { outline: none; }
+
+/* Previews: the app on the screen, from the emulator's run of the newest build */
+.previews { margin-top: 64px; display: flex; flex-direction: column; gap: 18px; }
+.preview-row { margin: 0; padding: 4px 2px 12px; list-style: none; display: flex; gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; align-items: flex-end; }
+.preview { margin: 0; display: flex; flex-direction: column; gap: 12px; scroll-snap-align: start; }
+.preview-glass {
+  display: block; overflow: hidden; border-radius: 12px; background: #030504;
+  border: 4px solid #030504; box-shadow: 0 0 0 1px rgba(246, 241, 230, 0.16), 0 24px 48px rgba(0, 0, 0, 0.45);
+}
+.preview-glass img { display: block; width: 100%; height: auto; }
+.preview.is-tall .preview-glass { width: 200px; }
+.preview.is-wide .preview-glass { width: 420px; }
+.preview-glass:focus-visible { outline: 1px solid var(--brass); outline-offset: 4px; }
+@media (max-width: 759px) {
+  .previews { margin-top: 48px; }
+  .preview.is-tall .preview-glass { width: 160px; }
+  .preview.is-wide .preview-glass { width: 300px; }
+}

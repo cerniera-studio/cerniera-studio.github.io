@@ -15,7 +15,7 @@
 
 <header class="topbar">
   <span class="caps">Cerniera studio</span>
-  <button class="fold-toggle caps" id="toggle" type="button" aria-controls="device" aria-expanded="false">Open</button>
+  <button class="fold-toggle caps" id="toggle" type="button" aria-controls="device" aria-expanded="false">Unfold</button>
 </header>
 
 <main class="device" id="device" data-state="closed">
@@ -36,11 +36,14 @@
       <span class="eyebrow">Studio · Leeds</span>
       <h1 class="display cover-title" id="studio-title">Cerniera</h1>
     </div>
-    <div class="stack-18">
+    <div class="stack-18 cover-foot">
       <div class="rule" aria-hidden="true"></div>
       <p class="lede">Apps made for the fold. Nine of them, so far.</p>
-      <button class="open-cue" id="openCue" type="button" aria-controls="device"><span>Open</span><span class="open-hinge" aria-hidden="true"></span></button>
     </div>
+    <button class="unfold" id="openCue" type="button" aria-controls="device" aria-label="Unfold: open the studio">
+      <span class="unfold-words" aria-hidden="true"><span class="unfold-word"><span class="unfold-arrow">←</span> Unfold</span><span class="unfold-hint unfold-touch">swipe left</span><span class="unfold-hint unfold-pointer">drag left</span></span>
+      <span class="unfold-grip" aria-hidden="true"></span>
+    </button>
   </section>
 
   <div class="screen inner" id="inner">
