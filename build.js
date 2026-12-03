@@ -121,7 +121,7 @@ function home() {
   <section class="screen cover" id="cover" aria-labelledby="studio-title">
     <span class="camera" aria-hidden="true"></span>
     <div class="stack-14">
-      <span class="eyebrow">Apps for the Fold · ${esc(SITE.place)}</span>
+      <span class="eyebrow">Apps for the Fold</span>
       <h1 class="display cover-title" id="studio-title">Cerniera</h1>
     </div>
     <button class="unfold" id="openCue" type="button" aria-controls="device" aria-label="Unfold: open the studio">
