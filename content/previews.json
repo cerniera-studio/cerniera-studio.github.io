@@ -1,162 +1,246 @@
 {
   "cielo": {
     "build": 47,
-    "at": 1796329489,
-    "shots": []
+    "at": 1796329614,
+    "shots": [
+      {
+        "src": "previews/cielo/1.webp",
+        "w": 560,
+        "h": 1120,
+        "label": "The forecast",
+        "from": "screens-api33-swiftshader:01-cover.png",
+        "bare": false
+      },
+      {
+        "src": "previews/cielo/2.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "screens-api33-swiftshader:19-cover-portrait.png",
+        "bare": false
+      }
+    ]
   },
   "fold-motion": {
     "build": 148,
-    "at": 1796329489,
-    "shots": []
+    "at": 1796329614,
+    "shots": [
+      {
+        "src": "previews/fold-motion/1.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "screens:shot-shape-cover-portrait.png",
+        "bare": false
+      },
+      {
+        "src": "previews/fold-motion/2.webp",
+        "w": 584,
+        "h": 560,
+        "label": "Main screen, turned",
+        "from": "screens:shot-shape-main-landscape.png",
+        "bare": false
+      },
+      {
+        "src": "previews/fold-motion/3.webp",
+        "w": 560,
+        "h": 1120,
+        "label": "The feel of the fold",
+        "from": "screens:shot-scatto-CAVEAU.png",
+        "bare": false
+      }
+    ]
   },
   "fold-taskbar": {
     "build": 177,
-    "at": 1796329489,
-    "shots": []
+    "at": 1796329614,
+    "shots": [
+      {
+        "src": "previews/fold-taskbar/1.webp",
+        "w": 584,
+        "h": 560,
+        "label": "The bar on the home screen",
+        "from": "screens-api33-swiftshader:6s-spia-home.png",
+        "bare": false
+      },
+      {
+        "src": "previews/fold-taskbar/2.webp",
+        "w": 584,
+        "h": 560,
+        "label": "Over an app, turned",
+        "from": "screens-api33-swiftshader:6-main-landscape-bar-over-app.png",
+        "bare": false
+      },
+      {
+        "src": "previews/fold-taskbar/3.webp",
+        "w": 560,
+        "h": 584,
+        "label": "Settings",
+        "from": "screens-api33-swiftshader:10a-lume-at-rest.png",
+        "bare": false
+      }
+    ]
   },
   "fold-widgets": {
     "build": 153,
-    "at": 1796329489,
-    "shots": []
+    "at": 1796329614,
+    "shots": [
+      {
+        "src": "previews/fold-widgets/1.webp",
+        "w": 560,
+        "h": 560,
+        "label": "Music",
+        "from": "screens-api33-swiftshader:previews/preview_music_poster.png",
+        "bare": true
+      },
+      {
+        "src": "previews/fold-widgets/2.webp",
+        "w": 560,
+        "h": 560,
+        "label": "Agenda",
+        "from": "screens-api33-swiftshader:previews/preview_agenda_list.png",
+        "bare": true
+      },
+      {
+        "src": "previews/fold-widgets/3.webp",
+        "w": 560,
+        "h": 560,
+        "label": "Weather",
+        "from": "screens-api33-swiftshader:previews/preview_weather_forecast.png",
+        "bare": true
+      },
+      {
+        "src": "previews/fold-widgets/4.webp",
+        "w": 560,
+        "h": 560,
+        "label": "Month",
+        "from": "screens-api33-swiftshader:previews/preview_month_full.png",
+        "bare": true
+      }
+    ]
   },
   "nastro": {
     "build": 78,
-    "at": 1796329489,
+    "at": 1796329614,
     "shots": []
   },
   "solco": {
     "build": 78,
-    "at": 1796329489,
+    "at": 1796329614,
     "shots": [
       {
         "src": "previews/solco/1.webp",
-        "w": 1306,
-        "h": 560,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-landscape-sipario.png"
+        "w": 560,
+        "h": 584,
+        "label": "Main screen",
+        "from": "shot-shape-main-portrait-solco.png",
+        "bare": false
       },
       {
         "src": "previews/solco/2.webp",
-        "w": 1306,
-        "h": 560,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-landscape-solco.png"
+        "w": 560,
+        "h": 1120,
+        "label": "The wallpaper",
+        "from": "shot-preview-solco.png",
+        "bare": false
       },
       {
         "src": "previews/solco/3.webp",
-        "w": 560,
-        "h": 1306,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-landscape-wp-catenaria.png"
-      },
-      {
-        "src": "previews/solco/4.webp",
-        "w": 560,
-        "h": 1306,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-landscape-wp-deserto.png"
+        "w": 584,
+        "h": 560,
+        "label": "Main screen, turned",
+        "from": "shot-shape-main-landscape-solco.png",
+        "bare": false
       }
     ]
   },
   "nodo": {
     "build": 107,
-    "at": 1796329489,
+    "at": 1796329614,
     "shots": [
       {
         "src": "previews/nodo/1.webp",
-        "w": 1306,
-        "h": 560,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-landscape-detail.png"
+        "w": 560,
+        "h": 1120,
+        "label": "The thread",
+        "from": "shot-home.png",
+        "bare": false
       },
       {
         "src": "previews/nodo/2.webp",
-        "w": 1306,
-        "h": 560,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-landscape.png"
+        "w": 560,
+        "h": 584,
+        "label": "Main screen",
+        "from": "shot-shape-main-portrait.png",
+        "bare": false
       },
       {
         "src": "previews/nodo/3.webp",
         "w": 560,
-        "h": 1306,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-portrait-detail.png"
-      },
-      {
-        "src": "previews/nodo/4.webp",
-        "w": 560,
-        "h": 1306,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-portrait.png"
+        "h": 1120,
+        "label": "The widget",
+        "from": "shot-home-live.png",
+        "bare": false
       }
     ]
   },
   "riserva": {
     "build": 38,
-    "at": 1796329489,
+    "at": 1796329614,
     "shots": [
       {
         "src": "previews/riserva/1.webp",
-        "w": 1306,
+        "w": 560,
         "h": 560,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-landscape.png"
+        "label": "The widget",
+        "from": "shot-preview_riserva.png",
+        "bare": true
       },
       {
         "src": "previews/riserva/2.webp",
         "w": 560,
-        "h": 1306,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-portrait.png"
+        "h": 1120,
+        "label": "The gauge",
+        "from": "shot-home.png",
+        "bare": false
       },
       {
         "src": "previews/riserva/3.webp",
-        "w": 584,
-        "h": 560,
-        "label": "Main screen",
-        "from": "shot-shape-main-landscape.png"
-      },
-      {
-        "src": "previews/riserva/4.webp",
         "w": 560,
         "h": 584,
         "label": "Main screen",
-        "from": "shot-shape-main-portrait.png"
+        "from": "shot-shape-main-portrait.png",
+        "bare": false
       }
     ]
   },
   "sveglia": {
     "build": 58,
-    "at": 1796329489,
+    "at": 1796329614,
     "shots": [
       {
         "src": "previews/sveglia/1.webp",
-        "w": 1306,
-        "h": 560,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-landscape-bedside.png"
+        "w": 560,
+        "h": 1120,
+        "label": "Bedside clock",
+        "from": "shot-bedside-SKY.png",
+        "bare": false
       },
       {
         "src": "previews/sveglia/2.webp",
-        "w": 1306,
+        "w": 560,
         "h": 560,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-landscape-chrono-set-timer.png"
+        "label": "The dawn, unfolded",
+        "from": "shot-dawn-unfolded.png",
+        "bare": false
       },
       {
         "src": "previews/sveglia/3.webp",
-        "w": 1306,
-        "h": 560,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-landscape-chrono-set.png"
-      },
-      {
-        "src": "previews/sveglia/4.webp",
-        "w": 1306,
-        "h": 560,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-landscape-chrono-stopwatch.png"
+        "w": 560,
+        "h": 1120,
+        "label": "Alarms",
+        "from": "shot-home.png",
+        "bare": false
       }
     ]
   }
