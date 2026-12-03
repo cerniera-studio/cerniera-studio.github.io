@@ -91,7 +91,8 @@ const tenets = `<ol class="tenets">
 
 /* ------------------------------------------------------------------ home */
 // Closed, the page is the cover screen. Opening it (a tap, a scroll, or unfolding the phone
-// itself) plays the fold and lands on the main screen: the apps, and the doctrine beside them.
+// itself) opens it like a book, on the spine at its left edge, and lands on the main screen:
+// the apps, and the doctrine beside them.
 function home() {
   const corner = apps.filter((a) => a.role === 'cornerstone');
   const comp = apps.filter((a) => a.role === 'complementary');
@@ -107,12 +108,18 @@ function home() {
 
 <main class="device" id="device" data-state="closed">
   <div class="book" id="book" aria-hidden="true">
-    <div class="leaf leaf-a" id="leafA"></div>
-    <div class="leaf leaf-b" id="leafB"><div class="leaf-shade" id="leafShade"></div></div>
-    <div class="crease" id="crease"></div>
+    <div class="pages" id="pages">
+      <div class="leaf leaf-b" id="leafB"></div>
+      <div class="leaf leaf-a" id="leafA">
+        <div class="face face-front" id="faceFront"></div>
+        <div class="face face-back"><div class="leaf-shade" id="leafShade"></div></div>
+      </div>
+      <div class="crease" id="crease"></div>
+    </div>
   </div>
 
   <section class="screen cover" id="cover" aria-labelledby="studio-title">
+    <span class="camera" aria-hidden="true"></span>
     <div class="stack-14">
       <span class="eyebrow">Studio · ${esc(SITE.place)}</span>
       <h1 class="display cover-title" id="studio-title">Cerniera</h1>
