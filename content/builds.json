@@ -1,1 +1,65 @@
-{}
+{
+  "cielo": {
+    "tag": "build-47",
+    "number": 47,
+    "published": "2026-11-29T19:40:07Z",
+    "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-47",
+    "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-47/Cielo.apk"
+  },
+  "fold-motion": {
+    "tag": "build-148",
+    "number": 148,
+    "published": "2026-11-30T11:19:00Z",
+    "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-148",
+    "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-148/FoldMotion.apk"
+  },
+  "fold-taskbar": {
+    "tag": "build-177",
+    "number": 177,
+    "published": "2026-12-03T14:58:20Z",
+    "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-177",
+    "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-177/FoldTaskbar.apk"
+  },
+  "fold-widgets": {
+    "tag": "build-153",
+    "number": 153,
+    "published": "2026-11-30T11:18:53Z",
+    "page": "https://github.com/cerniera-studio/fold-widgets/releases/tag/build-153",
+    "apk": "https://github.com/cerniera-studio/fold-widgets/releases/download/build-153/FoldWidgets.apk"
+  },
+  "nastro": {
+    "tag": "build-78",
+    "number": 78,
+    "published": "2026-12-03T15:29:04Z",
+    "page": "https://github.com/cerniera-studio/Nastro/releases/tag/build-78",
+    "apk": "https://github.com/cerniera-studio/Nastro/releases/download/build-78/Nastro.apk"
+  },
+  "solco": {
+    "tag": "build-78",
+    "number": 78,
+    "published": "2026-12-03T16:15:30Z",
+    "page": "https://github.com/cerniera-studio/Solco/releases/tag/build-78",
+    "apk": "https://github.com/cerniera-studio/Solco/releases/download/build-78/Solco.apk"
+  },
+  "nodo": {
+    "tag": "build-107",
+    "number": 107,
+    "published": "2026-11-30T11:19:38Z",
+    "page": "https://github.com/cerniera-studio/nodo/releases/tag/build-107",
+    "apk": "https://github.com/cerniera-studio/nodo/releases/download/build-107/Nodo.apk"
+  },
+  "riserva": {
+    "tag": "build-38",
+    "number": 38,
+    "published": "2026-11-30T11:18:58Z",
+    "page": "https://github.com/cerniera-studio/Riserva/releases/tag/build-38",
+    "apk": "https://github.com/cerniera-studio/Riserva/releases/download/build-38/Riserva.apk"
+  },
+  "sveglia": {
+    "tag": "build-55",
+    "number": 55,
+    "published": "2026-11-30T11:19:33Z",
+    "page": "https://github.com/cerniera-studio/sveglia/releases/tag/build-55",
+    "apk": "https://github.com/cerniera-studio/sveglia/releases/download/build-55/Sveglia.apk"
+  }
+}
