@@ -1,0 +1,190 @@
+{
+  "cielo": {
+    "build": 47,
+    "shots": [
+      {
+        "name": "screens-api33-swiftshader:01-cover.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/Cielo/screens-api33-swiftshader/01-cover.png",
+        "label": "The forecast",
+        "bare": false
+      },
+      {
+        "name": "screens-api33-swiftshader:19-cover-portrait.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/Cielo/screens-api33-swiftshader/19-cover-portrait.png",
+        "label": "Cover screen",
+        "bare": false
+      }
+    ]
+  },
+  "fold-motion": {
+    "build": 148,
+    "shots": [
+      {
+        "name": "screens:shot-shape-cover-portrait.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-motion/screens/shot-shape-cover-portrait.png",
+        "label": "Cover screen",
+        "bare": false
+      },
+      {
+        "name": "screens:shot-shape-main-landscape.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-motion/screens/shot-shape-main-landscape.png",
+        "label": "Main screen, turned",
+        "bare": false
+      },
+      {
+        "name": "screens:shot-scatto-CAVEAU.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-motion/screens/shot-scatto-CAVEAU.png",
+        "label": "The feel of the fold",
+        "bare": false
+      }
+    ]
+  },
+  "fold-taskbar": {
+    "build": 177,
+    "shots": [
+      {
+        "name": "screens-api33-swiftshader:6s-spia-home.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-taskbar/screens-api33-swiftshader/6s-spia-home.png",
+        "label": "The bar on the home screen",
+        "bare": false
+      },
+      {
+        "name": "screens-api33-swiftshader:6-main-landscape-bar-over-app.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-taskbar/screens-api33-swiftshader/6-main-landscape-bar-over-app.png",
+        "label": "Over an app, turned",
+        "bare": false
+      },
+      {
+        "name": "screens-api33-swiftshader:10a-lume-at-rest.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-taskbar/screens-api33-swiftshader/10a-lume-at-rest.png",
+        "label": "Settings",
+        "bare": false
+      }
+    ]
+  },
+  "fold-widgets": {
+    "build": 153,
+    "shots": [
+      {
+        "name": "screens-api33-swiftshader:previews/preview_music_poster.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-widgets/screens-api33-swiftshader/previews/preview_music_poster.png",
+        "label": "Music",
+        "bare": true
+      },
+      {
+        "name": "screens-api33-swiftshader:previews/preview_agenda_list.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-widgets/screens-api33-swiftshader/previews/preview_agenda_list.png",
+        "label": "Agenda",
+        "bare": true
+      },
+      {
+        "name": "screens-api33-swiftshader:previews/preview_weather_forecast.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-widgets/screens-api33-swiftshader/previews/preview_weather_forecast.png",
+        "label": "Weather",
+        "bare": true
+      },
+      {
+        "name": "screens-api33-swiftshader:previews/preview_month_full.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-widgets/screens-api33-swiftshader/previews/preview_month_full.png",
+        "label": "Month",
+        "bare": true
+      }
+    ]
+  },
+  "nastro": {
+    "build": 78,
+    "shots": []
+  },
+  "solco": {
+    "build": 78,
+    "shots": [
+      {
+        "name": "shot-shape-main-portrait-solco.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-78/shot-shape-main-portrait-solco.png",
+        "label": "Main screen",
+        "bare": false
+      },
+      {
+        "name": "shot-preview-solco.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-78/shot-preview-solco.png",
+        "label": "The wallpaper",
+        "bare": false
+      },
+      {
+        "name": "shot-shape-main-landscape-solco.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-78/shot-shape-main-landscape-solco.png",
+        "label": "Main screen, turned",
+        "bare": false
+      }
+    ]
+  },
+  "nodo": {
+    "build": 107,
+    "shots": [
+      {
+        "name": "shot-home.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-107/shot-home.png",
+        "label": "The thread",
+        "bare": false
+      },
+      {
+        "name": "shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-107/shot-shape-main-portrait.png",
+        "label": "Main screen",
+        "bare": false
+      },
+      {
+        "name": "shot-home-live.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-107/shot-home-live.png",
+        "label": "The widget",
+        "bare": false
+      }
+    ]
+  },
+  "riserva": {
+    "build": 38,
+    "shots": [
+      {
+        "name": "shot-preview_riserva.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-38/shot-preview_riserva.png",
+        "label": "The widget",
+        "bare": true
+      },
+      {
+        "name": "shot-home.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-38/shot-home.png",
+        "label": "The gauge",
+        "bare": false
+      },
+      {
+        "name": "shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-38/shot-shape-main-portrait.png",
+        "label": "Main screen",
+        "bare": false
+      }
+    ]
+  },
+  "sveglia": {
+    "build": 58,
+    "shots": [
+      {
+        "name": "shot-bedside-SKY.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-58/shot-bedside-SKY.png",
+        "label": "Bedside clock",
+        "bare": false
+      },
+      {
+        "name": "shot-dawn-unfolded.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-58/shot-dawn-unfolded.png",
+        "label": "The dawn, unfolded",
+        "bare": false
+      },
+      {
+        "name": "shot-home.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-58/shot-home.png",
+        "label": "Alarms",
+        "bare": false
+      }
+    ]
+  }
+}
