@@ -55,186 +55,152 @@ a:hover { color: var(--paper); }
 .tenet-name { font-size: 15px; font-weight: 500; }
 .tenet-line { font-size: 14px; font-weight: 300; line-height: 1.5; color: rgba(246, 241, 230, 0.72); }
 
-/* ---------- cornerstones list ---------- */
+/* ---------- the app lists ---------- */
 .apps { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; }
 .app {
   border-top: 1px solid var(--faint-line);
   width: 100%; min-height: 44px; padding: 14px 0;
   text-decoration: none; color: inherit;
-  display: flex; flex-direction: column; gap: 8px;
+  display: flex; flex-direction: column; gap: 4px;
 }
 a.app:hover { color: inherit; }
 .app:focus-visible { outline: 1px solid var(--brass); outline-offset: 4px; }
-.app-head { display: flex; align-items: baseline; gap: 18px; }
-.app-num { font-size: 12px; letter-spacing: 0.12em; color: rgba(246, 241, 230, 0.6); width: 22px; flex-shrink: 0; }
-.app-name { font-family: var(--display); font-size: 30px; line-height: 1.1; color: rgba(246, 241, 230, 0.55); transition: color .3s ease; }
-.app.is-picked .app-name { color: var(--paper); }
-.app.is-picked .app-head::after { content: "→"; margin-left: auto; font-size: 16px; color: var(--brass); }
-.cornerstones .app { padding: 9px 0; gap: 6px; }
-.cornerstones .app-name { font-size: 26px; }
-.cornerstones .app-line { font-size: 14px; }
-.app-line { padding-left: 40px; font-size: 15px; font-weight: 300; line-height: 1.5; color: var(--soft); }
-.app-line[hidden] { display: none; }
+.app-head { display: flex; align-items: baseline; gap: 16px; }
+.app-name { font-family: var(--display); font-size: 30px; line-height: 1.1; color: rgba(246, 241, 230, 0.78); transition: color .26s cubic-bezier(.2, 0, 0, 1); }
+.app:hover .app-name, .app:focus-visible .app-name { color: var(--paper); }
+.app-build { margin-left: auto; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(246, 241, 230, 0.6); white-space: nowrap; }
+.app-kind { font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--brass); }
+.app-line { font-size: 15px; font-weight: 300; line-height: 1.5; color: var(--soft); }
+.apps-small .app { padding: 10px 0; }
+.apps-small .app-name { font-size: 24px; }
+
+/* Giulietta: where there is a pointer, an app's line waits in the trim until it is reached for.
+   On touch (the Fold itself) there is no reaching without tapping, so the lines show. */
+@media (hover: hover) and (pointer: fine) {
+  .app .app-line {
+    max-height: 0; opacity: 0; overflow: hidden;
+    transition: max-height .32s cubic-bezier(.2, 0, 0, 1), opacity .26s cubic-bezier(.2, 0, 0, 1), margin .32s cubic-bezier(.2, 0, 0, 1);
+  }
+  .app:hover .app-line, .app:focus-visible .app-line { max-height: 5em; opacity: 1; margin-top: 4px; }
+  .app:hover .app-head::after, .app:focus-visible .app-head::after { content: "→"; font-size: 16px; color: var(--brass); }
+}
 
 /* ======================================================
-   Desktop: sticky 1440×900 stage scaled to the viewport
+   Home: closed, the cover screen; open, the main screen
    ====================================================== */
-.phone { display: none; }
-
-.desktop { position: relative; height: 420vh; }
-
-.stage-wrap { position: sticky; top: 0; height: 100vh; overflow: hidden; }
-
-.stage {
-  position: absolute; left: 50%; top: 50%;
-  width: 1440px; height: 900px;
-  transform: translate(-50%, -50%) scale(var(--s, 1));
-}
+body.home { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; }
 
 .topbar {
-  position: absolute; top: 40px; left: 48px; right: 48px;
-  display: flex; justify-content: space-between;
-  font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted);
+  position: relative; z-index: 5;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 20px clamp(18px, 4vw, 48px);
+}
+.fold-toggle {
+  appearance: none; background: none; border: none; cursor: pointer;
+  min-height: 44px; min-width: 44px; padding: 0 4px; font: inherit;
+  font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--brass);
+}
+.fold-toggle:hover { color: var(--paper); }
+.fold-toggle:focus-visible, .open-cue:focus-visible { outline: 1px solid var(--brass); outline-offset: 4px; }
+html:not(.js) .fold-toggle { display: none; }
+
+.device { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; padding: 0 12px; }
+
+/* The cover screen */
+.cover {
+  --ch: min(76vh, 700px);
+  --cw: max(290px, calc(var(--ch) * 0.46));
+  width: var(--cw); height: var(--ch);
+  margin: auto 0;
+  padding: clamp(28px, 5vh, 48px) clamp(24px, 3vw, 36px);
+  display: flex; flex-direction: column; justify-content: space-between;
+  border: 1px solid var(--edge); border-radius: 30px;
+  background: var(--panel);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.45);
+  position: relative;
+}
+.cover::after { /* the hinge, along the cover's edge */
+  content: ""; position: absolute; right: -1px; top: 6%; height: 88%; width: 2px;
+  background: linear-gradient(180deg, rgba(217, 187, 134, 0) 0%, rgba(217, 187, 134, 0.9) 50%, rgba(217, 187, 134, 0) 100%);
+  box-shadow: 0 0 18px 2px rgba(217, 187, 134, 0.35);
+}
+.cover-title { font-size: clamp(52px, 8vh, 64px); line-height: 1; letter-spacing: 0.01em; }
+.open-cue {
+  appearance: none; background: none; border: none; cursor: pointer; font: inherit;
+  margin-top: 10px; min-height: 44px; padding: 0;
+  display: flex; align-items: center; gap: 16px;
+  font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--brass);
+}
+.open-cue:hover { color: var(--paper); }
+.open-hinge { flex: 1; height: 1px; background: linear-gradient(90deg, rgba(217, 187, 134, 0.8), rgba(217, 187, 134, 0)); }
+
+/* Where the screen is itself a cover (a phone, the Fold folded, or turned on its side),
+   the cover fills it and the hinge runs along the foot. */
+@media (max-width: 600px), (max-height: 520px) {
+  .cover { width: 100%; height: auto; flex: 1; margin: 0 0 12px; border-radius: 26px; }
+  .cover::after { right: 6%; left: 6%; top: auto; bottom: -1px; width: auto; height: 2px;
+    background: linear-gradient(90deg, rgba(217, 187, 134, 0) 0%, rgba(217, 187, 134, 0.9) 50%, rgba(217, 187, 134, 0) 100%); }
+}
+@media (max-height: 520px) and (min-width: 601px) {
+  .cover { flex-direction: row; align-items: flex-end; gap: 32px; }
+  .cover .stack-18 { max-width: 340px; }
 }
 
-.aura {
-  position: absolute; left: 420px; top: 60px; width: 600px; height: 760px;
-  background: radial-gradient(ellipse 45% 55% at 50% 50%, rgba(217, 187, 134, 0.16), rgba(217, 187, 134, 0) 70%);
-  opacity: 0; pointer-events: none;
-}
-
-.book {
-  position: absolute; inset: 0;
-  perspective: 1400px;
-  perspective-origin: 720px 440px;
-  will-change: transform;
-}
-
-.leaf { position: absolute; overflow: hidden; }
-
-.leaf-left {
-  left: 420px; top: 100px; width: 300px; height: 660px;
-  border: 1px solid var(--edge);
-  border-radius: 30px;
+/* The main screen */
+.inner {
+  width: 100%; max-width: 1120px; margin: 0 auto 8px;
+  display: grid; grid-template-columns: minmax(0, 1.15fr) 2px minmax(0, 1fr); gap: 56px;
+  padding: 56px;
+  border: 1px solid var(--edge); border-radius: 30px;
   background: var(--panel);
   box-shadow: 0 40px 80px rgba(0, 0, 0, 0.45);
 }
+.pane { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.pane .eyebrow { margin-bottom: 2px; }
+.eyebrow-second { margin-top: 26px; }
+.inner-crease {
+  background: linear-gradient(180deg, rgba(217, 187, 134, 0) 0%, rgba(217, 187, 134, 0.7) 50%, rgba(217, 187, 134, 0) 100%);
+  box-shadow: 0 0 16px 2px rgba(217, 187, 134, 0.25);
+}
+.pane-doctrine { justify-content: flex-start; gap: 32px; }
+.pane-doctrine .doctrine-title { font-size: clamp(40px, 4.4vw, 54px); }
+.influences { margin-top: auto; }
 
-.leaf-right {
-  left: 720px; top: 100px; width: 300px; height: 660px;
-  border: 1px solid rgba(246, 241, 230, 0.14);
-  border-left: none;
-  border-radius: 0 30px 30px 0;
-  background:
-    linear-gradient(90deg, rgba(217, 187, 134, 0.05), rgba(217, 187, 134, 0) 40%),
-    var(--panel);
-  transform-origin: 0% 50%;
-  transform: rotateY(-180deg);
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
-  box-shadow: 30px 30px 60px rgba(0, 0, 0, 0.5);
-  will-change: transform;
+@media (max-width: 759px) {
+  .inner { grid-template-columns: minmax(0, 1fr); gap: 36px; padding: 32px 22px; border-radius: 24px; }
+  .inner-crease { height: 2px; background: linear-gradient(90deg, rgba(217, 187, 134, 0) 0%, rgba(217, 187, 134, 0.8) 50%, rgba(217, 187, 134, 0) 100%); }
+  .app-name { font-size: 27px; }
 }
 
-.layer { position: absolute; top: 0; bottom: 0; }
+/* States. Without script, both screens simply show. */
+html.js .device[data-state="closed"] .inner { display: none; }
+html.js .device[data-state="open"] .cover { display: none; }
+html.js .device[data-state="closed"] ~ .site-foot { display: none; }
+html.js .device[data-state="moving"] .cover,
+html.js .device[data-state="moving"] .inner { visibility: hidden; }
+html.js .device[data-state="moving"] .inner { position: absolute; left: 12px; right: 12px; top: 0; }
+html.js .device[data-state="moving"] ~ .site-foot { visibility: hidden; }
+html.js .device[data-state="closed"] { min-height: calc(100vh - 84px); min-height: calc(100svh - 84px); }
 
-.cover {
-  right: 0; width: 300px; padding: 48px 36px;
-  display: flex; flex-direction: column; justify-content: space-between;
+/* The fold itself: two leaves and a crease, drawn only while moving */
+.book { position: fixed; inset: 0; pointer-events: none; z-index: 4; display: none; perspective: 1600px; }
+.device[data-state="moving"] .book { display: block; }
+.leaf {
+  position: absolute; left: 0; top: 0;
+  border: 1px solid var(--edge); background: var(--panel); overflow: hidden;
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  will-change: transform, width, height;
 }
-.cover-title { font-size: 60px; line-height: 1; letter-spacing: 0.01em; }
-
-.doctrine {
-  right: 0; width: 560px; padding: 56px 56px 48px;
-  display: flex; flex-direction: column; justify-content: space-between;
-  opacity: 0;
-}
-
-.teaser {
-  left: 0; width: 300px; padding: 48px 36px;
-  display: flex; flex-direction: column; gap: 14px;
-}
-.teaser-title { font-size: 40px; line-height: 1.05; }
-
-.cornerstones {
-  left: 0; width: 558px; padding: 56px 56px 48px;
-  display: flex; flex-direction: column; gap: 20px;
-  opacity: 0;
-}
-
-.shade {
-  position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(90deg, rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.2));
-  opacity: 0;
+.leaf-b { background: linear-gradient(90deg, rgba(217, 187, 134, 0.05), rgba(217, 187, 134, 0) 40%), var(--panel); }
+.leaf-shade { position: absolute; inset: 0; background: #000; opacity: 0; }
+.crease {
+  position: absolute; left: 0; top: 0; width: 2px; height: 2px;
+  background: linear-gradient(var(--crease-dir, 180deg), rgba(247, 230, 194, 0) 0%, rgba(247, 230, 194, 0.95) 50%, rgba(247, 230, 194, 0) 100%);
+  box-shadow: 0 0 24px 4px rgba(217, 187, 134, 0.45);
 }
 
-.hinge {
-  position: absolute; left: 719px; top: 130px; width: 2px; height: 600px;
-  background: linear-gradient(180deg, rgba(247, 230, 194, 0) 0%, var(--hinge-core, rgba(217, 187, 134, 0.9)) 50%, rgba(247, 230, 194, 0) 100%);
-  box-shadow: 0 0 var(--hinge-blur, 18px) var(--hinge-spread, 2px) rgba(217, 187, 134, var(--hinge-alpha, 0.35));
-  pointer-events: none;
-}
-
-.cue {
-  position: absolute; left: 0; right: 0; bottom: 48px;
-  display: flex; flex-direction: column; align-items: center; gap: 14px;
-  font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted);
-}
-.cue-line { width: 1px; height: 36px; background: linear-gradient(180deg, rgba(246, 241, 230, 0.6), rgba(246, 241, 230, 0)); }
-.cue[hidden], .stage-foot[hidden] { display: none; }
-
-.stage-foot {
-  position: absolute; left: 0; right: 0; bottom: 34px;
-  display: flex; justify-content: center; align-items: center; gap: 28px;
-  font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(246, 241, 230, 0.6);
-}
-.stage-foot a { color: var(--brass); text-decoration: none; padding: 8px 0; }
-.stage-foot a:hover { color: var(--paper); }
-
-@media (prefers-reduced-motion: reduce) {
-  .desktop { height: 100vh; }
-}
-
-/* ======================================================
-   Phone: the closed frame, then the pages in flow
-   ====================================================== */
-@media (max-width: 899px) {
-  .desktop { display: none; }
-  .phone { display: block; }
-}
-
-.phone-hero {
-  min-height: 100vh; min-height: 100svh;
-  padding: 32px 28px;
-  display: flex; flex-direction: column; justify-content: space-between; gap: 48px;
-}
-.topbar-phone {
-  display: flex; justify-content: space-between;
-  font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted);
-}
-.phone-title { font-size: 64px; line-height: 1; }
-.phone-cue {
-  display: flex; flex-direction: column; align-items: center; gap: 18px;
-  font-size: 11px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted);
-}
-
-.hinge-h {
-  width: 300px; max-width: 100%; height: 2px;
-  background: linear-gradient(90deg, rgba(217, 187, 134, 0) 0%, rgba(217, 187, 134, 0.9) 50%, rgba(217, 187, 134, 0) 100%);
-  box-shadow: 0 0 18px 2px rgba(217, 187, 134, 0.35);
-}
-.hinge-h-wide { width: auto; margin: 8px 28px; }
-
-.phone-page {
-  padding: 56px 28px;
-  display: flex; flex-direction: column; gap: 20px;
-}
-.phone-page .doctrine-title { font-size: 46px; }
-.phone-page .tenets { margin-top: 16px; }
-.phone-page .caps { margin-top: 12px; }
-.phone-page .app-name { font-size: 28px; }
-
-.phone-footer { padding: 24px 28px 48px; text-align: center; }
+/* Concentrato: fast scrolling lets the labels at the edge step back */
+.caps, .eyebrow, .app-kind, .app-build { opacity: var(--calm, 1); transition: opacity .32s cubic-bezier(.2, 0, 0, 1); }
 
 /* ======================================================
    Inner pages: app pages and privacy

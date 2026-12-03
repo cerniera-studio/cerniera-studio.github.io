@@ -11,191 +11,109 @@
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="home">
+<script>document.documentElement.classList.add('js');</script>
 
-<main class="desktop" id="fold">
-  <div class="stage-wrap">
-    <div class="stage" id="stage">
-      <header class="topbar">
-        <span>Cerniera studio</span>
-        <span><span id="counter">01</span> / 03</span>
-      </header>
+<header class="topbar">
+  <span class="caps">Cerniera studio</span>
+  <button class="fold-toggle caps" id="toggle" type="button" aria-controls="device" aria-expanded="false">Open</button>
+</header>
 
-      <div class="aura" id="aura" aria-hidden="true"></div>
+<main class="device" id="device" data-state="closed">
+  <div class="book" id="book" aria-hidden="true">
+    <div class="leaf leaf-a" id="leafA"></div>
+    <div class="leaf leaf-b" id="leafB"><div class="leaf-shade" id="leafShade"></div></div>
+    <div class="crease" id="crease"></div>
+  </div>
 
-      <div class="book" id="book">
-        <div class="leaf leaf-left" id="leafLeft">
-          <div class="layer cover" id="cover">
-            <div class="stack-14">
-              <span class="eyebrow">Studio · Leeds</span>
-              <h1 class="display cover-title">Cerniera</h1>
-            </div>
-            <div class="stack-18">
-              <div class="rule" aria-hidden="true"></div>
-              <p class="lede">Apps made for the fold. Nine of them, so far.</p>
-            </div>
-          </div>
-
-          <section class="layer doctrine" id="doctrine" aria-labelledby="doctrine-title">
-            <div class="stack-16">
-              <span class="eyebrow">The doctrine</span>
-              <h2 class="display doctrine-title" id="doctrine-title">Bellezza Necessaria</h2>
-              <p class="doctrine-lede">Beauty as the inevitable by-product of motion, never a decorative overlay.</p>
-            </div>
-            <ol class="tenets">
-  <li><span class="numeral" aria-hidden="true">I</span><div class="stack-4"><span class="tenet-name">The membrane</span><span class="tenet-line">One continuous surface. Move one thing and its neighbours yield.</span></div></li>
-  <li><span class="numeral" aria-hidden="true">II</span><div class="stack-4"><span class="tenet-name">Concentrato</span><span class="tenet-line">The faster you move, the emptier the space.</span></div></li>
-  <li><span class="numeral" aria-hidden="true">III</span><div class="stack-4"><span class="tenet-name">The Giulietta principle</span><span class="tenet-line">Controls hide in the trim until the hand reaches for them.</span></div></li>
-</ol>
-            <span class="caps">Bauhaus · Gaudí · Alfa Romeo</span>
-          </section>
-        </div>
-
-        <div class="leaf leaf-right" id="leafRight">
-          <div class="layer teaser" id="teaser" aria-hidden="true">
-            <span class="eyebrow">The doctrine</span>
-            <span class="display teaser-title">Bellezza Necessaria</span>
-          </div>
-
-          <section class="layer cornerstones" id="cornerstones" aria-labelledby="cornerstones-title">
-            <h2 class="eyebrow" id="cornerstones-title">The cornerstones</h2>
-            <ul class="apps" data-apps>
-<li><a class="app" href="apps/solco.html" data-id="solco" aria-describedby="line-solco-a">
-  <span class="app-head"><span class="app-num">01</span><span class="app-name">Solco</span></span>
-  <span class="app-line" id="line-solco-a">A live wallpaper of grain and light, moved only by the fold, your finger and the sun.</span>
-</a></li>
-<li><a class="app" href="apps/fold-widgets.html" data-id="fold-widgets" aria-describedby="line-fold-widgets-a">
-  <span class="app-head"><span class="app-num">02</span><span class="app-name">Fold Widgets</span></span>
-  <span class="app-line" id="line-fold-widgets-a">Music, agenda, weather and the month for the cover screen, in glass that reads the wallpaper behind it.</span>
-</a></li>
-<li><a class="app" href="apps/nastro.html" data-id="nastro" aria-describedby="line-nastro-a">
-  <span class="app-head"><span class="app-num">03</span><span class="app-name">Nastro</span></span>
-  <span class="app-line" id="line-nastro-a">A cassette Walkman for the music on your phone. The fold is the door.</span>
-</a></li>
-<li><a class="app" href="apps/sveglia.html" data-id="sveglia" aria-describedby="line-sveglia-a">
-  <span class="app-head"><span class="app-num">04</span><span class="app-name">Sveglia</span></span>
-  <span class="app-line" id="line-sveglia-a">An alarm that wakes you with a dawn, and stops when you fold the phone.</span>
-</a></li>
-<li><a class="app" href="apps/cielo.html" data-id="cielo" aria-describedby="line-cielo-a">
-  <span class="app-head"><span class="app-num">05</span><span class="app-name">Cielo</span></span>
-  <span class="app-line" id="line-cielo-a">The week’s weather, drawn as a sky.</span>
-</a></li>
-<li><a class="app" href="apps/fold-motion.html" data-id="fold-motion" aria-describedby="line-fold-motion-a">
-  <span class="app-head"><span class="app-num">06</span><span class="app-name">Fold Motion</span></span>
-  <span class="app-line" id="line-fold-motion-a">A membrane that parts at the crease each time the phone opens.</span>
-</a></li>
-<li><a class="app" href="apps/nodo.html" data-id="nodo" aria-describedby="line-nodo-a">
-  <span class="app-head"><span class="app-num">07</span><span class="app-name">Nodo</span></span>
-  <span class="app-line" id="line-nodo-a">Reminders as knots on one thread. The crease is now.</span>
-</a></li>
-<li><a class="app" href="apps/riserva.html" data-id="riserva" aria-describedby="line-riserva-a">
-  <span class="app-head"><span class="app-num">08</span><span class="app-name">Riserva</span></span>
-  <span class="app-line" id="line-riserva-a">A fuel gauge for the two screens, with a reserve lamp that says when to stay folded.</span>
-</a></li>
-<li><a class="app" href="apps/fold-taskbar.html" data-id="fold-taskbar" aria-describedby="line-fold-taskbar-a">
-  <span class="app-head"><span class="app-num">09</span><span class="app-name">Fold Taskbar</span></span>
-  <span class="app-line" id="line-fold-taskbar-a">A taskbar that works with any launcher, and rests as a single line of trim.</span>
-</a></li>
-            </ul>
-          </section>
-
-          <div class="shade" id="shade" aria-hidden="true"></div>
-        </div>
-
-        <div class="hinge" id="hinge" aria-hidden="true"></div>
-      </div>
-
-      <div class="cue" id="cue">
-        <span id="cueText">Scroll to open</span>
-        <div class="cue-line" id="cueLine" aria-hidden="true"></div>
-      </div>
-      <footer class="stage-foot" id="stageFoot">
-        <span>Made in Leeds, for the Galaxy Z Fold</span>
-        <a href="privacy.html">Privacy</a>
-        <a href="https://github.com/cerniera-studio">GitHub</a>
-      </footer>
+  <section class="screen cover" id="cover" aria-labelledby="studio-title">
+    <div class="stack-14">
+      <span class="eyebrow">Studio · Leeds</span>
+      <h1 class="display cover-title" id="studio-title">Cerniera</h1>
     </div>
+    <div class="stack-18">
+      <div class="rule" aria-hidden="true"></div>
+      <p class="lede">Apps made for the fold. Nine of them, so far.</p>
+      <button class="open-cue" id="openCue" type="button" aria-controls="device"><span>Open</span><span class="open-hinge" aria-hidden="true"></span></button>
+    </div>
+  </section>
+
+  <div class="screen inner" id="inner">
+    <section class="pane pane-apps" aria-labelledby="corner-title">
+      <h2 class="eyebrow" id="corner-title">The cornerstones</h2>
+      <ul class="apps">
+<li><a class="app" href="apps/cielo.html">
+  <span class="app-head"><span class="app-name">Cielo</span></span>
+  <span class="app-kind">Weather</span>
+  <span class="app-line">The week’s weather, drawn as a sky.</span>
+</a></li>
+<li><a class="app" href="apps/fold-motion.html">
+  <span class="app-head"><span class="app-name">Fold Motion</span></span>
+  <span class="app-kind">Fold transitions</span>
+  <span class="app-line">A membrane that parts at the crease each time the phone opens.</span>
+</a></li>
+<li><a class="app" href="apps/fold-taskbar.html">
+  <span class="app-head"><span class="app-name">Fold Taskbar</span></span>
+  <span class="app-kind">Taskbar</span>
+  <span class="app-line">A taskbar that works with any launcher, and rests as a single line of trim.</span>
+</a></li>
+<li><a class="app" href="apps/fold-widgets.html">
+  <span class="app-head"><span class="app-name">Fold Widgets</span></span>
+  <span class="app-kind">Cover-screen widgets</span>
+  <span class="app-line">Music, agenda, weather and the month for the cover screen, in glass that reads the wallpaper behind it.</span>
+</a></li>
+<li><a class="app" href="apps/nastro.html">
+  <span class="app-head"><span class="app-name">Nastro</span></span>
+  <span class="app-kind">Music player</span>
+  <span class="app-line">A cassette Walkman for the music on your phone. The fold is the door.</span>
+</a></li>
+<li><a class="app" href="apps/solco.html">
+  <span class="app-head"><span class="app-name">Solco</span></span>
+  <span class="app-kind">Live wallpaper</span>
+  <span class="app-line">A live wallpaper of grain and light, moved only by the fold, your finger and the sun.</span>
+</a></li>
+      </ul>
+      <h2 class="eyebrow eyebrow-second" id="comp-title">Complementary</h2>
+      <ul class="apps apps-small" aria-labelledby="comp-title">
+<li><a class="app" href="apps/nodo.html">
+  <span class="app-head"><span class="app-name">Nodo</span></span>
+  <span class="app-kind">Reminders</span>
+  <span class="app-line">Reminders as knots on one thread. The crease is now.</span>
+</a></li>
+<li><a class="app" href="apps/riserva.html">
+  <span class="app-head"><span class="app-name">Riserva</span></span>
+  <span class="app-kind">Battery gauge</span>
+  <span class="app-line">A fuel gauge for the two screens, with a reserve lamp that says when to stay folded.</span>
+</a></li>
+<li><a class="app" href="apps/sveglia.html">
+  <span class="app-head"><span class="app-name">Sveglia</span></span>
+  <span class="app-kind">Alarm clock</span>
+  <span class="app-line">An alarm that wakes you with a dawn, and stops when you fold the phone.</span>
+</a></li>
+      </ul>
+    </section>
+
+    <div class="inner-crease" aria-hidden="true"></div>
+
+    <section class="pane pane-doctrine" aria-labelledby="doctrine-title">
+      <div class="stack-14">
+        <span class="eyebrow">The doctrine</span>
+        <h2 class="display doctrine-title" id="doctrine-title">Bellezza Necessaria</h2>
+        <p class="doctrine-lede">Why the apps behave as they do.</p>
+      </div>
+      <ol class="tenets">
+  <li><span class="numeral" aria-hidden="true">I</span><div class="stack-4"><span class="tenet-name">The membrane</span><span class="tenet-line">The screen is one surface. Move one thing and the rest makes way.</span></div></li>
+  <li><span class="numeral" aria-hidden="true">II</span><div class="stack-4"><span class="tenet-name">Concentrato</span><span class="tenet-line">The faster you move, the more falls away, until only what you’re reaching for is left.</span></div></li>
+  <li><span class="numeral" aria-hidden="true">III</span><div class="stack-4"><span class="tenet-name">The Giulietta principle</span><span class="tenet-line">Controls stay out of sight until your hand reaches for them, then step back.</span></div></li>
+</ol>
+      <span class="caps influences">After Bauhaus, Gaudí and Alfa Romeo</span>
+    </section>
   </div>
 </main>
 
-<main class="phone">
-  <section class="phone-hero">
-    <header class="topbar-phone">
-      <span>Cerniera studio</span>
-      <span>01 / 03</span>
-    </header>
-    <div class="stack-18">
-      <span class="eyebrow">Studio · Leeds</span>
-      <h1 class="display phone-title">Cerniera</h1>
-      <div class="rule" aria-hidden="true"></div>
-      <p class="lede">Apps made for the fold. Nine of them, so far.</p>
-    </div>
-    <div class="phone-cue">
-      <span>Scroll to open</span>
-      <div class="hinge-h" aria-hidden="true"></div>
-    </div>
-  </section>
-
-  <section class="phone-page" aria-labelledby="m-doctrine-title">
-    <span class="eyebrow">The doctrine</span>
-    <h2 class="display doctrine-title" id="m-doctrine-title">Bellezza Necessaria</h2>
-    <p class="doctrine-lede">Beauty as the inevitable by-product of motion, never a decorative overlay.</p>
-    <ol class="tenets">
-  <li><span class="numeral" aria-hidden="true">I</span><div class="stack-4"><span class="tenet-name">The membrane</span><span class="tenet-line">One continuous surface. Move one thing and its neighbours yield.</span></div></li>
-  <li><span class="numeral" aria-hidden="true">II</span><div class="stack-4"><span class="tenet-name">Concentrato</span><span class="tenet-line">The faster you move, the emptier the space.</span></div></li>
-  <li><span class="numeral" aria-hidden="true">III</span><div class="stack-4"><span class="tenet-name">The Giulietta principle</span><span class="tenet-line">Controls hide in the trim until the hand reaches for them.</span></div></li>
-</ol>
-    <span class="caps">Bauhaus · Gaudí · Alfa Romeo</span>
-  </section>
-
-  <div class="hinge-h hinge-h-wide" aria-hidden="true"></div>
-
-  <section class="phone-page" aria-labelledby="m-cornerstones-title">
-    <h2 class="eyebrow" id="m-cornerstones-title">The cornerstones</h2>
-    <ul class="apps" data-apps>
-<li><a class="app" href="./apps/solco.html" data-id="solco" aria-describedby="line-solco-b">
-  <span class="app-head"><span class="app-num">01</span><span class="app-name">Solco</span></span>
-  <span class="app-line" id="line-solco-b">A live wallpaper of grain and light, moved only by the fold, your finger and the sun.</span>
-</a></li>
-<li><a class="app" href="./apps/fold-widgets.html" data-id="fold-widgets" aria-describedby="line-fold-widgets-b">
-  <span class="app-head"><span class="app-num">02</span><span class="app-name">Fold Widgets</span></span>
-  <span class="app-line" id="line-fold-widgets-b">Music, agenda, weather and the month for the cover screen, in glass that reads the wallpaper behind it.</span>
-</a></li>
-<li><a class="app" href="./apps/nastro.html" data-id="nastro" aria-describedby="line-nastro-b">
-  <span class="app-head"><span class="app-num">03</span><span class="app-name">Nastro</span></span>
-  <span class="app-line" id="line-nastro-b">A cassette Walkman for the music on your phone. The fold is the door.</span>
-</a></li>
-<li><a class="app" href="./apps/sveglia.html" data-id="sveglia" aria-describedby="line-sveglia-b">
-  <span class="app-head"><span class="app-num">04</span><span class="app-name">Sveglia</span></span>
-  <span class="app-line" id="line-sveglia-b">An alarm that wakes you with a dawn, and stops when you fold the phone.</span>
-</a></li>
-<li><a class="app" href="./apps/cielo.html" data-id="cielo" aria-describedby="line-cielo-b">
-  <span class="app-head"><span class="app-num">05</span><span class="app-name">Cielo</span></span>
-  <span class="app-line" id="line-cielo-b">The week’s weather, drawn as a sky.</span>
-</a></li>
-<li><a class="app" href="./apps/fold-motion.html" data-id="fold-motion" aria-describedby="line-fold-motion-b">
-  <span class="app-head"><span class="app-num">06</span><span class="app-name">Fold Motion</span></span>
-  <span class="app-line" id="line-fold-motion-b">A membrane that parts at the crease each time the phone opens.</span>
-</a></li>
-<li><a class="app" href="./apps/nodo.html" data-id="nodo" aria-describedby="line-nodo-b">
-  <span class="app-head"><span class="app-num">07</span><span class="app-name">Nodo</span></span>
-  <span class="app-line" id="line-nodo-b">Reminders as knots on one thread. The crease is now.</span>
-</a></li>
-<li><a class="app" href="./apps/riserva.html" data-id="riserva" aria-describedby="line-riserva-b">
-  <span class="app-head"><span class="app-num">08</span><span class="app-name">Riserva</span></span>
-  <span class="app-line" id="line-riserva-b">A fuel gauge for the two screens, with a reserve lamp that says when to stay folded.</span>
-</a></li>
-<li><a class="app" href="./apps/fold-taskbar.html" data-id="fold-taskbar" aria-describedby="line-fold-taskbar-b">
-  <span class="app-head"><span class="app-num">09</span><span class="app-name">Fold Taskbar</span></span>
-  <span class="app-line" id="line-fold-taskbar-b">A taskbar that works with any launcher, and rests as a single line of trim.</span>
-</a></li>
-    </ul>
-  </section>
-
-  <footer class="site-foot">
+<footer class="site-foot">
   <span>Made in Leeds, for the Galaxy Z Fold</span>
   <nav aria-label="Site"><a href="index.html">Home</a><a href="privacy.html">Privacy</a><a href="https://github.com/cerniera-studio">GitHub</a></nav>
 </footer>
-</main>
 
 <script src="script.js"></script>
 </body>

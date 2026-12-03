@@ -1,10 +1,19 @@
 #!/usr/bin/env node
 // Builds the Cerniera site from content/apps.js. Run: node build.js
-// Output is plain static HTML at the repository root, ready for GitHub Pages or any host.
+//   node build.js --fetch   first reads each app's newest release from GitHub (the same releases
+//                           Officina installs from) into content/builds.json, then builds.
+// Output is plain static HTML at the repository root, ready for GitHub Pages or any host,
+// plus apps.json: the portfolio as data, for Officina and anything else that wants it.
 
 const fs = require('fs');
 const path = require('path');
-const apps = require('./content/apps');
+
+const ROLE_ORDER = { cornerstone: 0, complementary: 1 };
+const ROLE_NAME = { cornerstone: 'Cornerstone', complementary: 'Complementary' };
+const apps = require('./content/apps').slice().sort((a, b) =>
+  (ROLE_ORDER[a.role] - ROLE_ORDER[b.role]) || a.name.localeCompare(b.name, 'en'));
+const BUILDS_FILE = path.join(__dirname, 'content', 'builds.json');
+let builds = {};
 
 const SITE = {
   studio: 'Cerniera studio',
@@ -15,6 +24,7 @@ const SITE = {
 };
 
 const ROOT = __dirname;
+const ORG = 'cerniera-studio';
 const esc = (s) => String(s)
   .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const num = (i) => String(i + 1).padStart(2, '0');
@@ -55,128 +65,92 @@ function siteFooter(base) {
 }
 
 /* ------------------------------------------------------------------ list rows */
-function appRows(base) {
-  return apps.map((a, i) => `<li><a class="app" href="${base}apps/${a.slug}.html" data-id="${a.slug}" aria-describedby="line-${a.slug}-${base ? 'b' : 'a'}">
-  <span class="app-head"><span class="app-num">${num(i)}</span><span class="app-name">${esc(a.name)}</span></span>
-  <span class="app-line" id="line-${a.slug}-${base ? 'b' : 'a'}">${esc(a.line)}</span>
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const longDate = (iso) => { const d = new Date(iso); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
+const shortDate = (iso) => { const d = new Date(iso); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()].slice(0, 3)}`; };
+
+function buildTag(a) {
+  const b = builds[a.slug];
+  if (!b || !b.number) return '';
+  return `<span class="app-build" title="Newest build, ${esc(longDate(b.published))}">Build ${b.number}<span class="sr">, ${esc(longDate(b.published))}</span></span>`;
+}
+
+function appRows(list) {
+  return list.map((a) => `<li><a class="app" href="apps/${a.slug}.html">
+  <span class="app-head"><span class="app-name">${esc(a.name)}</span>${buildTag(a)}</span>
+  <span class="app-kind">${esc(a.kind)}</span>
+  <span class="app-line">${esc(a.line)}</span>
 </a></li>`).join('\n');
 }
 
 const tenets = `<ol class="tenets">
-  <li><span class="numeral" aria-hidden="true">I</span><div class="stack-4"><span class="tenet-name">The membrane</span><span class="tenet-line">One continuous surface. Move one thing and its neighbours yield.</span></div></li>
-  <li><span class="numeral" aria-hidden="true">II</span><div class="stack-4"><span class="tenet-name">Concentrato</span><span class="tenet-line">The faster you move, the emptier the space.</span></div></li>
-  <li><span class="numeral" aria-hidden="true">III</span><div class="stack-4"><span class="tenet-name">The Giulietta principle</span><span class="tenet-line">Controls hide in the trim until the hand reaches for them.</span></div></li>
+  <li><span class="numeral" aria-hidden="true">I</span><div class="stack-4"><span class="tenet-name">The membrane</span><span class="tenet-line">The screen is one surface. Move one thing and the rest makes way.</span></div></li>
+  <li><span class="numeral" aria-hidden="true">II</span><div class="stack-4"><span class="tenet-name">Concentrato</span><span class="tenet-line">The faster you move, the more falls away, until only what you’re reaching for is left.</span></div></li>
+  <li><span class="numeral" aria-hidden="true">III</span><div class="stack-4"><span class="tenet-name">The Giulietta principle</span><span class="tenet-line">Controls stay out of sight until your hand reaches for them, then step back.</span></div></li>
 </ol>`;
 
 /* ------------------------------------------------------------------ home */
+// Closed, the page is the cover screen. Opening it (a tap, a scroll, or unfolding the phone
+// itself) plays the fold and lands on the main screen: the apps, and the doctrine beside them.
 function home() {
+  const corner = apps.filter((a) => a.role === 'cornerstone');
+  const comp = apps.filter((a) => a.role === 'complementary');
   const lede = `Apps made for the fold. ${countWord} of them, so far.`;
   return `${head({ title: SITE.studio, description: `${SITE.studio}, ${SITE.place}. ${lede}`, base: '' })}
 <body class="home">
+<script>document.documentElement.classList.add('js');</script>
 
-<main class="desktop" id="fold">
-  <div class="stage-wrap">
-    <div class="stage" id="stage">
-      <header class="topbar">
-        <span>${esc(SITE.studio)}</span>
-        <span><span id="counter">01</span> / 03</span>
-      </header>
+<header class="topbar">
+  <span class="caps">${esc(SITE.studio)}</span>
+  <button class="fold-toggle caps" id="toggle" type="button" aria-controls="device" aria-expanded="false">Open</button>
+</header>
 
-      <div class="aura" id="aura" aria-hidden="true"></div>
+<main class="device" id="device" data-state="closed">
+  <div class="book" id="book" aria-hidden="true">
+    <div class="leaf leaf-a" id="leafA"></div>
+    <div class="leaf leaf-b" id="leafB"><div class="leaf-shade" id="leafShade"></div></div>
+    <div class="crease" id="crease"></div>
+  </div>
 
-      <div class="book" id="book">
-        <div class="leaf leaf-left" id="leafLeft">
-          <div class="layer cover" id="cover">
-            <div class="stack-14">
-              <span class="eyebrow">Studio · ${esc(SITE.place)}</span>
-              <h1 class="display cover-title">Cerniera</h1>
-            </div>
-            <div class="stack-18">
-              <div class="rule" aria-hidden="true"></div>
-              <p class="lede">${esc(lede)}</p>
-            </div>
-          </div>
-
-          <section class="layer doctrine" id="doctrine" aria-labelledby="doctrine-title">
-            <div class="stack-16">
-              <span class="eyebrow">The doctrine</span>
-              <h2 class="display doctrine-title" id="doctrine-title">Bellezza Necessaria</h2>
-              <p class="doctrine-lede">Beauty as the inevitable by-product of motion, never a decorative overlay.</p>
-            </div>
-            ${tenets}
-            <span class="caps">Bauhaus · Gaudí · Alfa Romeo</span>
-          </section>
-        </div>
-
-        <div class="leaf leaf-right" id="leafRight">
-          <div class="layer teaser" id="teaser" aria-hidden="true">
-            <span class="eyebrow">The doctrine</span>
-            <span class="display teaser-title">Bellezza Necessaria</span>
-          </div>
-
-          <section class="layer cornerstones" id="cornerstones" aria-labelledby="cornerstones-title">
-            <h2 class="eyebrow" id="cornerstones-title">The cornerstones</h2>
-            <ul class="apps" data-apps>
-${appRows('')}
-            </ul>
-          </section>
-
-          <div class="shade" id="shade" aria-hidden="true"></div>
-        </div>
-
-        <div class="hinge" id="hinge" aria-hidden="true"></div>
-      </div>
-
-      <div class="cue" id="cue">
-        <span id="cueText">Scroll to open</span>
-        <div class="cue-line" id="cueLine" aria-hidden="true"></div>
-      </div>
-      <footer class="stage-foot" id="stageFoot">
-        <span>Made in ${esc(SITE.place)}, for the Galaxy Z Fold</span>
-        <a href="privacy.html">Privacy</a>
-        <a href="https://github.com/cerniera-studio">GitHub</a>
-      </footer>
+  <section class="screen cover" id="cover" aria-labelledby="studio-title">
+    <div class="stack-14">
+      <span class="eyebrow">Studio · ${esc(SITE.place)}</span>
+      <h1 class="display cover-title" id="studio-title">Cerniera</h1>
     </div>
+    <div class="stack-18">
+      <div class="rule" aria-hidden="true"></div>
+      <p class="lede">${esc(lede)}</p>
+      <button class="open-cue" id="openCue" type="button" aria-controls="device"><span>Open</span><span class="open-hinge" aria-hidden="true"></span></button>
+    </div>
+  </section>
+
+  <div class="screen inner" id="inner">
+    <section class="pane pane-apps" aria-labelledby="corner-title">
+      <h2 class="eyebrow" id="corner-title">The cornerstones</h2>
+      <ul class="apps">
+${appRows(corner)}
+      </ul>
+      <h2 class="eyebrow eyebrow-second" id="comp-title">Complementary</h2>
+      <ul class="apps apps-small" aria-labelledby="comp-title">
+${appRows(comp)}
+      </ul>
+    </section>
+
+    <div class="inner-crease" aria-hidden="true"></div>
+
+    <section class="pane pane-doctrine" aria-labelledby="doctrine-title">
+      <div class="stack-14">
+        <span class="eyebrow">The doctrine</span>
+        <h2 class="display doctrine-title" id="doctrine-title">Bellezza Necessaria</h2>
+        <p class="doctrine-lede">Why the apps behave as they do.</p>
+      </div>
+      ${tenets}
+      <span class="caps influences">After Bauhaus, Gaudí and Alfa Romeo</span>
+    </section>
   </div>
 </main>
 
-<main class="phone">
-  <section class="phone-hero">
-    <header class="topbar-phone">
-      <span>${esc(SITE.studio)}</span>
-      <span>01 / 03</span>
-    </header>
-    <div class="stack-18">
-      <span class="eyebrow">Studio · ${esc(SITE.place)}</span>
-      <h1 class="display phone-title">Cerniera</h1>
-      <div class="rule" aria-hidden="true"></div>
-      <p class="lede">${esc(lede)}</p>
-    </div>
-    <div class="phone-cue">
-      <span>Scroll to open</span>
-      <div class="hinge-h" aria-hidden="true"></div>
-    </div>
-  </section>
-
-  <section class="phone-page" aria-labelledby="m-doctrine-title">
-    <span class="eyebrow">The doctrine</span>
-    <h2 class="display doctrine-title" id="m-doctrine-title">Bellezza Necessaria</h2>
-    <p class="doctrine-lede">Beauty as the inevitable by-product of motion, never a decorative overlay.</p>
-    ${tenets}
-    <span class="caps">Bauhaus · Gaudí · Alfa Romeo</span>
-  </section>
-
-  <div class="hinge-h hinge-h-wide" aria-hidden="true"></div>
-
-  <section class="phone-page" aria-labelledby="m-cornerstones-title">
-    <h2 class="eyebrow" id="m-cornerstones-title">The cornerstones</h2>
-    <ul class="apps" data-apps>
-${appRows('./')}
-    </ul>
-  </section>
-
-  ${siteFooter('')}
-</main>
+${siteFooter('')}
 
 <script src="script.js"></script>
 </body>
@@ -186,14 +160,21 @@ ${appRows('./')}
 
 /* ------------------------------------------------------------------ app page */
 function downloadBlock(a) {
+  const b = builds[a.slug];
   const d = a.download;
-  const primary = d.kind === 'release'
-    ? `<a class="btn btn-primary" href="${d.url}">Download the latest APK</a>
-       <p class="fine">From GitHub Releases. Open it on the phone and allow the install.</p>`
-    : `<a class="btn btn-primary" href="${d.url}">Latest build on GitHub</a>
+  let primary;
+  if (b && b.apk) {
+    primary = `<a class="btn btn-primary" href="${esc(b.apk)}">Download build ${b.number}</a>
+       <p class="fine">The newest build, ${esc(longDate(b.published))}. Open the APK on the phone and allow the install. <a href="${esc(b.page)}">Release notes</a></p>`;
+  } else if (d.kind === 'release' || (b && b.page)) {
+    primary = `<a class="btn btn-primary" href="${esc(b && b.page ? b.page : d.url)}">Download the latest APK</a>
+       <p class="fine">From GitHub Releases. Open it on the phone and allow the install.</p>`;
+  } else {
+    primary = `<a class="btn btn-primary" href="${d.url}">Latest build on GitHub</a>
        <p class="fine">Built by GitHub Actions on every change: open the newest green run and download the APK (a GitHub sign-in is needed; it comes zipped).</p>`;
+  }
   return `${primary}
-    <a class="btn" href="https://github.com/cerniera-studio/${a.repo}">Source on GitHub</a>
+    <a class="btn" href="https://github.com/${ORG}/${a.repo}">Source on GitHub</a>
     <p class="soon"><span class="lamp" aria-hidden="true"></span>Google Play: coming soon</p>`;
 }
 
@@ -203,13 +184,13 @@ function appPage(a, i) {
   return `${head({ title: `${a.name} · ${SITE.studio}`, description: a.line, base: '../' })}
 <body class="page">
 <header class="page-top">
-  <a href="../index.html" class="back"><span aria-hidden="true">←</span> ${esc(SITE.studio)}</a>
+  <a href="../index.html#apps" class="back"><span aria-hidden="true">←</span> ${esc(SITE.studio)}</a>
   <span>${num(i)} / ${String(count).padStart(2, '0')}</span>
 </header>
 
 <main class="app-page">
   <section class="app-hero">
-    <span class="eyebrow">Cornerstone ${num(i)} · ${esc(a.kind)}</span>
+    <span class="eyebrow">${ROLE_NAME[a.role]} · ${esc(a.kind)}</span>
     <h1 class="display app-title">${esc(a.name)}</h1>
     <p class="app-tagline">${esc(a.line)}</p>
     <div class="rule" aria-hidden="true"></div>
@@ -322,7 +303,7 @@ function privacyIndex() {
   return `${head({ title: `Privacy · ${SITE.studio}`, description: `How ${SITE.studio}’s apps handle your information.`, base: '' })}
 <body class="page">
 <header class="page-top">
-  <a href="index.html" class="back"><span aria-hidden="true">←</span> ${esc(SITE.studio)}</a>
+  <a href="index.html#apps" class="back"><span aria-hidden="true">←</span> ${esc(SITE.studio)}</a>
   <span>Privacy</span>
 </header>
 
@@ -351,8 +332,64 @@ ${siteFooter('')}
 `;
 }
 
+/* ------------------------------------------------------------------ builds */
+// The newest release on main for each app: a release, not a pre-release (branch builds are
+// pre-releases, and only main is the build). Same source Officina reads.
+async function fetchBuilds() {
+  const token = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
+  const headers = { 'Accept': 'application/vnd.github+json', 'User-Agent': 'cerniera-site' };
+  if (token) headers.Authorization = `Bearer ${token}`;
+  const out = {};
+  for (const a of apps) {
+    try {
+      const res = await fetch(`https://api.github.com/repos/${ORG}/${a.repo}/releases/latest`, { headers });
+      if (!res.ok) { console.warn(`  ${a.repo}: no release (${res.status})`); continue; }
+      const r = await res.json();
+      const apk = (r.assets || []).find((x) => /\.apk$/i.test(x.name));
+      const n = /(\d+)$/.exec(r.tag_name || '');
+      out[a.slug] = {
+        tag: r.tag_name,
+        number: n ? Number(n[1]) : null,
+        published: r.published_at,
+        page: r.html_url,
+        apk: apk ? apk.browser_download_url : null,
+      };
+      console.log(`  ${a.repo}: ${r.tag_name}${apk ? '' : ' (no APK attached)'}`);
+    } catch (e) {
+      console.warn(`  ${a.repo}: ${e.message}`);
+    }
+  }
+  // Keep what we knew for any app GitHub didn't answer for this time.
+  const old = fs.existsSync(BUILDS_FILE) ? JSON.parse(fs.readFileSync(BUILDS_FILE, 'utf8')) : {};
+  const merged = { ...old, ...out };
+  fs.writeFileSync(BUILDS_FILE, JSON.stringify(merged, null, 2) + '\n');
+  return merged;
+}
+
+function appsJson() {
+  return JSON.stringify(apps.map((a) => ({
+    slug: a.slug,
+    name: a.name,
+    repo: `${ORG}/${a.repo}`,
+    role: a.role,
+    kind: a.kind,
+    line: a.line,
+    page: `https://${ORG}.github.io/apps/${a.slug}.html`,
+    build: builds[a.slug] || null,
+  })), null, 2) + '\n';
+}
+
 /* ------------------------------------------------------------------ write */
-write('index.html', home());
-apps.forEach((a, i) => write(`apps/${a.slug}.html`, appPage(a, i)));
-apps.forEach((a) => write(`privacy/${a.slug}.html`, privacyPage(a)));
-write('privacy.html', privacyIndex());
+(async () => {
+  if (process.argv.includes('--fetch')) {
+    console.log('reading the newest releases');
+    builds = await fetchBuilds();
+  } else if (fs.existsSync(BUILDS_FILE)) {
+    builds = JSON.parse(fs.readFileSync(BUILDS_FILE, 'utf8'));
+  }
+  write('index.html', home());
+  apps.forEach((a, i) => write(`apps/${a.slug}.html`, appPage(a, i)));
+  apps.forEach((a) => write(`privacy/${a.slug}.html`, privacyPage(a)));
+  write('privacy.html', privacyIndex());
+  write('apps.json', appsJson());
+})();

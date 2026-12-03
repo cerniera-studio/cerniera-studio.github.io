@@ -1,120 +1,225 @@
 (() => {
-  const DEFAULT_PICK = 'sveglia';
+  const root = document.documentElement;
 
-  /* ---------- cornerstones lists: the hovered or focused app shows its line ---------- */
-  document.querySelectorAll('[data-apps]').forEach((list) => {
-    const rows = [...list.querySelectorAll('.app')];
-    const pick = (id) => rows.forEach((row) => {
-      const on = row.dataset.id === id;
-      row.classList.toggle('is-picked', on);
-      row.querySelector('.app-line').hidden = !on;
-    });
-    rows.forEach((row) => {
-      const select = () => pick(row.dataset.id);
-      row.addEventListener('mouseenter', select);
-      row.addEventListener('focus', select);
-    });
-    pick(rows.some((r) => r.dataset.id === DEFAULT_PICK) ? DEFAULT_PICK : rows[0]?.dataset.id);
-  });
+  /* ---------- Concentrato: fast scrolling lets the labels at the edge step back ---------- */
+  let lastY = window.scrollY, lastT = performance.now(), calm = 1, calmFrame = 0;
+  function calmTick() {
+    calmFrame = 0;
+    const now = performance.now(), dt = Math.max(16, now - lastT);
+    const v = Math.abs(window.scrollY - lastY) / dt;          // px per ms
+    lastY = window.scrollY; lastT = now;
+    const target = Math.min(1, Math.max(0.2, 1 - (v - 0.6) / 2.2));
+    calm += (target - calm) * 0.25;
+    root.style.setProperty('--calm', calm.toFixed(3));
+    if (Math.abs(target - calm) > 0.01 || v > 0) calmFrame = requestAnimationFrame(calmTick);
+  }
+  window.addEventListener('scroll', () => { if (!calmFrame) calmFrame = requestAnimationFrame(calmTick); }, { passive: true });
 
-  if (!document.getElementById('fold')) return;
+  const device = document.getElementById('device');
+  if (!device) return;
 
   /* ---------- the fold ---------- */
-  const fold = document.getElementById('fold');
-  const stage = document.getElementById('stage');
   const $ = (id) => document.getElementById(id);
-  const book = $('book'), leafL = $('leafLeft'), leafR = $('leafRight');
-  const cover = $('cover'), doctrine = $('doctrine'), teaser = $('teaser');
-  const corner = $('cornerstones'), shade = $('shade'), hinge = $('hinge'), aura = $('aura');
-  const cue = $('cue'), stageFoot = $('stageFoot'), counter = $('counter'), cueText = $('cueText');
-
+  const cover = $('cover'), inner = $('inner'), toggle = $('toggle'), openCue = $('openCue');
+  const leafA = $('leafA'), leafB = $('leafB'), shade = $('leafShade'), crease = $('crease');
   const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+
   const clamp = (v) => Math.min(1, Math.max(0, v));
-  const seg = (p, a, b) => clamp((p - a) / (b - a));
+  const seg = (t, a, b) => clamp((t - a) / (b - a));
   const ease = (t) => t * t * (3 - 2 * t);
   const lerp = (a, b, t) => a + (b - a) * t;
+  const EASE = 'cubic-bezier(.2, 0, 0, 1)';            // the Kit's ease
 
-  function fit() {
-    const s = Math.min(window.innerWidth / 1440, window.innerHeight / 900, 1.25);
-    stage.style.setProperty('--s', s.toFixed(4));
+  // The screen is itself a cover screen when it is narrow (a phone, the Fold folded) or short
+  // (the cover turned). There the membrane parts at the crease; elsewhere the book unfolds.
+  const coverScreen = () => window.innerWidth <= 600 || window.innerHeight <= 520;
+
+  let state = 'closed', busy = false;
+
+  function setState(s) {
+    state = s;
+    device.dataset.state = s;
+    const open = s === 'open';
+    toggle.textContent = open ? 'Close' : 'Open';
+    toggle.setAttribute('aria-expanded', String(open));
   }
 
-  function progress() {
-    if (reduce.matches) return 1;
-    const range = fold.offsetHeight - window.innerHeight;
-    if (range <= 0) return 1;
-    return clamp((window.scrollY - fold.offsetTop) / range);
+  function rect(el) { const r = el.getBoundingClientRect(); return { x: r.left, y: r.top, w: r.width, h: r.height }; }
+
+  // Measure the cover (closed) and the main screen (open) without painting either change.
+  function measure() {
+    const was = device.dataset.state;
+    device.dataset.state = 'closed';
+    const C = rect(cover);
+    device.dataset.state = 'moving';
+    inner.style.visibility = 'hidden';
+    const T = rect(inner);
+    inner.style.visibility = '';
+    device.dataset.state = was;
+    T.h = Math.min(T.h, window.innerHeight - T.y - 12);   // the part of it on screen
+    return { C, T };
   }
 
-  let lastPhase = '';
-  function render(p) {
-    const open = ease(seg(p, 0.12, 0.55));     // leaf swings −180° → 0°
-    const slide = ease(seg(p, 0.12, 0.45));    // book centres on the hinge
-    const grow = ease(seg(p, 0.58, 0.86));     // leaves widen into the spread
-    const cornerCut = seg(p, 0.12, 0.25);
+  function place(el, x, y, w, h) {
+    el.style.left = `${x}px`; el.style.top = `${y}px`;
+    el.style.width = `${w}px`; el.style.height = `${h}px`;
+  }
 
-    const W = lerp(300, 560, grow);
-    const H = lerp(660, 700, grow);
-    const top = lerp(100, 96, grow);
+  // t runs 0 (closed) → 1 (open)
+  function drawBook(t, C, T) {
+    const swing = ease(seg(t, 0.04, 0.62));
+    const slide = ease(seg(t, 0.04, 0.56));
+    const grow = ease(seg(t, 0.46, 0.96));
+    const cut = seg(t, 0, 0.12);
 
-    book.style.transform = `translateX(${lerp(150, 0, slide)}px)`;
+    const hx = lerp(C.x + C.w, T.x + T.w / 2, slide);
+    const w = lerp(C.w, T.w / 2, grow);
+    const h = lerp(C.h, T.h, grow);
+    const y = lerp(C.y, T.y, grow);
+    const r = 30 * (1 - cut);
 
-    Object.assign(leafL.style, {
-      left: `${720 - W}px`, top: `${top}px`, width: `${W}px`, height: `${H}px`,
-      borderRadius: `30px ${30 * (1 - cornerCut)}px ${30 * (1 - cornerCut)}px 30px`,
-      borderRightColor: `rgba(246,241,230,${0.12 * (1 - cornerCut)})`
-    });
-    Object.assign(leafR.style, {
-      top: `${top}px`, width: `${W - 2}px`, height: `${H}px`,
-      transform: `rotateY(${-180 * (1 - open)}deg)`,
-      boxShadow: `${30 * (1 - grow)}px 30px 60px rgba(0,0,0,${lerp(0.5, 0.3, grow)})`
-    });
-    shade.style.opacity = (0.9 * (1 - open)).toFixed(3);
+    place(leafA, hx - w, y, w, h);
+    leafA.style.borderRadius = `30px ${r}px ${r}px 30px`;
+    leafA.style.borderRightColor = `rgba(246,241,230,${0.12 * (1 - cut)})`;
+    leafA.style.transform = '';
+    leafA.style.opacity = '1';
 
-    // Layers crossfade: cover → (dimmed) → doctrine; teaser → cornerstones
-    cover.style.opacity = ((1 - 0.65 * seg(p, 0.12, 0.5)) * (1 - seg(p, 0.58, 0.68))).toFixed(3);
-    doctrine.style.opacity = seg(p, 0.7, 0.88).toFixed(3);
-    teaser.style.opacity = (1 - seg(p, 0.58, 0.68)).toFixed(3);
-    corner.style.opacity = seg(p, 0.72, 0.9).toFixed(3);
+    place(leafB, hx, y, w, h);
+    leafB.style.borderRadius = '0 30px 30px 0';
+    leafB.style.borderLeft = 'none';
+    leafB.style.transformOrigin = '0% 50%';
+    leafB.style.transform = `rotateY(${-180 * (1 - swing)}deg)`;
+    leafB.style.opacity = '1';
+    shade.style.opacity = (0.75 * (1 - swing)).toFixed(3);
 
-    // Hinge brightens while the leaf is in motion
-    const flare = Math.sin(Math.PI * open) * (1 - grow);
-    hinge.style.top = `${top + 30 * (1 - flare)}px`;
-    hinge.style.height = `${H - 60 * (1 - flare) - 24 * flare}px`;
-    hinge.style.setProperty('--hinge-core', flare > 0.05 ? `rgba(247,230,194,${0.9 + 0.1 * flare})` : `rgba(217,187,134,${lerp(0.9, 0.7, grow)})`);
-    hinge.style.setProperty('--hinge-blur', `${18 + 10 * flare}px`);
-    hinge.style.setProperty('--hinge-spread', `${2 + 4 * flare}px`);
-    hinge.style.setProperty('--hinge-alpha', `${lerp(0.35, 0.25, grow) + 0.1 * flare}`);
-    aura.style.opacity = flare.toFixed(3);
+    const flare = Math.sin(Math.PI * swing);
+    crease.style.setProperty('--crease-dir', '180deg');
+    place(crease, hx - 1, y + h * 0.06, 2, h * 0.88);
+    crease.style.opacity = (0.55 + 0.45 * flare).toFixed(3);
+    crease.style.boxShadow = `0 0 ${18 + 14 * flare}px ${2 + 5 * flare}px rgba(217,187,134,${0.3 + 0.25 * flare})`;
+  }
 
-    const phase = p < 0.12 ? '01' : grow < 0.5 ? '02' : '03';
-    if (phase !== lastPhase) {
-      lastPhase = phase;
-      counter.textContent = phase;
-      cueText.textContent = phase === '01' ? 'Scroll to open' : 'Keep going';
-      cue.hidden = phase === '03';
-      stageFoot.hidden = phase !== '03';
-      corner.style.pointerEvents = phase === '03' ? 'auto' : 'none';
+  // The membrane: a lens of light on the crease, then the cover parts on it.
+  function drawMembrane(t, C) {
+    const lens = Math.sin(Math.PI * seg(t, 0, 0.5));
+    const part = ease(seg(t, 0.22, 1));
+    const mid = C.y + C.h / 2;
+    const travel = C.h / 2 + 24;
+
+    place(leafA, C.x, C.y, C.w, C.h / 2);
+    leafA.style.borderRadius = '26px 26px 0 0';
+    leafA.style.borderBottom = 'none';
+    leafA.style.transform = `translateY(${-travel * part}px)`;
+    leafA.style.opacity = (1 - seg(t, 0.55, 1)).toFixed(3);
+
+    place(leafB, C.x, mid, C.w, C.h / 2);
+    leafB.style.borderRadius = '0 0 26px 26px';
+    leafB.style.borderTop = 'none';
+    leafB.style.borderLeft = '';
+    leafB.style.transformOrigin = '50% 0%';
+    leafB.style.transform = `translateY(${travel * part}px)`;
+    leafB.style.opacity = (1 - seg(t, 0.55, 1)).toFixed(3);
+    shade.style.opacity = '0';
+
+    crease.style.setProperty('--crease-dir', '90deg');
+    const cw = C.w * (0.5 + 0.38 * lens);
+    place(crease, C.x + (C.w - cw) / 2, mid - 1, cw, 2);
+    crease.style.opacity = (lens * (1 - part)).toFixed(3);
+    crease.style.boxShadow = `0 0 ${18 + 16 * lens}px ${2 + 6 * lens}px rgba(217,187,134,${0.3 + 0.3 * lens})`;
+
+    inner.style.opacity = seg(t, 0.3, 0.9).toFixed(3);
+  }
+
+  function resetLeaves() {
+    [leafA, leafB].forEach((l) => { l.removeAttribute('style'); });
+    crease.removeAttribute('style');
+    shade.style.opacity = '0';
+    inner.style.opacity = '';
+    inner.style.visibility = '';
+  }
+
+  function run(forward) {
+    if (busy) return;
+    const target = forward ? 'open' : 'closed';
+    if (state === target) return;
+    busy = true;
+    window.scrollTo(0, 0);
+
+    if (reduce.matches) {
+      setState(target);
+      (forward ? inner : cover).animate([{ opacity: 0 }, { opacity: 1 }], { duration: 220, easing: EASE });
+      done(forward);
+      return;
+    }
+
+    const membrane = coverScreen();
+    const { C, T } = measure();
+    const duration = membrane ? 900 : 1250;
+
+    const begin = () => {
+      setState('moving');
+      device.classList.toggle('membrane', membrane);
+      if (membrane) inner.style.visibility = 'visible';
+      const start = performance.now();
+      const frame = (now) => {
+        const k = clamp((now - start) / duration);
+        const t = forward ? k : 1 - k;
+        membrane ? drawMembrane(t, C) : drawBook(t, C, T);
+        if (k < 1) { requestAnimationFrame(frame); return; }
+        resetLeaves();
+        device.classList.remove('membrane');
+        setState(target);
+        const arriving = forward ? inner : cover;
+        if (!membrane || !forward) arriving.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260, easing: EASE });
+        done(forward);
+      };
+      membrane ? drawMembrane(forward ? 0 : 1, C) : drawBook(forward ? 0 : 1, C, T);
+      requestAnimationFrame(frame);
+    };
+
+    // Concentrato: what's on the screen being left falls away first, quickly.
+    const leaving = forward ? cover : inner;
+    const fade = leaving.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160, easing: EASE, fill: 'forwards' });
+    fade.onfinish = () => { begin(); fade.cancel(); };
+  }
+
+  function done(forward) {
+    busy = false;
+    history.replaceState(null, '', forward ? '#apps' : location.pathname);
+    if (forward) {
+      const first = inner.querySelector('.eyebrow');
+      if (first) { first.setAttribute('tabindex', '-1'); first.focus({ preventScroll: true }); }
+    } else {
+      openCue.focus({ preventScroll: true });
     }
   }
 
-  let queued = false;
-  function update() {
-    if (queued) return;
-    queued = true;
-    requestAnimationFrame(() => { queued = false; render(progress()); });
-  }
+  const open = () => run(true);
+  const close = () => run(false);
 
-  // Keyboard users tabbing into the book get it opened for them
-  fold.addEventListener('focusin', () => {
-    if (progress() < 1) {
-      window.scrollTo({ top: fold.offsetTop + fold.offsetHeight - window.innerHeight, behavior: reduce.matches ? 'auto' : 'smooth' });
-    }
+  toggle.addEventListener('click', () => (state === 'open' ? close() : open()));
+  openCue.addEventListener('click', open);
+
+  // Reaching to scroll the cover opens it.
+  window.addEventListener('wheel', (e) => { if (state === 'closed' && e.deltaY > 6) open(); }, { passive: true });
+  let touchY = null;
+  window.addEventListener('touchstart', (e) => { touchY = e.touches[0].clientY; }, { passive: true });
+  window.addEventListener('touchmove', (e) => {
+    if (state === 'closed' && touchY !== null && touchY - e.touches[0].clientY > 36) { touchY = null; open(); }
+  }, { passive: true });
+  window.addEventListener('keydown', (e) => {
+    if (state !== 'closed' || e.target.closest('button, a, input')) return;
+    if (['ArrowDown', 'PageDown', ' ', 'Spacebar'].includes(e.key)) { e.preventDefault(); open(); }
   });
 
-  window.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', () => { fit(); update(); });
-  reduce.addEventListener?.('change', update);
-  fit();
-  render(progress());
+  // Unfolding the phone itself: the screen goes from cover-narrow to main-wide. Play the fold.
+  let lastW = window.innerWidth;
+  window.addEventListener('resize', () => {
+    const w = window.innerWidth;
+    if (state === 'closed' && lastW <= 600 && w >= 700) open();
+    lastW = w;
+  });
+
+  // Arriving at #apps (from an app page's back link) lands on the main screen, already open.
+  setState(location.hash === '#apps' ? 'open' : 'closed');
 })();
