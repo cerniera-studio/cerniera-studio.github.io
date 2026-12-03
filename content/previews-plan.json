@@ -1,0 +1,122 @@
+{
+  "cielo": {
+    "build": 47,
+    "shots": []
+  },
+  "fold-motion": {
+    "build": 148,
+    "shots": []
+  },
+  "fold-taskbar": {
+    "build": 177,
+    "shots": []
+  },
+  "fold-widgets": {
+    "build": 153,
+    "shots": []
+  },
+  "nastro": {
+    "build": 78,
+    "shots": []
+  },
+  "solco": {
+    "build": 78,
+    "shots": [
+      {
+        "name": "shot-shape-cover-landscape-sipario.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-78/shot-shape-cover-landscape-sipario.png",
+        "label": "Cover screen"
+      },
+      {
+        "name": "shot-shape-cover-landscape-solco.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-78/shot-shape-cover-landscape-solco.png",
+        "label": "Cover screen"
+      },
+      {
+        "name": "shot-shape-cover-landscape-wp-catenaria.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-78/shot-shape-cover-landscape-wp-catenaria.png",
+        "label": "Cover screen"
+      },
+      {
+        "name": "shot-shape-cover-landscape-wp-deserto.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-78/shot-shape-cover-landscape-wp-deserto.png",
+        "label": "Cover screen"
+      }
+    ]
+  },
+  "nodo": {
+    "build": 107,
+    "shots": [
+      {
+        "name": "shot-shape-cover-landscape-detail.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-107/shot-shape-cover-landscape-detail.png",
+        "label": "Cover screen"
+      },
+      {
+        "name": "shot-shape-cover-landscape.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-107/shot-shape-cover-landscape.png",
+        "label": "Cover screen"
+      },
+      {
+        "name": "shot-shape-cover-portrait-detail.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-107/shot-shape-cover-portrait-detail.png",
+        "label": "Cover screen"
+      },
+      {
+        "name": "shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-107/shot-shape-cover-portrait.png",
+        "label": "Cover screen"
+      }
+    ]
+  },
+  "riserva": {
+    "build": 38,
+    "shots": [
+      {
+        "name": "shot-shape-cover-landscape.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-38/shot-shape-cover-landscape.png",
+        "label": "Cover screen"
+      },
+      {
+        "name": "shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-38/shot-shape-cover-portrait.png",
+        "label": "Cover screen"
+      },
+      {
+        "name": "shot-shape-main-landscape.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-38/shot-shape-main-landscape.png",
+        "label": "Main screen"
+      },
+      {
+        "name": "shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-38/shot-shape-main-portrait.png",
+        "label": "Main screen"
+      }
+    ]
+  },
+  "sveglia": {
+    "build": 58,
+    "shots": [
+      {
+        "name": "shot-shape-cover-landscape-bedside.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-58/shot-shape-cover-landscape-bedside.png",
+        "label": "Cover screen"
+      },
+      {
+        "name": "shot-shape-cover-landscape-chrono-set-timer.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-58/shot-shape-cover-landscape-chrono-set-timer.png",
+        "label": "Cover screen"
+      },
+      {
+        "name": "shot-shape-cover-landscape-chrono-set.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-58/shot-shape-cover-landscape-chrono-set.png",
+        "label": "Cover screen"
+      },
+      {
+        "name": "shot-shape-cover-landscape-chrono-stopwatch.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-58/shot-shape-cover-landscape-chrono-stopwatch.png",
+        "label": "Cover screen"
+      }
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "cielo": {
+    "build": 47,
+    "at": 1796329489,
+    "shots": []
+  },
+  "fold-motion": {
+    "build": 148,
+    "at": 1796329489,
+    "shots": []
+  },
+  "fold-taskbar": {
+    "build": 177,
+    "at": 1796329489,
+    "shots": []
+  },
+  "fold-widgets": {
+    "build": 153,
+    "at": 1796329489,
+    "shots": []
+  },
+  "nastro": {
+    "build": 78,
+    "at": 1796329489,
+    "shots": []
+  },
+  "solco": {
+    "build": 78,
+    "at": 1796329489,
+    "shots": [
+      {
+        "src": "previews/solco/1.webp",
+        "w": 1306,
+        "h": 560,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-landscape-sipario.png"
+      },
+      {
+        "src": "previews/solco/2.webp",
+        "w": 1306,
+        "h": 560,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-landscape-solco.png"
+      },
+      {
+        "src": "previews/solco/3.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-landscape-wp-catenaria.png"
+      },
+      {
+        "src": "previews/solco/4.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-landscape-wp-deserto.png"
+      }
+    ]
+  },
+  "nodo": {
+    "build": 107,
+    "at": 1796329489,
+    "shots": [
+      {
+        "src": "previews/nodo/1.webp",
+        "w": 1306,
+        "h": 560,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-landscape-detail.png"
+      },
+      {
+        "src": "previews/nodo/2.webp",
+        "w": 1306,
+        "h": 560,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-landscape.png"
+      },
+      {
+        "src": "previews/nodo/3.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-portrait-detail.png"
+      },
+      {
+        "src": "previews/nodo/4.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-portrait.png"
+      }
+    ]
+  },
+  "riserva": {
+    "build": 38,
+    "at": 1796329489,
+    "shots": [
+      {
+        "src": "previews/riserva/1.webp",
+        "w": 1306,
+        "h": 560,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-landscape.png"
+      },
+      {
+        "src": "previews/riserva/2.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-portrait.png"
+      },
+      {
+        "src": "previews/riserva/3.webp",
+        "w": 584,
+        "h": 560,
+        "label": "Main screen",
+        "from": "shot-shape-main-landscape.png"
+      },
+      {
+        "src": "previews/riserva/4.webp",
+        "w": 560,
+        "h": 584,
+        "label": "Main screen",
+        "from": "shot-shape-main-portrait.png"
+      }
+    ]
+  },
+  "sveglia": {
+    "build": 58,
+    "at": 1796329489,
+    "shots": [
+      {
+        "src": "previews/sveglia/1.webp",
+        "w": 1306,
+        "h": 560,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-landscape-bedside.png"
+      },
+      {
+        "src": "previews/sveglia/2.webp",
+        "w": 1306,
+        "h": 560,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-landscape-chrono-set-timer.png"
+      },
+      {
+        "src": "previews/sveglia/3.webp",
+        "w": 1306,
+        "h": 560,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-landscape-chrono-set.png"
+      },
+      {
+        "src": "previews/sveglia/4.webp",
+        "w": 1306,
+        "h": 560,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-landscape-chrono-stopwatch.png"
+      }
+    ]
+  }
+}
