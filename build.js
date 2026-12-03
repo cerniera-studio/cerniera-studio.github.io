@@ -195,7 +195,7 @@ function previewStrip(a) {
   <section class="previews" aria-labelledby="previews-title">
     <h2 class="eyebrow" id="previews-title">On the screen</h2>
     <ul class="preview-row">
-${p.shots.map((s) => `      <li><figure class="preview ${s.bare ? 'is-bare' : s.w > s.h ? 'is-wide' : 'is-tall'}">
+${p.shots.map((s) => `      <li><figure class="preview ${s.bare ? 'is-bare' : s.w > s.h * 1.2 ? 'is-wide' : s.w > s.h * 0.8 ? 'is-square' : 'is-tall'}">
         <a href="../${esc(s.src)}" class="preview-glass"><img src="../${esc(s.src)}" width="${s.w}" height="${s.h}" loading="lazy" alt="${esc(a.name)}: ${esc(s.label)}"></a>
         <figcaption class="caps">${esc(s.label)}</figcaption>
       </figure></li>`).join('\n')}
