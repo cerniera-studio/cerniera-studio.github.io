@@ -1,0 +1,41 @@
+# Keeps the site in step with the apps: reads each app's newest release on main (the same
+# releases Officina installs from), rebuilds the pages and apps.json, and commits any change.
+name: Rack
+
+on:
+  schedule:
+    - cron: '17 * * * *'        # hourly
+  workflow_dispatch:
+  repository_dispatch:
+    types: [app-released]       # an app's build can ask for an immediate refresh
+  push:
+    branches: [main]
+    paths: ['content/apps.js', 'build.js']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rack
+  cancel-in-progress: false
+
+jobs:
+  rack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Read the newest releases and build
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node build.js --fetch
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet; then echo "Nothing new."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Rack: newest builds"
+          git push

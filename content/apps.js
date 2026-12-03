@@ -1,4 +1,6 @@
-// The Cerniera portfolio. Every fact here comes from the app's own repository
+// The Cerniera portfolio. Order here doesn't matter: the site lists the cornerstones, then the
+// complementary apps, each alphabetically. role is 'cornerstone' or 'complementary'.
+// Every fact here comes from the app's own repository
 // (README, AndroidManifest.xml, source). Edit this file, then run `node build.js`.
 
 const GH = 'https://github.com/cerniera-studio';
@@ -16,6 +18,7 @@ const OPEN_METEO = {
 module.exports = [
   {
     slug: 'solco',
+    role: 'cornerstone',
     name: 'Solco',
     repo: 'Solco',
     kind: 'Live wallpaper',
@@ -46,6 +49,7 @@ module.exports = [
   },
   {
     slug: 'fold-widgets',
+    role: 'cornerstone',
     name: 'Fold Widgets',
     repo: 'fold-widgets',
     kind: 'Cover-screen widgets',
@@ -77,6 +81,7 @@ module.exports = [
   },
   {
     slug: 'nastro',
+    role: 'cornerstone',
     name: 'Nastro',
     repo: 'Nastro',
     kind: 'Music player',
@@ -101,6 +106,7 @@ module.exports = [
   },
   {
     slug: 'sveglia',
+    role: 'complementary',
     name: 'Sveglia',
     repo: 'sveglia',
     kind: 'Alarm clock',
@@ -128,6 +134,7 @@ module.exports = [
   },
   {
     slug: 'cielo',
+    role: 'cornerstone',
     name: 'Cielo',
     repo: 'Cielo',
     kind: 'Weather',
@@ -153,6 +160,7 @@ module.exports = [
   },
   {
     slug: 'fold-motion',
+    role: 'cornerstone',
     name: 'Fold Motion',
     repo: 'fold-motion',
     kind: 'Fold transitions',
@@ -176,6 +184,7 @@ module.exports = [
   },
   {
     slug: 'nodo',
+    role: 'complementary',
     name: 'Nodo',
     repo: 'nodo',
     kind: 'Reminders',
@@ -200,6 +209,7 @@ module.exports = [
   },
   {
     slug: 'riserva',
+    role: 'complementary',
     name: 'Riserva',
     repo: 'Riserva',
     kind: 'Battery gauge',
@@ -223,6 +233,7 @@ module.exports = [
   },
   {
     slug: 'fold-taskbar',
+    role: 'cornerstone',
     name: 'Fold Taskbar',
     repo: 'fold-taskbar',
     kind: 'Taskbar',

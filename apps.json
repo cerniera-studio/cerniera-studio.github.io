@@ -1,0 +1,92 @@
+[
+  {
+    "slug": "cielo",
+    "name": "Cielo",
+    "repo": "cerniera-studio/Cielo",
+    "role": "cornerstone",
+    "kind": "Weather",
+    "line": "The week’s weather, drawn as a sky.",
+    "page": "https://cerniera-studio.github.io/apps/cielo.html",
+    "build": null
+  },
+  {
+    "slug": "fold-motion",
+    "name": "Fold Motion",
+    "repo": "cerniera-studio/fold-motion",
+    "role": "cornerstone",
+    "kind": "Fold transitions",
+    "line": "A membrane that parts at the crease each time the phone opens.",
+    "page": "https://cerniera-studio.github.io/apps/fold-motion.html",
+    "build": null
+  },
+  {
+    "slug": "fold-taskbar",
+    "name": "Fold Taskbar",
+    "repo": "cerniera-studio/fold-taskbar",
+    "role": "cornerstone",
+    "kind": "Taskbar",
+    "line": "A taskbar that works with any launcher, and rests as a single line of trim.",
+    "page": "https://cerniera-studio.github.io/apps/fold-taskbar.html",
+    "build": null
+  },
+  {
+    "slug": "fold-widgets",
+    "name": "Fold Widgets",
+    "repo": "cerniera-studio/fold-widgets",
+    "role": "cornerstone",
+    "kind": "Cover-screen widgets",
+    "line": "Music, agenda, weather and the month for the cover screen, in glass that reads the wallpaper behind it.",
+    "page": "https://cerniera-studio.github.io/apps/fold-widgets.html",
+    "build": null
+  },
+  {
+    "slug": "nastro",
+    "name": "Nastro",
+    "repo": "cerniera-studio/Nastro",
+    "role": "cornerstone",
+    "kind": "Music player",
+    "line": "A cassette Walkman for the music on your phone. The fold is the door.",
+    "page": "https://cerniera-studio.github.io/apps/nastro.html",
+    "build": null
+  },
+  {
+    "slug": "solco",
+    "name": "Solco",
+    "repo": "cerniera-studio/Solco",
+    "role": "cornerstone",
+    "kind": "Live wallpaper",
+    "line": "A live wallpaper of grain and light, moved only by the fold, your finger and the sun.",
+    "page": "https://cerniera-studio.github.io/apps/solco.html",
+    "build": null
+  },
+  {
+    "slug": "nodo",
+    "name": "Nodo",
+    "repo": "cerniera-studio/nodo",
+    "role": "complementary",
+    "kind": "Reminders",
+    "line": "Reminders as knots on one thread. The crease is now.",
+    "page": "https://cerniera-studio.github.io/apps/nodo.html",
+    "build": null
+  },
+  {
+    "slug": "riserva",
+    "name": "Riserva",
+    "repo": "cerniera-studio/Riserva",
+    "role": "complementary",
+    "kind": "Battery gauge",
+    "line": "A fuel gauge for the two screens, with a reserve lamp that says when to stay folded.",
+    "page": "https://cerniera-studio.github.io/apps/riserva.html",
+    "build": null
+  },
+  {
+    "slug": "sveglia",
+    "name": "Sveglia",
+    "repo": "cerniera-studio/sveglia",
+    "role": "complementary",
+    "kind": "Alarm clock",
+    "line": "An alarm that wakes you with a dawn, and stops when you fold the phone.",
+    "page": "https://cerniera-studio.github.io/apps/sveglia.html",
+    "build": null
+  }
+]
