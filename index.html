@@ -20,12 +20,18 @@
 
 <main class="device" id="device" data-state="closed">
   <div class="book" id="book" aria-hidden="true">
-    <div class="leaf leaf-a" id="leafA"></div>
-    <div class="leaf leaf-b" id="leafB"><div class="leaf-shade" id="leafShade"></div></div>
-    <div class="crease" id="crease"></div>
+    <div class="pages" id="pages">
+      <div class="leaf leaf-b" id="leafB"></div>
+      <div class="leaf leaf-a" id="leafA">
+        <div class="face face-front" id="faceFront"></div>
+        <div class="face face-back"><div class="leaf-shade" id="leafShade"></div></div>
+      </div>
+      <div class="crease" id="crease"></div>
+    </div>
   </div>
 
   <section class="screen cover" id="cover" aria-labelledby="studio-title">
+    <span class="camera" aria-hidden="true"></span>
     <div class="stack-14">
       <span class="eyebrow">Studio · Leeds</span>
       <h1 class="display cover-title" id="studio-title">Cerniera</h1>
