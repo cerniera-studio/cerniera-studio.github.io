@@ -19,12 +19,11 @@ module.exports = [
   {
     slug: 'solco',
     role: 'cornerstone',
-    // Previews: chosen by hand from the emulator's pictures (from: 'release' = the newest build on main;
-    // from: 'branch' = the app's screenshots branch). bare: a widget, shown without the phone around it.
+    // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
+    // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
+      { from: 'release', path: 'shot-preview-solco.png', label: 'Cover screen' },
       { from: 'release', path: 'shot-shape-main-portrait-solco.png', label: 'Main screen' },
-      { from: 'release', path: 'shot-preview-solco.png', label: 'The wallpaper' },
-      { from: 'release', path: 'shot-shape-main-landscape-solco.png', label: 'Main screen, turned' },
     ],
     name: 'Solco',
     repo: 'Solco',
@@ -57,13 +56,12 @@ module.exports = [
   {
     slug: 'fold-widgets',
     role: 'cornerstone',
-    // Previews: chosen by hand from the emulator's pictures (from: 'release' = the newest build on main;
-    // from: 'branch' = the app's screenshots branch). bare: a widget, shown without the phone around it.
+    // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
+    // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'previews/preview_music_poster.png', label: 'Music', bare: true },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'previews/preview_agenda_list.png', label: 'Agenda', bare: true },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'previews/preview_weather_forecast.png', label: 'Weather', bare: true },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'previews/preview_month_full.png', label: 'Month', bare: true },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: '1-cover-portrait-preview.png', label: 'Cover screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: '3-main-portrait-preview.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: '4-main-landscape-preview.png', label: 'Main screen' },
     ],
     name: 'Fold Widgets',
     repo: 'fold-widgets',
@@ -97,6 +95,12 @@ module.exports = [
   {
     slug: 'nastro',
     role: 'cornerstone',
+    // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
+    // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
+    previews: [
+      { from: 'release', path: 'showcase-cover-still.png', label: 'Cover screen' },
+      { from: 'release', path: 'showcase-main-open.png', label: 'Main screen' },
+    ],
     name: 'Nastro',
     repo: 'Nastro',
     kind: 'Music player',
@@ -122,12 +126,12 @@ module.exports = [
   {
     slug: 'sveglia',
     role: 'complementary',
-    // Previews: chosen by hand from the emulator's pictures (from: 'release' = the newest build on main;
-    // from: 'branch' = the app's screenshots branch). bare: a widget, shown without the phone around it.
+    // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
+    // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'release', path: 'shot-bedside-SKY.png', label: 'Bedside clock' },
-      { from: 'release', path: 'shot-dawn-unfolded.png', label: 'The dawn, unfolded' },
-      { from: 'release', path: 'shot-home.png', label: 'Alarms' },
+      { from: 'release', path: 'shot-shape-cover-portrait-list.png', label: 'Cover screen' },
+      { from: 'release', path: 'shot-dawn-unfolded.png', label: 'Main screen' },
+      { from: 'release', path: 'shot-shape-cover-portrait-bedside.png', label: 'Cover screen' },
     ],
     name: 'Sveglia',
     repo: 'sveglia',
@@ -157,11 +161,12 @@ module.exports = [
   {
     slug: 'cielo',
     role: 'cornerstone',
-    // Previews: chosen by hand from the emulator's pictures (from: 'release' = the newest build on main;
-    // from: 'branch' = the app's screenshots branch). bare: a widget, shown without the phone around it.
+    // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
+    // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '01-cover.png', label: 'The forecast' },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '19-cover-portrait.png', label: 'Cover screen' },
+      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-cover-edinburgh.png', label: 'Cover screen · Edinburgh' },
+      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-main-tokyo.png', label: 'Main screen · Tokyo' },
+      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-cover-new-york.png', label: 'Cover screen · New York' },
     ],
     name: 'Cielo',
     repo: 'Cielo',
@@ -189,12 +194,11 @@ module.exports = [
   {
     slug: 'fold-motion',
     role: 'cornerstone',
-    // Previews: chosen by hand from the emulator's pictures (from: 'release' = the newest build on main;
-    // from: 'branch' = the app's screenshots branch). bare: a widget, shown without the phone around it.
+    // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
+    // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
       { from: 'branch', branch: 'screens', path: 'shot-shape-cover-portrait.png', label: 'Cover screen' },
-      { from: 'branch', branch: 'screens', path: 'shot-shape-main-landscape.png', label: 'Main screen, turned' },
-      { from: 'branch', branch: 'screens', path: 'shot-scatto-CAVEAU.png', label: 'The feel of the fold' },
+      { from: 'branch', branch: 'screens', path: 'shot-shape-main-landscape.png', label: 'Main screen' },
     ],
     name: 'Fold Motion',
     repo: 'fold-motion',
@@ -220,12 +224,11 @@ module.exports = [
   {
     slug: 'nodo',
     role: 'complementary',
-    // Previews: chosen by hand from the emulator's pictures (from: 'release' = the newest build on main;
-    // from: 'branch' = the app's screenshots branch). bare: a widget, shown without the phone around it.
+    // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
+    // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'release', path: 'shot-home.png', label: 'The thread' },
+      { from: 'release', path: 'shot-shape-cover-portrait.png', label: 'Cover screen' },
       { from: 'release', path: 'shot-shape-main-portrait.png', label: 'Main screen' },
-      { from: 'release', path: 'shot-home-live.png', label: 'The widget' },
     ],
     name: 'Nodo',
     repo: 'nodo',
@@ -252,11 +255,10 @@ module.exports = [
   {
     slug: 'riserva',
     role: 'complementary',
-    // Previews: chosen by hand from the emulator's pictures (from: 'release' = the newest build on main;
-    // from: 'branch' = the app's screenshots branch). bare: a widget, shown without the phone around it.
+    // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
+    // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'release', path: 'shot-preview_riserva.png', label: 'The widget', bare: true },
-      { from: 'release', path: 'shot-home.png', label: 'The gauge' },
+      { from: 'release', path: 'shot-shape-cover-portrait.png', label: 'Cover screen' },
       { from: 'release', path: 'shot-shape-main-portrait.png', label: 'Main screen' },
     ],
     name: 'Riserva',
@@ -283,12 +285,12 @@ module.exports = [
   {
     slug: 'fold-taskbar',
     role: 'cornerstone',
-    // Previews: chosen by hand from the emulator's pictures (from: 'release' = the newest build on main;
-    // from: 'branch' = the app's screenshots branch). bare: a widget, shown without the phone around it.
+    // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
+    // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '6s-spia-home.png', label: 'The bar on the home screen' },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '6-main-landscape-bar-over-app.png', label: 'Over an app, turned' },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '10a-lume-at-rest.png', label: 'Settings' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: '1-cover-portrait-settings.png', label: 'Cover screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: '6s-spia-home.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: '6-main-landscape-bar-over-app.png', label: 'Main screen' },
     ],
     name: 'Fold Taskbar',
     repo: 'fold-taskbar',

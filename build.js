@@ -69,15 +69,9 @@ const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 
 const longDate = (iso) => { const d = new Date(iso); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]} ${d.getUTCFullYear()}`; };
 const shortDate = (iso) => { const d = new Date(iso); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()].slice(0, 3)}`; };
 
-function buildTag(a) {
-  const b = builds[a.slug];
-  if (!b || !b.number) return '';
-  return `<span class="app-build" title="Newest build, ${esc(longDate(b.published))}">Build ${b.number}<span class="sr">, ${esc(longDate(b.published))}</span></span>`;
-}
-
 function appRows(list) {
   return list.map((a) => `<li><a class="app" href="apps/${a.slug}.html">
-  <span class="app-head"><span class="app-name">${esc(a.name)}</span>${buildTag(a)}</span>
+  <span class="app-head"><span class="app-name">${esc(a.name)}</span></span>
   <span class="app-kind">${esc(a.kind)}</span>
   <span class="app-line">${esc(a.line)}</span>
 </a></li>`).join('\n');
@@ -123,10 +117,6 @@ function home() {
     <div class="stack-14">
       <span class="eyebrow">Studio · ${esc(SITE.place)}</span>
       <h1 class="display cover-title" id="studio-title">Cerniera</h1>
-    </div>
-    <div class="stack-18 cover-foot">
-      <div class="rule" aria-hidden="true"></div>
-      <p class="lede">${esc(lede)}</p>
     </div>
     <button class="unfold" id="openCue" type="button" aria-controls="device" aria-label="Unfold: open the studio">
       <span class="unfold-words" aria-hidden="true"><span class="unfold-word"><span class="unfold-arrow">←</span> Unfold</span><span class="unfold-hint unfold-touch">swipe left</span><span class="unfold-hint unfold-pointer">drag left</span></span>
@@ -174,8 +164,8 @@ function downloadBlock(a) {
   const d = a.download;
   let primary;
   if (b && b.apk) {
-    primary = `<a class="btn btn-primary" href="${esc(b.apk)}">Download build ${b.number}</a>
-       <p class="fine">The newest build, ${esc(longDate(b.published))}. Open the APK on the phone and allow the install. <a href="${esc(b.page)}">Release notes</a></p>`;
+    primary = `<a class="btn btn-primary" href="${esc(b.apk)}">Download the APK</a>
+       <p class="fine">The newest version, ${esc(longDate(b.published))}. Open it on the phone and allow the install. <a href="${esc(b.page)}">What's new</a></p>`;
   } else if (d.kind === 'release' || (b && b.page)) {
     primary = `<a class="btn btn-primary" href="${esc(b && b.page ? b.page : d.url)}">Download the latest APK</a>
        <p class="fine">From GitHub Releases. Open it on the phone and allow the install.</p>`;
@@ -200,7 +190,6 @@ ${p.shots.map((s) => `      <li><figure class="preview ${s.bare ? 'is-bare' : s.
         <figcaption class="caps">${esc(s.label)}</figcaption>
       </figure></li>`).join('\n')}
     </ul>
-    <p class="fine">From the emulator's test runs${p.build ? ` (build ${p.build} on main)` : ''}.</p>
   </section>
 `;
 }
