@@ -17,13 +17,32 @@
 </header>
 
 <main class="app-page">
-  <section class="app-hero">
-    <span class="eyebrow">Cornerstone · Fold transitions</span>
-    <h1 class="display app-title">Fold Motion</h1>
-    <p class="app-tagline">A membrane that parts at the crease each time the phone opens.</p>
-    <div class="rule" aria-hidden="true"></div>
-    <p class="app-intro">A transition drawn over the screen as the Fold opens and closes. It learns your closing speed and fits itself inside it, measures its own frame timing, and restarts itself if the phone stops it.</p>
-  </section>
+  <div class="main-device">
+    <span class="camera main-camera" aria-hidden="true"></span>
+    <div class="main-glass">
+      <div class="main-pane main-left">
+        <section class="app-hero">
+          <span class="eyebrow">Cornerstone · Fold transitions</span>
+          <h1 class="display app-title">Fold Motion</h1>
+          <p class="app-tagline">A membrane that parts at the crease each time the phone opens.</p>
+          <div class="rule" aria-hidden="true"></div>
+          <p class="app-intro">A transition drawn over the screen as the Fold opens and closes. It learns your closing speed and fits itself inside it, measures its own frame timing, and restarts itself if the phone stops it.</p>
+        </section>
+
+        <section aria-labelledby="features">
+          <h2 class="eyebrow" id="features">On the fold</h2>
+          <ol class="tenets">
+            <li><span class="numeral" aria-hidden="true">I</span><div class="stack-4"><span class="tenet-name">Membrana</span><span class="tenet-line">One membrane parts on two hanging curves from the hinge, thins where it is stretched, and snaps taut; closing, it seals into a last point of light.</span></div></li>
+            <li><span class="numeral" aria-hidden="true">II</span><div class="stack-4"><span class="tenet-name">Visconti, Giulietta, Fanale</span><span class="tenet-line">A lacquer arch, a pair of rear lamps, a car locking: three more ways to open and close.</span></div></li>
+            <li><span class="numeral" aria-hidden="true">III</span><div class="stack-4"><span class="tenet-name">Concentrato</span><span class="tenet-line">Every style reads how fast you folded and keeps less detail the faster you go; the movement itself always stays.</span></div></li>
+          </ol>
+        </section>
+        <figure class="quote"><blockquote>The straight line belongs to men, the curved one to God.</blockquote><figcaption class="caps">Antoni Gaudí</figcaption></figure>
+      </div>
+
+      <div class="main-crease" aria-hidden="true"></div>
+
+      <div class="main-pane main-right">
 
   <section class="previews" aria-labelledby="previews-title">
     <h2 class="eyebrow" id="previews-title">On the screen</h2>
@@ -39,38 +58,26 @@
     </ul>
   </section>
 
-  <div class="spread">
-    <section class="spread-left" aria-labelledby="features">
-      <h2 class="eyebrow" id="features">On the fold</h2>
-      <ol class="tenets">
-        <li><span class="numeral" aria-hidden="true">I</span><div class="stack-4"><span class="tenet-name">Membrana</span><span class="tenet-line">One membrane parts on two hanging curves from the hinge, thins where it is stretched, and snaps taut; closing, it seals into a last point of light.</span></div></li>
-        <li><span class="numeral" aria-hidden="true">II</span><div class="stack-4"><span class="tenet-name">Visconti, Giulietta, Fanale</span><span class="tenet-line">A lacquer arch, a pair of rear lamps, a car locking: three more ways to open and close.</span></div></li>
-        <li><span class="numeral" aria-hidden="true">III</span><div class="stack-4"><span class="tenet-name">Concentrato</span><span class="tenet-line">Every style reads how fast you folded and keeps less detail the faster you go; the movement itself always stays.</span></div></li>
-      </ol>
-    </section>
-
-    <div class="spread-hinge" aria-hidden="true"></div>
-
-    <aside class="spread-right">
-      <section class="panel" aria-labelledby="get">
-        <h2 class="eyebrow" id="get">Get Fold Motion</h2>
-        <a class="btn btn-primary" href="https://github.com/cerniera-studio/fold-motion/releases/download/build-148/FoldMotion.apk">Download the APK</a>
+        <section class="panel" aria-labelledby="get">
+          <h2 class="eyebrow" id="get">Get Fold Motion</h2>
+          <a class="btn btn-primary" href="https://github.com/cerniera-studio/fold-motion/releases/download/build-148/FoldMotion.apk">Download the APK</a>
        <p class="fine">The newest version, 30 November 2026. Open it on the phone and allow the install. <a href="https://github.com/cerniera-studio/fold-motion/releases/tag/build-148">What's new</a></p>
     <a class="btn" href="https://github.com/cerniera-studio/fold-motion">Source on GitHub</a>
     <p class="soon"><span class="lamp" aria-hidden="true"></span>Google Play: coming soon</p>
-        <p class="fine">Made for the Samsung Galaxy Z Fold. Android 12 or later.</p>
-      </section>
+          <p class="fine">Made for the Samsung Galaxy Z Fold. Android 12 or later.</p>
+        </section>
 
-      <section aria-labelledby="asks">
-        <h2 class="eyebrow" id="asks">What it asks for</h2>
-        <dl class="perms">
-          <div><dt>Display over other apps</dt><dd>To draw the transition over whatever is on screen.</dd></div>
-          <div><dt>Notifications and a foreground service</dt><dd>A silent notification shows the animation is running, so Android keeps it alive.</dd></div>
-          <div><dt>Ignore battery optimisation, start at boot</dt><dd>So the transition is still there after a restart or a long sleep.</dd></div>
-        </dl>
-        <p class="fine">Nothing leaves the phone. No accounts, adverts or analytics. <a href="../privacy/fold-motion.html">Privacy policy</a></p>
-      </section>
-    </aside>
+        <section aria-labelledby="asks">
+          <h2 class="eyebrow" id="asks">What it asks for</h2>
+          <dl class="perms">
+            <div><dt>Display over other apps</dt><dd>To draw the transition over whatever is on screen.</dd></div>
+            <div><dt>Notifications and a foreground service</dt><dd>A silent notification shows the animation is running, so Android keeps it alive.</dd></div>
+            <div><dt>Ignore battery optimisation, start at boot</dt><dd>So the transition is still there after a restart or a long sleep.</dd></div>
+          </dl>
+          <p class="fine">Nothing leaves the phone. No accounts, adverts or analytics. <a href="../privacy/fold-motion.html">Privacy policy</a></p>
+        </section>
+      </div>
+    </div>
   </div>
 
   <nav class="pager" aria-label="More apps">
@@ -80,7 +87,7 @@
 </main>
 
 <footer class="site-foot">
-  <span>Made in Leeds, for the Galaxy Z Fold</span>
+  <span>Made in Leeds, UK · For the Galaxy Z Fold 8 Ultra</span>
   <nav aria-label="Site"><a href="../index.html">Home</a><a href="../privacy.html">Privacy</a><a href="https://github.com/cerniera-studio">GitHub</a></nav>
 </footer>
 </body>

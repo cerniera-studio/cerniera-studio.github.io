@@ -73,7 +73,7 @@
     "repo": "cerniera-studio/Nastro",
     "role": "cornerstone",
     "kind": "Music player",
-    "line": "A cassette Walkman for the music on your phone. The fold is the door.",
+    "line": "A portable cassette player for the music on your phone. The fold is the door.",
     "page": "https://cerniera-studio.github.io/apps/nastro.html",
     "build": {
       "tag": "build-88",

@@ -29,26 +29,28 @@ module.exports = [
     repo: 'Solco',
     kind: 'Live wallpaper',
     line: 'A live wallpaper of grain and light, moved only by the fold, your finger and the sun.',
-    intro: 'Nothing on it moves unless something moves it. Opening the phone stirs the grain one way along rings centred on the hinge, closing it the other; the sun or moon rides a ring round the crease, low at dawn and highest at noon.',
+    intro: 'Nothing on it moves unless something moves it. In Orbita, opening the phone stirs the grain one way along rings centred on the hinge and closing it the other, while the sun or moon rides a ring round the crease, low at dawn and highest at noon.',
     features: [
-      ['Ten styles, seven finishes', 'Solco, Tronco, Marea, Duna, Polvere, Delta, Pioggia, Stagione, Sentiero and Deserto, in Visconti, Carbonio, Notte, Tabacco, Grafite, Bronzo or Verderame: a different pairing for each day.'],
-      ['The sky at your place', 'The disc is the sun by day and the moon by night, with tonight’s true phase. Pioggia draws the weather outside now as a long exposure.'],
+      ['Eight styles, seven finishes', 'Delta, Deserto, Marea, Orbita, Orma, Sentiero, Stagione and Tronco, each a different force on the grain, in Bronzo, Carbonio, Grafite, Notte, Tabacco, Verderame or Visconti.'],
+      ['The sky at your place', 'The disc is the sun by day and the moon by night, with tonight’s true phase. Deserto and Orma feel the real wind outside.'],
       ['Concentrato', 'A fast fold, read from the hinge sensor, leaves the bands emptier for a moment.'],
       ['Sipario', 'A second wallpaper of five scenes drawn at the Fold’s own scale: unfold, and the door swings away from what was standing beside it.'],
       ['Still at rest', 'Frames run only while grain is moving, after a fold or a touch, and once a minute for the sun.'],
     ],
     download: releases('Solco'),
     permissions: [
-      ['Approximate location', 'Optional. Places the sun and moon, and fetches the weather for Pioggia. Without it, Solco uses Leeds.'],
-      ['Internet', 'Only for Pioggia’s weather.'],
+      ['Approximate location', 'Optional. Places the sun and moon, and fetches the wind for Deserto and Orma. Without it, Solco uses a default place.'],
+      ['Physical activity', 'Optional. Only for Orma, which presses today’s steps into the sand.'],
+      ['Internet', 'Only for the wind outside, for Deserto and Orma.'],
       ['Live wallpaper', 'So Solco can be set as your wallpaper.'],
     ],
     sent: [
-      { to: OPEN_METEO, what: 'Your latitude and longitude, rounded to two decimal places (about a kilometre), at most every 20 minutes and only while the Pioggia style is on screen.' },
+      { to: OPEN_METEO, what: 'Your latitude and longitude, rounded to two decimal places (about a kilometre), at most every 20 minutes and only while Deserto or Orma is on screen.' },
     ],
     kept: [
       'Your chosen style and finish.',
       'Tronco’s daily rings (how long the phone was unfolded each day) and Delta’s week of charges.',
+      'Orma’s step count for today, read from the phone’s own step counter.',
       'Sentiero’s touches on the home screen: today only, raked away at midnight, and only while Sentiero is chosen.',
       'If Fold Widgets is installed, Copertina takes two colours from the artwork of what is playing. Only the colours pass between the two apps, on the phone.',
     ],
@@ -104,8 +106,8 @@ module.exports = [
     name: 'Nastro',
     repo: 'Nastro',
     kind: 'Music player',
-    line: 'A cassette Walkman for the music on your phone. The fold is the door.',
-    intro: 'Folded, the cover screen is the Walkman’s face: the tape behind smoked acrylic, a tape counter, four round keys. Unfolding swings that face open on the crease, with your tapes kept on the inside of the door. Folding shuts it with a clunk.',
+    line: 'A portable cassette player for the music on your phone. The fold is the door.',
+    intro: 'Folded, the cover screen is the player’s face: the tape behind smoked acrylic, a tape counter, four round keys. Unfolding swings that face open on the crease, with your tapes kept on the inside of the door. Folding shuts it with a clunk.',
     features: [
       ['Every album on tape', 'Each album is dubbed onto the shortest cassette that holds it, C60, C90 or C120, split into sides at the track nearest half way, its label written by hand.'],
       ['Tape physics', 'Tape runs at 4.76 cm/s, the nearly empty hub spins fastest, and the counter counts turns of the take-up reel. Spin a reel with your finger to wind it.'],
@@ -164,9 +166,9 @@ module.exports = [
     // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
     // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-cover-edinburgh.png', label: 'Cover screen · Edinburgh' },
-      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-main-tokyo.png', label: 'Main screen · Tokyo' },
-      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-cover-new-york.png', label: 'Cover screen · New York' },
+      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-cover-edinburgh.png', label: 'Cover screen' },
+      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-main-tokyo.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-cover-new-york.png', label: 'Cover screen' },
     ],
     name: 'Cielo',
     repo: 'Cielo',
