@@ -1,6 +1,6 @@
 {
   "cielo": {
-    "build": 54,
+    "build": 55,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -86,17 +86,17 @@
     ]
   },
   "nastro": {
-    "build": 86,
+    "build": 88,
     "shots": [
       {
         "name": "showcase-cover-still.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-86/showcase-cover-still.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/showcase-cover-still.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "showcase-main-open.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-86/showcase-main-open.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/showcase-main-open.png",
         "label": "Main screen",
         "bare": false
       }
