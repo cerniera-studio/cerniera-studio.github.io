@@ -1,13 +1,13 @@
 {
   "cielo": {
-    "build": 50,
-    "at": 1796342802,
+    "build": 55,
+    "at": 1796414719,
     "shots": [
       {
         "src": "previews/cielo/1.webp",
         "w": 560,
         "h": 1306,
-        "label": "Cover screen \u00b7 Edinburgh",
+        "label": "Cover screen",
         "from": "screens-api33-guest:showcase-cover-edinburgh.png",
         "bare": false
       },
@@ -15,7 +15,7 @@
         "src": "previews/cielo/2.webp",
         "w": 560,
         "h": 584,
-        "label": "Main screen \u00b7 Tokyo",
+        "label": "Main screen",
         "from": "screens-api33-guest:showcase-main-tokyo.png",
         "bare": false
       },
@@ -23,7 +23,7 @@
         "src": "previews/cielo/3.webp",
         "w": 560,
         "h": 1306,
-        "label": "Cover screen \u00b7 New York",
+        "label": "Cover screen",
         "from": "screens-api33-guest:showcase-cover-new-york.png",
         "bare": false
       }
@@ -31,7 +31,7 @@
   },
   "fold-motion": {
     "build": 150,
-    "at": 1796409957,
+    "at": 1796414719,
     "shots": [
       {
         "src": "previews/fold-motion/1.webp",
@@ -61,7 +61,7 @@
   },
   "fold-taskbar": {
     "build": 184,
-    "at": 1796409957,
+    "at": 1796414719,
     "shots": [
       {
         "src": "previews/fold-taskbar/1.webp",
@@ -91,7 +91,7 @@
   },
   "fold-widgets": {
     "build": 155,
-    "at": 1796409957,
+    "at": 1796414719,
     "shots": [
       {
         "src": "previews/fold-widgets/1.webp",
@@ -113,7 +113,7 @@
   },
   "nastro": {
     "build": 94,
-    "at": 1796411051,
+    "at": 1796414719,
     "shots": [
       {
         "src": "previews/nastro/1.webp",
@@ -143,7 +143,7 @@
   },
   "solco": {
     "build": 78,
-    "at": 1796342802,
+    "at": 1796414719,
     "shots": [
       {
         "src": "previews/solco/1.webp",
@@ -164,8 +164,8 @@
     ]
   },
   "nodo": {
-    "build": 109,
-    "at": 1796342802,
+    "build": 111,
+    "at": 1796414719,
     "shots": [
       {
         "src": "previews/nodo/1.webp",
@@ -187,7 +187,7 @@
   },
   "riserva": {
     "build": 40,
-    "at": 1796342802,
+    "at": 1796414719,
     "shots": [
       {
         "src": "previews/riserva/1.webp",
@@ -209,7 +209,7 @@
   },
   "sveglia": {
     "build": 60,
-    "at": 1796342802,
+    "at": 1796414719,
     "shots": [
       {
         "src": "previews/sveglia/1.webp",
