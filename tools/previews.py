@@ -31,10 +31,7 @@ for slug, p in plan.items():
         if same and (had.get('build') == p['build'] or now - had.get('at', 0) < WEEK):
             continue
     out_dir = os.path.join(ROOT, 'previews', slug)
-    os.makedirs(out_dir, exist_ok=True)
-    for f in os.listdir(out_dir):
-        os.remove(os.path.join(out_dir, f))
-    shots = []
+    shots, pics = [], []
     for i, s in enumerate(p['shots'], 1):
         try:
             req = urllib.request.Request(s['url'], headers=headers if 'api.github.com' in s['url'] or '/releases/' in s['url'] else {'User-Agent': 'cerniera-site'})
@@ -47,12 +44,18 @@ for slug, p in plan.items():
                 nh = WIDTH; nw = round(w * WIDTH / h)
             im = im.resize((nw, nh), Image.LANCZOS)
             name = f'{i}.webp'
-            im.save(os.path.join(out_dir, name), 'WEBP', quality=80, method=6)
+            pics.append((name, im))
             shots.append({'src': f'previews/{slug}/{name}', 'w': nw, 'h': nh, 'label': s['label'], 'from': s['name'], 'bare': s.get('bare', False)})
         except Exception as e:
             print(f'  {slug}: {s["name"]}: {e}')
     if not shots and p['shots']:
         continue          # nothing could be fetched: keep what was there
+    # Only now replace the old set, so a failed fetch never leaves the page pointing at removed files
+    os.makedirs(out_dir, exist_ok=True)
+    for f in os.listdir(out_dir):
+        os.remove(os.path.join(out_dir, f))
+    for name, im in pics:
+        im.save(os.path.join(out_dir, name), 'WEBP', quality=80, method=6)
     done[slug] = {'build': p['build'], 'at': now, 'shots': shots}
     print(f'  {slug}: {len(shots)} previews from build {p["build"]}')
 

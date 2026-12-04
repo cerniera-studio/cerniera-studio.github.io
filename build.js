@@ -59,10 +59,25 @@ const contactHtml = () => SITE.contact
 
 function siteFooter(base) {
   return `<footer class="site-foot">
-  <span>Made in ${esc(SITE.place)}, for the Galaxy Z Fold</span>
+  <span>Made in ${esc(SITE.place)}, UK · For the Galaxy Z Fold 8 Ultra</span>
   <nav aria-label="Site"><a href="${base}index.html">Home</a><a href="${base}privacy.html">Privacy</a><a href="https://github.com/cerniera-studio">GitHub</a></nav>
 </footer>`;
 }
+
+/* ------------------------------------------------------------------ quotes */
+// The doctrine's two sources, in their own words: an odd one on the main screen and on each app page.
+// Each is checked against a published source (4 Dec 2026).
+const QUOTES = [
+  { text: 'Originality consists in returning to the origin.', who: 'Antoni Gaudí' },
+  // The Bauhaus manifesto, Weimar, April 1919
+  { text: 'Architects, sculptors, painters, we all must return to craftsmanship!', who: 'Walter Gropius, Bauhaus manifesto, 1919' },
+  { text: 'The straight line belongs to men, the curved one to God.', who: 'Antoni Gaudí' },
+  { text: 'The ultimate aim of all visual arts is the complete building!', who: 'Walter Gropius, Bauhaus manifesto, 1919' },
+];
+const quote = (k) => {
+  const q = QUOTES[k % QUOTES.length];
+  return `<figure class="quote"><blockquote>${esc(q.text)}</blockquote><figcaption class="caps">${esc(q.who)}</figcaption></figure>`;
+};
 
 /* ------------------------------------------------------------------ list rows */
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -145,7 +160,7 @@ ${appRows(comp)}
         <p class="doctrine-lede">Why the apps behave as they do.</p>
       </div>
       ${tenets}
-      <span class="caps influences">After Bauhaus, Gaudí and Alfa Romeo</span>
+      ${quote(0)}
     </section>
   </div>
 </main>
@@ -181,13 +196,15 @@ function downloadBlock(a) {
 function previewStrip(a) {
   const p = previews[a.slug];
   if (!p || !p.shots || !p.shots.length) return '';
+  // Labels are read from apps.js as it is now, so a wording change needn't wait for new pictures
+  const labelOf = (s) => { const m = (a.previews || []).find((x) => s.from && s.from.endsWith(x.path)); return m ? m.label : s.label; };
   return `
   <section class="previews" aria-labelledby="previews-title">
     <h2 class="eyebrow" id="previews-title">On the screen</h2>
     <ul class="preview-row">
 ${p.shots.map((s) => `      <li><figure class="preview ${s.bare ? 'is-bare' : s.w > s.h * 1.2 ? 'is-wide' : s.w > s.h * 0.8 ? 'is-square' : 'is-tall'}">
-        <a href="../${esc(s.src)}" class="preview-glass"><img src="../${esc(s.src)}" width="${s.w}" height="${s.h}" loading="lazy" alt="${esc(a.name)}: ${esc(s.label)}"></a>
-        <figcaption class="caps">${esc(s.label)}</figcaption>
+        <a href="../${esc(s.src)}" class="preview-glass"><img src="../${esc(s.src)}" width="${s.w}" height="${s.h}" loading="lazy" alt="${esc(a.name)}: ${esc(labelOf(s))}"></a>
+        <figcaption class="caps">${esc(labelOf(s))}</figcaption>
       </figure></li>`).join('\n')}
     </ul>
   </section>
@@ -205,39 +222,46 @@ function appPage(a, i) {
 </header>
 
 <main class="app-page">
-  <section class="app-hero">
-    <span class="eyebrow">${ROLE_NAME[a.role]} · ${esc(a.kind)}</span>
-    <h1 class="display app-title">${esc(a.name)}</h1>
-    <p class="app-tagline">${esc(a.line)}</p>
-    <div class="rule" aria-hidden="true"></div>
-    <p class="app-intro">${esc(a.intro)}</p>
-  </section>
+  <div class="main-device">
+    <span class="camera main-camera" aria-hidden="true"></span>
+    <div class="main-glass">
+      <div class="main-pane main-left">
+        <section class="app-hero">
+          <span class="eyebrow">${ROLE_NAME[a.role]} · ${esc(a.kind)}</span>
+          <h1 class="display app-title">${esc(a.name)}</h1>
+          <p class="app-tagline">${esc(a.line)}</p>
+          <div class="rule" aria-hidden="true"></div>
+          <p class="app-intro">${esc(a.intro)}</p>
+        </section>
+
+        <section aria-labelledby="features">
+          <h2 class="eyebrow" id="features">On the fold</h2>
+          <ol class="tenets">
+${a.features.map(([t, d], k) => `            <li><span class="numeral" aria-hidden="true">${['I', 'II', 'III', 'IV', 'V', 'VI'][k]}</span><div class="stack-4"><span class="tenet-name">${esc(t)}</span><span class="tenet-line">${esc(d)}</span></div></li>`).join('\n')}
+          </ol>
+        </section>
+        ${quote(i + 1)}
+      </div>
+
+      <div class="main-crease" aria-hidden="true"></div>
+
+      <div class="main-pane main-right">
 ${previewStrip(a)}
-  <div class="spread">
-    <section class="spread-left" aria-labelledby="features">
-      <h2 class="eyebrow" id="features">On the fold</h2>
-      <ol class="tenets">
-${a.features.map(([t, d], k) => `        <li><span class="numeral" aria-hidden="true">${['I', 'II', 'III', 'IV', 'V', 'VI'][k]}</span><div class="stack-4"><span class="tenet-name">${esc(t)}</span><span class="tenet-line">${esc(d)}</span></div></li>`).join('\n')}
-      </ol>
-    </section>
+        <section class="panel" aria-labelledby="get">
+          <h2 class="eyebrow" id="get">Get ${esc(a.name)}</h2>
+          ${downloadBlock(a)}
+          <p class="fine">Made for the Samsung Galaxy Z Fold. Android 12 or later.</p>
+        </section>
 
-    <div class="spread-hinge" aria-hidden="true"></div>
-
-    <aside class="spread-right">
-      <section class="panel" aria-labelledby="get">
-        <h2 class="eyebrow" id="get">Get ${esc(a.name)}</h2>
-        ${downloadBlock(a)}
-        <p class="fine">Made for the Samsung Galaxy Z Fold. Android 12 or later.</p>
-      </section>
-
-      <section aria-labelledby="asks">
-        <h2 class="eyebrow" id="asks">What it asks for</h2>
-        <dl class="perms">
-${a.permissions.map(([p, why]) => `          <div><dt>${esc(p)}</dt><dd>${esc(why)}</dd></div>`).join('\n')}
-        </dl>
-        <p class="fine">${a.sent.length ? `Sends only what it needs to ${a.sent.map((s) => esc(s.to.name)).join(' and ')}.` : 'Nothing leaves the phone.'} No accounts, adverts or analytics. <a href="../privacy/${a.slug}.html">Privacy policy</a></p>
-      </section>
-    </aside>
+        <section aria-labelledby="asks">
+          <h2 class="eyebrow" id="asks">What it asks for</h2>
+          <dl class="perms">
+${a.permissions.map(([p, why]) => `            <div><dt>${esc(p)}</dt><dd>${esc(why)}</dd></div>`).join('\n')}
+          </dl>
+          <p class="fine">${a.sent.length ? `Sends only what it needs to ${a.sent.map((s) => esc(s.to.name)).join(' and ')}.` : 'Nothing leaves the phone.'} No accounts, adverts or analytics. <a href="../privacy/${a.slug}.html">Privacy policy</a></p>
+        </section>
+      </div>
+    </div>
   </div>
 
   <nav class="pager" aria-label="More apps">

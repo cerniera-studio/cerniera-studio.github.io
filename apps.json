@@ -22,7 +22,7 @@
     "repo": "cerniera-studio/fold-motion",
     "role": "cornerstone",
     "kind": "Fold transitions",
-    "line": "A membrane that parts at the crease each time the phone opens.",
+    "line": "A transition drawn over the screen each time the phone opens and closes.",
     "page": "https://cerniera-studio.github.io/apps/fold-motion.html",
     "build": {
       "tag": "build-148",
@@ -73,7 +73,7 @@
     "repo": "cerniera-studio/Nastro",
     "role": "cornerstone",
     "kind": "Music player",
-    "line": "A cassette Walkman for the music on your phone. The fold is the door.",
+    "line": "A portable cassette player for the music on your phone. The fold is the door.",
     "page": "https://cerniera-studio.github.io/apps/nastro.html",
     "build": {
       "tag": "build-88",

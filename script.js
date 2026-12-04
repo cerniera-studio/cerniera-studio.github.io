@@ -242,7 +242,7 @@
     const a = was.last[0], b = was.last[was.last.length - 1];
     const v = b.at - a.at >= 30 ? (a.x - b.x) / (b.at - a.at) : 0;     // px per ms, leftwards
     const reach = turn.wide ? 0.72 : 1;
-    settle(turn.t > reach * 0.25 || v > 0.45 ? 1 : 0);
+    settle(turn.t > reach * 0.4 || v > 0.6 ? 1 : 0);
     setTimeout(() => { dragged = false; }, 0);
   };
   window.addEventListener('pointerup', release);

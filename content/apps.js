@@ -29,26 +29,28 @@ module.exports = [
     repo: 'Solco',
     kind: 'Live wallpaper',
     line: 'A live wallpaper of grain and light, moved only by the fold, your finger and the sun.',
-    intro: 'Nothing on it moves unless something moves it. Opening the phone stirs the grain one way along rings centred on the hinge, closing it the other; the sun or moon rides a ring round the crease, low at dawn and highest at noon.',
+    intro: 'Nothing on it moves unless something moves it. In Orbita, opening the phone stirs the grain one way along rings centred on the hinge and closing it the other, while the sun or moon rides a ring round the crease, low at dawn and highest at noon.',
     features: [
-      ['Ten styles, seven finishes', 'Solco, Tronco, Marea, Duna, Polvere, Delta, Pioggia, Stagione, Sentiero and Deserto, in Visconti, Carbonio, Notte, Tabacco, Grafite, Bronzo or Verderame: a different pairing for each day.'],
-      ['The sky at your place', 'The disc is the sun by day and the moon by night, with tonight’s true phase. Pioggia draws the weather outside now as a long exposure.'],
+      ['Eight styles, seven finishes', 'Delta, Deserto, Marea, Orbita, Orma, Sentiero, Stagione and Tronco, each a different force on the grain, in Bronzo, Carbonio, Grafite, Notte, Tabacco, Verderame or Visconti.'],
+      ['The sky at your place', 'The disc is the sun by day and the moon by night, with tonight’s true phase. Deserto and Orma feel the real wind outside.'],
       ['Concentrato', 'A fast fold, read from the hinge sensor, leaves the bands emptier for a moment.'],
       ['Sipario', 'A second wallpaper of five scenes drawn at the Fold’s own scale: unfold, and the door swings away from what was standing beside it.'],
       ['Still at rest', 'Frames run only while grain is moving, after a fold or a touch, and once a minute for the sun.'],
     ],
     download: releases('Solco'),
     permissions: [
-      ['Approximate location', 'Optional. Places the sun and moon, and fetches the weather for Pioggia. Without it, Solco uses Leeds.'],
-      ['Internet', 'Only for Pioggia’s weather.'],
+      ['Approximate location', 'Optional. Places the sun and moon, and fetches the wind for Deserto and Orma. Without it, Solco uses a default place.'],
+      ['Physical activity', 'Optional. Only for Orma, which presses today’s steps into the sand.'],
+      ['Internet', 'Only for the wind outside, for Deserto and Orma.'],
       ['Live wallpaper', 'So Solco can be set as your wallpaper.'],
     ],
     sent: [
-      { to: OPEN_METEO, what: 'Your latitude and longitude, rounded to two decimal places (about a kilometre), at most every 20 minutes and only while the Pioggia style is on screen.' },
+      { to: OPEN_METEO, what: 'Your latitude and longitude, rounded to two decimal places (about a kilometre), at most every 20 minutes and only while Deserto or Orma is on screen.' },
     ],
     kept: [
       'Your chosen style and finish.',
       'Tronco’s daily rings (how long the phone was unfolded each day) and Delta’s week of charges.',
+      'Orma’s step count for today, read from the phone’s own step counter.',
       'Sentiero’s touches on the home screen: today only, raked away at midnight, and only while Sentiero is chosen.',
       'If Fold Widgets is installed, Copertina takes two colours from the artwork of what is playing. Only the colours pass between the two apps, on the phone.',
     ],
@@ -59,9 +61,8 @@ module.exports = [
     // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
     // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '1-cover-portrait-preview.png', label: 'Cover screen' },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '3-main-portrait-preview.png', label: 'Main screen' },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '4-main-landscape-preview.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'showcase/cover.png', label: 'Cover screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'showcase/main.png', label: 'Main screen' },
     ],
     name: 'Fold Widgets',
     repo: 'fold-widgets',
@@ -72,7 +73,7 @@ module.exports = [
       ['Music', 'Whatever is playing, from whichever player is active: Spotify, Poweramp, any app with a media session.'],
       ['Agenda and Month', 'Today, then the next two weeks from your calendars. The month, Monday first, busy days dotted.'],
       ['Weather', 'Temperature, sky and the day’s range, with the coming hours on the large widget.'],
-      ['Glass finishes', 'Cristallo, Vetro, Smoked glass, Membrane, Rosso lacquer, Avorio, Carbonio and Ceramica adapt to the wallpaper behind each widget; Visconti and Paper are fixed.'],
+      ['Glass finishes', 'Cristallo, Vetro, Goccia, Smoked glass, Membrane, Rosso lacquer, Avorio, Carbonio, Ceramica and Ottone adapt to the wallpaper behind each widget; Visconti and Paper are fixed.'],
     ],
     download: actions('fold-widgets'),
     permissions: [
@@ -99,13 +100,14 @@ module.exports = [
     // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
       { from: 'release', path: 'showcase-cover-still.png', label: 'Cover screen' },
+      { from: 'release', path: 'showcase-cover-landscape.png', label: 'Cover screen' },
       { from: 'release', path: 'showcase-main-open.png', label: 'Main screen' },
     ],
     name: 'Nastro',
     repo: 'Nastro',
     kind: 'Music player',
-    line: 'A cassette Walkman for the music on your phone. The fold is the door.',
-    intro: 'Folded, the cover screen is the Walkman’s face: the tape behind smoked acrylic, a tape counter, four round keys. Unfolding swings that face open on the crease, with your tapes kept on the inside of the door. Folding shuts it with a clunk.',
+    line: 'A portable cassette player for the music on your phone. The fold is the door.',
+    intro: 'Folded, the cover screen is the player’s face: the tape behind smoked acrylic, a tape counter, four round keys. Unfolding swings that face open on the crease, with your tapes kept on the inside of the door. Folding shuts it with a clunk.',
     features: [
       ['Every album on tape', 'Each album is dubbed onto the shortest cassette that holds it, C60, C90 or C120, split into sides at the track nearest half way, its label written by hand.'],
       ['Tape physics', 'Tape runs at 4.76 cm/s, the nearly empty hub spins fastest, and the counter counts turns of the take-up reel. Spin a reel with your finger to wind it.'],
@@ -164,9 +166,9 @@ module.exports = [
     // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
     // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-cover-edinburgh.png', label: 'Cover screen · Edinburgh' },
-      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-main-tokyo.png', label: 'Main screen · Tokyo' },
-      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-cover-new-york.png', label: 'Cover screen · New York' },
+      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-cover-edinburgh.png', label: 'Cover screen' },
+      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-main-tokyo.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-guest', path: 'showcase-cover-new-york.png', label: 'Cover screen' },
     ],
     name: 'Cielo',
     repo: 'Cielo',
@@ -198,16 +200,17 @@ module.exports = [
     // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
       { from: 'branch', branch: 'screens', path: 'shot-shape-cover-portrait.png', label: 'Cover screen' },
-      { from: 'branch', branch: 'screens', path: 'shot-shape-main-landscape.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens', path: 'shot-showcase-main-travaso.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens', path: 'shot-showcase-main-fanale.png', label: 'Main screen' },
     ],
     name: 'Fold Motion',
     repo: 'fold-motion',
     kind: 'Fold transitions',
-    line: 'A membrane that parts at the crease each time the phone opens.',
+    line: 'A transition drawn over the screen each time the phone opens and closes.',
     intro: 'A transition drawn over the screen as the Fold opens and closes. It learns your closing speed and fits itself inside it, measures its own frame timing, and restarts itself if the phone stops it.',
     features: [
-      ['Membrana', 'One membrane parts on two hanging curves from the hinge, thins where it is stretched, and snaps taut; closing, it seals into a last point of light.'],
-      ['Visconti, Giulietta, Fanale', 'A lacquer arch, a pair of rear lamps, a car locking: three more ways to open and close.'],
+      ['Travaso', 'Your screen pours out of the crease like a liquid and spreads to fill the glass; closing drains it back into the crease and pours it onto the cover.'],
+      ['Fanale, Otto, Circuito', 'Three ways with a pair of lamps: light rising from the hinge, figure-8 rings sweeping together, or light running in from the outer edges to the crease.'],
       ['Concentrato', 'Every style reads how fast you folded and keeps less detail the faster you go; the movement itself always stays.'],
     ],
     download: releases('fold-motion'),
@@ -288,9 +291,9 @@ module.exports = [
     // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
     // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '1-cover-portrait-settings.png', label: 'Cover screen' },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '6s-spia-home.png', label: 'Main screen' },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '6-main-landscape-bar-over-app.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'showcase-capsule-allapps.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'showcase-capsule-over-app.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'showcase-pair-home.png', label: 'Main screen' },
     ],
     name: 'Fold Taskbar',
     repo: 'fold-taskbar',

@@ -381,3 +381,66 @@ body.page { min-height: 100vh; display: flex; flex-direction: column; }
 @media (max-width: 759px) { .preview.is-bare .preview-glass { width: 190px; } }
 .preview.is-square .preview-glass { width: 320px; }
 @media (max-width: 759px) { .preview.is-square .preview-glass { width: 250px; } }
+
+/* ======================================================
+   App pages: the main screen, unfolded. The same bezel and frame as the cover, nearly square,
+   two panes either side of the crease, and the camera in the right-hand pane.
+   ====================================================== */
+.app-page { max-width: 1240px; padding-top: 40px; }
+.main-device {
+  position: relative; width: 100%;
+  border: 6px solid #030504; border-radius: 16px; background: var(--panel);
+  box-shadow:
+    0 0 0 1px rgba(246, 241, 230, 0.16),
+    0 0 0 3px #1A1F1C,
+    0 0 0 4px rgba(246, 241, 230, 0.10),
+    0 40px 80px rgba(0, 0, 0, 0.5);
+}
+.main-glass {
+  aspect-ratio: 859 / 896;          /* the Fold's main screen; taller where the content needs it */
+  display: grid; grid-template-columns: minmax(0, 1fr) 2px minmax(0, 1fr); gap: 52px;
+  padding: 56px 52px;
+}
+.main-pane { display: flex; flex-direction: column; gap: 40px; min-width: 0; }
+.main-crease {
+  background: linear-gradient(180deg, rgba(217, 187, 134, 0) 0%, rgba(217, 187, 134, 0.55) 50%, rgba(217, 187, 134, 0) 100%);
+  box-shadow: 0 0 14px 1px rgba(217, 187, 134, 0.2);
+}
+.main-camera { top: 14px; left: auto; right: 25%; margin-left: 0; }
+.main-right .previews { margin-top: 0; }
+.app-title { font-size: clamp(56px, 7vw, 96px); }
+
+/* Previews: every screen the same height, so the cover and the main screen read at one scale */
+.preview-row { align-items: flex-start; }
+.preview .preview-glass { width: auto; height: 340px; }
+.preview .preview-glass img { width: auto; height: 100%; }
+.preview.is-bare .preview-glass { height: 200px; }
+
+/* Quotes */
+.quote { margin: 0; display: flex; flex-direction: column; gap: 10px; padding-top: 22px; border-top: 1px solid var(--faint-line); }
+.quote blockquote { margin: 0; font-family: var(--display); font-size: 26px; line-height: 1.25; color: rgba(246, 241, 230, 0.9); }
+.quote blockquote::before { content: "“"; } .quote blockquote::after { content: "”"; }
+.pane-doctrine .quote { margin-top: auto; }
+
+@media (max-width: 899px) {
+  .main-glass { aspect-ratio: auto; grid-template-columns: minmax(0, 1fr); gap: 40px; padding: 36px 24px; }
+  .main-crease { height: 2px; background: linear-gradient(90deg, rgba(217, 187, 134, 0) 0%, rgba(217, 187, 134, 0.6) 50%, rgba(217, 187, 134, 0) 100%); }
+  .main-camera { right: 50%; margin-right: -4.5px; }
+  .preview .preview-glass { height: 280px; }
+}
+@media (max-width: 600px) {
+  .app-page { padding: 20px 12px 32px; }
+  .main-device { border-width: 1px; border-color: var(--edge); border-radius: 10px; box-shadow: 0 30px 60px rgba(0, 0, 0, 0.45); }
+  .main-camera { display: none; }
+  .main-glass { padding: 28px 20px; }
+  .preview .preview-glass { height: 240px; }
+}
+.preview { align-items: flex-start; }
+.preview .preview-glass { display: inline-block; }
+/* Sized by the picture's own height, so each frame fits its picture exactly */
+.preview .preview-glass { height: auto; width: auto; }
+.preview .preview-glass img { height: var(--shot-h, 332px); width: auto; }
+.preview.is-bare .preview-glass img { height: 200px; }
+@media (max-width: 899px) { .preview-row { --shot-h: 272px; } }
+@media (max-width: 600px) { .preview-row { --shot-h: 232px; } }
+.preview.is-tall .preview-glass, .preview.is-wide .preview-glass, .preview.is-square .preview-glass, .preview.is-bare .preview-glass { width: auto; }

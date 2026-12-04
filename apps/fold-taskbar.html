@@ -17,13 +17,33 @@
 </header>
 
 <main class="app-page">
-  <section class="app-hero">
-    <span class="eyebrow">Cornerstone · Taskbar</span>
-    <h1 class="display app-title">Fold Taskbar</h1>
-    <p class="app-tagline">A taskbar that works with any launcher, and rests as a single line of trim.</p>
-    <div class="rule" aria-hidden="true"></div>
-    <p class="app-intro">One UI switches its own taskbar off when another launcher is the default. Fold Taskbar replaces it on the main screen, home screen included, and vanishes the instant the phone starts to fold.</p>
-  </section>
+  <div class="main-device">
+    <span class="camera main-camera" aria-hidden="true"></span>
+    <div class="main-glass">
+      <div class="main-pane main-left">
+        <section class="app-hero">
+          <span class="eyebrow">Cornerstone · Taskbar</span>
+          <h1 class="display app-title">Fold Taskbar</h1>
+          <p class="app-tagline">A taskbar that works with any launcher, and rests as a single line of trim.</p>
+          <div class="rule" aria-hidden="true"></div>
+          <p class="app-intro">One UI switches its own taskbar off when another launcher is the default. Fold Taskbar replaces it on the main screen, home screen included, and vanishes the instant the phone starts to fold.</p>
+        </section>
+
+        <section aria-labelledby="features">
+          <h2 class="eyebrow" id="features">On the fold</h2>
+          <ol class="tenets">
+            <li><span class="numeral" aria-hidden="true">I</span><div class="stack-4"><span class="tenet-name">Pinned and recent apps</span><span class="tenet-line">Pinned on the left, recent on the right, an all-apps grid in between. Hold an app for split screen, a pop-up, or to pin it.</span></div></li>
+            <li><span class="numeral" aria-hidden="true">II</span><div class="stack-4"><span class="tenet-name">True split screen</span><span class="tenet-line">Drag any app out of the bar and One UI’s own drop zones, picker and divider take over. Save two apps as a pair.</span></div></li>
+            <li><span class="numeral" aria-hidden="true">III</span><div class="stack-4"><span class="tenet-name">Trim</span><span class="tenet-line">The bar rests as a fine line of trim; the first touch wakes it, icons rising from your finger.</span></div></li>
+            <li><span class="numeral" aria-hidden="true">IV</span><div class="stack-4"><span class="tenet-name">Spia</span><span class="tenet-line">A car’s tell-tale lamps in the trim: one per person you name, work, deliveries and the Cerniera apps, lit until dealt with.</span></div></li>
+          </ol>
+        </section>
+        <figure class="quote"><blockquote>The ultimate aim of all visual arts is the complete building!</blockquote><figcaption class="caps">Walter Gropius, Bauhaus manifesto, 1919</figcaption></figure>
+      </div>
+
+      <div class="main-crease" aria-hidden="true"></div>
+
+      <div class="main-pane main-right">
 
   <section class="previews" aria-labelledby="previews-title">
     <h2 class="eyebrow" id="previews-title">On the screen</h2>
@@ -43,40 +63,27 @@
     </ul>
   </section>
 
-  <div class="spread">
-    <section class="spread-left" aria-labelledby="features">
-      <h2 class="eyebrow" id="features">On the fold</h2>
-      <ol class="tenets">
-        <li><span class="numeral" aria-hidden="true">I</span><div class="stack-4"><span class="tenet-name">Pinned and recent apps</span><span class="tenet-line">Pinned on the left, recent on the right, an all-apps grid in between. Hold an app for split screen, a pop-up, or to pin it.</span></div></li>
-        <li><span class="numeral" aria-hidden="true">II</span><div class="stack-4"><span class="tenet-name">True split screen</span><span class="tenet-line">Drag any app out of the bar and One UI’s own drop zones, picker and divider take over. Save two apps as a pair.</span></div></li>
-        <li><span class="numeral" aria-hidden="true">III</span><div class="stack-4"><span class="tenet-name">Trim</span><span class="tenet-line">The bar rests as a fine line of trim; the first touch wakes it, icons rising from your finger.</span></div></li>
-        <li><span class="numeral" aria-hidden="true">IV</span><div class="stack-4"><span class="tenet-name">Spia</span><span class="tenet-line">A car’s tell-tale lamps in the trim: one per person you name, work, deliveries and the Cerniera apps, lit until dealt with.</span></div></li>
-      </ol>
-    </section>
-
-    <div class="spread-hinge" aria-hidden="true"></div>
-
-    <aside class="spread-right">
-      <section class="panel" aria-labelledby="get">
-        <h2 class="eyebrow" id="get">Get Fold Taskbar</h2>
-        <a class="btn btn-primary" href="https://github.com/cerniera-studio/fold-taskbar/releases/download/build-179/FoldTaskbar.apk">Download the APK</a>
+        <section class="panel" aria-labelledby="get">
+          <h2 class="eyebrow" id="get">Get Fold Taskbar</h2>
+          <a class="btn btn-primary" href="https://github.com/cerniera-studio/fold-taskbar/releases/download/build-179/FoldTaskbar.apk">Download the APK</a>
        <p class="fine">The newest version, 3 December 2026. Open it on the phone and allow the install. <a href="https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-179">What's new</a></p>
     <a class="btn" href="https://github.com/cerniera-studio/fold-taskbar">Source on GitHub</a>
     <p class="soon"><span class="lamp" aria-hidden="true"></span>Google Play: coming soon</p>
-        <p class="fine">Made for the Samsung Galaxy Z Fold. Android 12 or later.</p>
-      </section>
+          <p class="fine">Made for the Samsung Galaxy Z Fold. Android 12 or later.</p>
+        </section>
 
-      <section aria-labelledby="asks">
-        <h2 class="eyebrow" id="asks">What it asks for</h2>
-        <dl class="perms">
-          <div><dt>Accessibility service</dt><dd>The only way an ordinary app can draw over every app, know which app is on screen and ask for split screen. It listens for window changes only and does not read text or content inside apps.</dd></div>
-          <div><dt>Notification access</dt><dd>Optional. For now playing and Spia’s lamps, worked out in memory from the notifications showing. Nothing is kept or sent.</dd></div>
-          <div><dt>Calendar</dt><dd>Optional. For cues from your calendar in the bar.</dd></div>
-          <div><dt>Quick Settings tile</dt><dd>Shows whether the bar is running, and brings it back with a tap.</dd></div>
-        </dl>
-        <p class="fine">Nothing leaves the phone. No accounts, adverts or analytics. <a href="../privacy/fold-taskbar.html">Privacy policy</a></p>
-      </section>
-    </aside>
+        <section aria-labelledby="asks">
+          <h2 class="eyebrow" id="asks">What it asks for</h2>
+          <dl class="perms">
+            <div><dt>Accessibility service</dt><dd>The only way an ordinary app can draw over every app, know which app is on screen and ask for split screen. It listens for window changes only and does not read text or content inside apps.</dd></div>
+            <div><dt>Notification access</dt><dd>Optional. For now playing and Spia’s lamps, worked out in memory from the notifications showing. Nothing is kept or sent.</dd></div>
+            <div><dt>Calendar</dt><dd>Optional. For cues from your calendar in the bar.</dd></div>
+            <div><dt>Quick Settings tile</dt><dd>Shows whether the bar is running, and brings it back with a tap.</dd></div>
+          </dl>
+          <p class="fine">Nothing leaves the phone. No accounts, adverts or analytics. <a href="../privacy/fold-taskbar.html">Privacy policy</a></p>
+        </section>
+      </div>
+    </div>
   </div>
 
   <nav class="pager" aria-label="More apps">
@@ -86,7 +93,7 @@
 </main>
 
 <footer class="site-foot">
-  <span>Made in Leeds, for the Galaxy Z Fold</span>
+  <span>Made in Leeds, UK · For the Galaxy Z Fold 8 Ultra</span>
   <nav aria-label="Site"><a href="../index.html">Home</a><a href="../privacy.html">Privacy</a><a href="https://github.com/cerniera-studio">GitHub</a></nav>
 </footer>
 </body>
