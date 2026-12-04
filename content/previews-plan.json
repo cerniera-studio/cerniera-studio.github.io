@@ -5,25 +5,25 @@
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
         "url": "https://raw.githubusercontent.com/cerniera-studio/Cielo/screens-api33-guest/showcase-cover-edinburgh.png",
-        "label": "Cover screen · Edinburgh",
+        "label": "Cover screen",
         "bare": false
       },
       {
         "name": "screens-api33-guest:showcase-main-tokyo.png",
         "url": "https://raw.githubusercontent.com/cerniera-studio/Cielo/screens-api33-guest/showcase-main-tokyo.png",
-        "label": "Main screen · Tokyo",
+        "label": "Main screen",
         "bare": false
       },
       {
         "name": "screens-api33-guest:showcase-cover-new-york.png",
         "url": "https://raw.githubusercontent.com/cerniera-studio/Cielo/screens-api33-guest/showcase-cover-new-york.png",
-        "label": "Cover screen · New York",
+        "label": "Cover screen",
         "bare": false
       }
     ]
   },
   "fold-motion": {
-    "build": 148,
+    "build": 150,
     "shots": [
       {
         "name": "screens:shot-shape-cover-portrait.png",
@@ -32,75 +32,62 @@
         "bare": false
       },
       {
-        "name": "screens:shot-shape-main-landscape.png",
-        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-motion/screens/shot-shape-main-landscape.png",
+        "name": "screens:shot-showcase-main-travaso.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-motion/screens/shot-showcase-main-travaso.png",
+        "label": "Main screen",
+        "bare": false
+      },
+      {
+        "name": "screens:shot-showcase-main-fanale.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-motion/screens/shot-showcase-main-fanale.png",
         "label": "Main screen",
         "bare": false
       }
     ]
   },
   "fold-taskbar": {
-    "build": 179,
+    "build": 184,
     "shots": [
       {
-        "name": "screens-api33-swiftshader:1-cover-portrait-settings.png",
-        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-taskbar/screens-api33-swiftshader/1-cover-portrait-settings.png",
-        "label": "Cover screen",
-        "bare": false
-      },
-      {
-        "name": "screens-api33-swiftshader:6s-spia-home.png",
-        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-taskbar/screens-api33-swiftshader/6s-spia-home.png",
+        "name": "screens-api33-swiftshader:showcase-capsule-allapps.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-taskbar/screens-api33-swiftshader/showcase-capsule-allapps.png",
         "label": "Main screen",
         "bare": false
       },
       {
-        "name": "screens-api33-swiftshader:6-main-landscape-bar-over-app.png",
-        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-taskbar/screens-api33-swiftshader/6-main-landscape-bar-over-app.png",
+        "name": "screens-api33-swiftshader:showcase-capsule-over-app.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-taskbar/screens-api33-swiftshader/showcase-capsule-over-app.png",
+        "label": "Main screen",
+        "bare": false
+      },
+      {
+        "name": "screens-api33-swiftshader:showcase-pair-home.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-taskbar/screens-api33-swiftshader/showcase-pair-home.png",
         "label": "Main screen",
         "bare": false
       }
     ]
   },
   "fold-widgets": {
-    "build": 153,
+    "build": 155,
     "shots": [
       {
-        "name": "screens-api33-swiftshader:1-cover-portrait-preview.png",
-        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-widgets/screens-api33-swiftshader/1-cover-portrait-preview.png",
+        "name": "screens-api33-swiftshader:showcase/cover.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-widgets/screens-api33-swiftshader/showcase/cover.png",
         "label": "Cover screen",
         "bare": false
       },
       {
-        "name": "screens-api33-swiftshader:3-main-portrait-preview.png",
-        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-widgets/screens-api33-swiftshader/3-main-portrait-preview.png",
-        "label": "Main screen",
-        "bare": false
-      },
-      {
-        "name": "screens-api33-swiftshader:4-main-landscape-preview.png",
-        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-widgets/screens-api33-swiftshader/4-main-landscape-preview.png",
+        "name": "screens-api33-swiftshader:showcase/main.png",
+        "url": "https://raw.githubusercontent.com/cerniera-studio/fold-widgets/screens-api33-swiftshader/showcase/main.png",
         "label": "Main screen",
         "bare": false
       }
     ]
   },
   "nastro": {
-    "build": 88,
-    "shots": [
-      {
-        "name": "showcase-cover-still.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/showcase-cover-still.png",
-        "label": "Cover screen",
-        "bare": false
-      },
-      {
-        "name": "showcase-main-open.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/showcase-main-open.png",
-        "label": "Main screen",
-        "bare": false
-      }
-    ]
+    "build": 94,
+    "shots": []
   },
   "solco": {
     "build": 78,
@@ -120,17 +107,17 @@
     ]
   },
   "nodo": {
-    "build": 109,
+    "build": 111,
     "shots": [
       {
         "name": "shot-shape-cover-portrait.png",
-        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-shape-cover-portrait.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait.png",
-        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-shape-main-portrait.png",
         "label": "Main screen",
         "bare": false
       }

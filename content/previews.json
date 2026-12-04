@@ -30,8 +30,8 @@
     ]
   },
   "fold-motion": {
-    "build": 148,
-    "at": 1796342802,
+    "build": 150,
+    "at": 1796409957,
     "shots": [
       {
         "src": "previews/fold-motion/1.webp",
@@ -43,54 +43,62 @@
       },
       {
         "src": "previews/fold-motion/2.webp",
-        "w": 584,
-        "h": 560,
+        "w": 560,
+        "h": 584,
         "label": "Main screen",
-        "from": "screens:shot-shape-main-landscape.png",
+        "from": "screens:shot-showcase-main-travaso.png",
+        "bare": false
+      },
+      {
+        "src": "previews/fold-motion/3.webp",
+        "w": 560,
+        "h": 584,
+        "label": "Main screen",
+        "from": "screens:shot-showcase-main-fanale.png",
         "bare": false
       }
     ]
   },
   "fold-taskbar": {
-    "build": 179,
-    "at": 1796342802,
+    "build": 184,
+    "at": 1796409957,
     "shots": [
       {
         "src": "previews/fold-taskbar/1.webp",
         "w": 560,
-        "h": 1306,
-        "label": "Cover screen",
-        "from": "screens-api33-swiftshader:1-cover-portrait-settings.png",
+        "h": 584,
+        "label": "Main screen",
+        "from": "screens-api33-swiftshader:showcase-capsule-allapps.png",
         "bare": false
       },
       {
         "src": "previews/fold-taskbar/2.webp",
-        "w": 584,
-        "h": 560,
+        "w": 560,
+        "h": 584,
         "label": "Main screen",
-        "from": "screens-api33-swiftshader:6s-spia-home.png",
+        "from": "screens-api33-swiftshader:showcase-capsule-over-app.png",
         "bare": false
       },
       {
         "src": "previews/fold-taskbar/3.webp",
-        "w": 584,
-        "h": 560,
+        "w": 560,
+        "h": 584,
         "label": "Main screen",
-        "from": "screens-api33-swiftshader:6-main-landscape-bar-over-app.png",
+        "from": "screens-api33-swiftshader:showcase-pair-home.png",
         "bare": false
       }
     ]
   },
   "fold-widgets": {
-    "build": 153,
-    "at": 1796342802,
+    "build": 155,
+    "at": 1796409957,
     "shots": [
       {
         "src": "previews/fold-widgets/1.webp",
         "w": 560,
-        "h": 1306,
+        "h": 1308,
         "label": "Cover screen",
-        "from": "screens-api33-swiftshader:1-cover-portrait-preview.png",
+        "from": "screens-api33-swiftshader:showcase/cover.png",
         "bare": false
       },
       {
@@ -98,40 +106,15 @@
         "w": 560,
         "h": 584,
         "label": "Main screen",
-        "from": "screens-api33-swiftshader:3-main-portrait-preview.png",
-        "bare": false
-      },
-      {
-        "src": "previews/fold-widgets/3.webp",
-        "w": 584,
-        "h": 560,
-        "label": "Main screen",
-        "from": "screens-api33-swiftshader:4-main-landscape-preview.png",
+        "from": "screens-api33-swiftshader:showcase/main.png",
         "bare": false
       }
     ]
   },
   "nastro": {
-    "build": 86,
-    "at": 1796348030,
-    "shots": [
-      {
-        "src": "previews/nastro/1.webp",
-        "w": 560,
-        "h": 1306,
-        "label": "Cover screen",
-        "from": "showcase-cover-still.png",
-        "bare": false
-      },
-      {
-        "src": "previews/nastro/2.webp",
-        "w": 560,
-        "h": 584,
-        "label": "Main screen",
-        "from": "showcase-main-open.png",
-        "bare": false
-      }
-    ]
+    "build": 94,
+    "at": 1796409957,
+    "shots": []
   },
   "solco": {
     "build": 78,

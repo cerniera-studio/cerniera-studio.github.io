@@ -25,11 +25,11 @@
     "line": "A transition drawn over the screen each time the phone opens and closes.",
     "page": "https://cerniera-studio.github.io/apps/fold-motion.html",
     "build": {
-      "tag": "build-148",
-      "number": 148,
-      "published": "2026-11-30T11:19:00Z",
-      "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-148",
-      "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-148/FoldMotion.apk",
+      "tag": "build-150",
+      "number": 150,
+      "published": "2026-12-04T16:30:05Z",
+      "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-150",
+      "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-150/FoldMotion.apk",
       "shots": []
     }
   },
@@ -42,11 +42,11 @@
     "line": "A taskbar that works with any launcher, and rests as a single line of trim.",
     "page": "https://cerniera-studio.github.io/apps/fold-taskbar.html",
     "build": {
-      "tag": "build-179",
-      "number": 179,
-      "published": "2026-12-03T21:57:27Z",
-      "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-179",
-      "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-179/FoldTaskbar.apk",
+      "tag": "build-184",
+      "number": 184,
+      "published": "2026-12-04T16:31:16Z",
+      "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-184",
+      "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-184/FoldTaskbar.apk",
       "shots": []
     }
   },
@@ -59,11 +59,11 @@
     "line": "Music, agenda, weather and the month for the cover screen, in glass that reads the wallpaper behind it.",
     "page": "https://cerniera-studio.github.io/apps/fold-widgets.html",
     "build": {
-      "tag": "build-153",
-      "number": 153,
-      "published": "2026-11-30T11:18:53Z",
-      "page": "https://github.com/cerniera-studio/fold-widgets/releases/tag/build-153",
-      "apk": "https://github.com/cerniera-studio/fold-widgets/releases/download/build-153/FoldWidgets.apk",
+      "tag": "build-155",
+      "number": 155,
+      "published": "2026-12-04T16:29:47Z",
+      "page": "https://github.com/cerniera-studio/fold-widgets/releases/tag/build-155",
+      "apk": "https://github.com/cerniera-studio/fold-widgets/releases/download/build-155/FoldWidgets.apk",
       "shots": []
     }
   },
@@ -76,41 +76,12 @@
     "line": "A portable cassette player for the music on your phone. The fold is the door.",
     "page": "https://cerniera-studio.github.io/apps/nastro.html",
     "build": {
-      "tag": "build-88",
-      "number": 88,
-      "published": "2026-12-04T02:15:13Z",
-      "page": "https://github.com/cerniera-studio/Nastro/releases/tag/build-88",
-      "apk": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/Nastro.apk",
-      "shots": [
-        {
-          "name": "shot-win-another-app.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/shot-win-another-app.png"
-        },
-        {
-          "name": "shot-win-playing-cover-turned.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/shot-win-playing-cover-turned.png"
-        },
-        {
-          "name": "shot-win-playing-cover.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/shot-win-playing-cover.png"
-        },
-        {
-          "name": "shot-win-playing-popup-narrow.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/shot-win-playing-popup-narrow.png"
-        },
-        {
-          "name": "shot-win-playing-popup.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/shot-win-playing-popup.png"
-        },
-        {
-          "name": "showcase-cover-still.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/showcase-cover-still.png"
-        },
-        {
-          "name": "showcase-main-open.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-88/showcase-main-open.png"
-        }
-      ]
+      "tag": "build-94",
+      "number": 94,
+      "published": "2026-12-04T18:45:28Z",
+      "page": "https://github.com/cerniera-studio/Nastro/releases/tag/build-94",
+      "apk": "https://github.com/cerniera-studio/Nastro/releases/download/build-94/Nastro.apk",
+      "shots": []
     }
   },
   {
@@ -568,399 +539,399 @@
     "line": "Reminders as knots on one thread. The crease is now.",
     "page": "https://cerniera-studio.github.io/apps/nodo.html",
     "build": {
-      "tag": "build-109",
-      "number": 109,
-      "published": "2026-12-03T21:57:23Z",
-      "page": "https://github.com/cerniera-studio/nodo/releases/tag/build-109",
-      "apk": "https://github.com/cerniera-studio/nodo/releases/download/build-109/Nodo.apk",
+      "tag": "build-111",
+      "number": 111,
+      "published": "2026-12-04T16:30:40Z",
+      "page": "https://github.com/cerniera-studio/nodo/releases/tag/build-111",
+      "apk": "https://github.com/cerniera-studio/nodo/releases/download/build-111/Nodo.apk",
       "shots": [
         {
           "name": "shot-after-home.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-after-home.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-after-home.png"
         },
         {
           "name": "shot-corners-0.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-corners-0.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-corners-0.png"
         },
         {
           "name": "shot-corners-14.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-corners-14.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-corners-14.png"
         },
         {
           "name": "shot-corners-24.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-corners-24.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-corners-24.png"
         },
         {
           "name": "shot-corners-32.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-corners-32.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-corners-32.png"
         },
         {
           "name": "shot-detail.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-detail.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-detail.png"
         },
         {
           "name": "shot-dragged-done.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-dragged-done.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-dragged-done.png"
         },
         {
           "name": "shot-empty.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-empty.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-empty.png"
         },
         {
           "name": "shot-finish-AVORIO.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-finish-AVORIO.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-finish-AVORIO.png"
         },
         {
           "name": "shot-finish-CARBONIO.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-finish-CARBONIO.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-finish-CARBONIO.png"
         },
         {
           "name": "shot-finish-CERAMICA.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-finish-CERAMICA.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-finish-CERAMICA.png"
         },
         {
           "name": "shot-finish-CRISTALLO.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-finish-CRISTALLO.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-finish-CRISTALLO.png"
         },
         {
           "name": "shot-finish-GOCCIA.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-finish-GOCCIA.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-finish-GOCCIA.png"
         },
         {
           "name": "shot-finish-MEMBRANE.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-finish-MEMBRANE.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-finish-MEMBRANE.png"
         },
         {
           "name": "shot-finish-PAPER.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-finish-PAPER.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-finish-PAPER.png"
         },
         {
           "name": "shot-finish-ROSSO.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-finish-ROSSO.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-finish-ROSSO.png"
         },
         {
           "name": "shot-finish-SMOKE.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-finish-SMOKE.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-finish-SMOKE.png"
         },
         {
           "name": "shot-finish-VETRO.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-finish-VETRO.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-finish-VETRO.png"
         },
         {
           "name": "shot-finish-VISCONTI.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-finish-VISCONTI.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-finish-VISCONTI.png"
         },
         {
           "name": "shot-follow.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-follow.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-follow.png"
         },
         {
           "name": "shot-home-live.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-home-live.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-home-live.png"
         },
         {
           "name": "shot-home.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-home.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-home.png"
         },
         {
           "name": "shot-matrix-examples-110x110.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-110x110.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-110x110.png"
         },
         {
           "name": "shot-matrix-examples-128x267.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-128x267.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-128x267.png"
         },
         {
           "name": "shot-matrix-examples-177x226.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-177x226.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-177x226.png"
         },
         {
           "name": "shot-matrix-examples-177x300.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-177x300.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-177x300.png"
         },
         {
           "name": "shot-matrix-examples-177x480.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-177x480.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-177x480.png"
         },
         {
           "name": "shot-matrix-examples-192x164.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-192x164.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-192x164.png"
         },
         {
           "name": "shot-matrix-examples-255x164.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-255x164.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-255x164.png"
         },
         {
           "name": "shot-matrix-examples-255x267.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-255x267.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-255x267.png"
         },
         {
           "name": "shot-matrix-examples-255x361.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-255x361.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-255x361.png"
         },
         {
           "name": "shot-matrix-examples-300x120.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-300x120.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-300x120.png"
         },
         {
           "name": "shot-matrix-examples-385x226.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-385x226.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-385x226.png"
         },
         {
           "name": "shot-matrix-examples-385x480.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-385x480.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-385x480.png"
         },
         {
           "name": "shot-matrix-examples-560x300.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-examples-560x300.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-examples-560x300.png"
         },
         {
           "name": "shot-matrix-none-110x110.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-110x110.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-110x110.png"
         },
         {
           "name": "shot-matrix-none-128x267.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-128x267.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-128x267.png"
         },
         {
           "name": "shot-matrix-none-177x226.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-177x226.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-177x226.png"
         },
         {
           "name": "shot-matrix-none-177x300.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-177x300.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-177x300.png"
         },
         {
           "name": "shot-matrix-none-177x480.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-177x480.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-177x480.png"
         },
         {
           "name": "shot-matrix-none-192x164.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-192x164.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-192x164.png"
         },
         {
           "name": "shot-matrix-none-255x164.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-255x164.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-255x164.png"
         },
         {
           "name": "shot-matrix-none-255x267.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-255x267.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-255x267.png"
         },
         {
           "name": "shot-matrix-none-255x361.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-255x361.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-255x361.png"
         },
         {
           "name": "shot-matrix-none-300x120.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-300x120.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-300x120.png"
         },
         {
           "name": "shot-matrix-none-385x226.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-385x226.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-385x226.png"
         },
         {
           "name": "shot-matrix-none-385x480.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-385x480.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-385x480.png"
         },
         {
           "name": "shot-matrix-none-560x300.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-matrix-none-560x300.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-matrix-none-560x300.png"
         },
         {
           "name": "shot-notification.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-notification.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-notification.png"
         },
         {
           "name": "shot-pin-dialog.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-pin-dialog.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-pin-dialog.png"
         },
         {
           "name": "shot-preview-nodo.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-preview-nodo.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-preview-nodo.png"
         },
         {
           "name": "shot-scene-dusk.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-scene-dusk.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-scene-dusk.png"
         },
         {
           "name": "shot-scene-leaf.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-scene-leaf.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-scene-leaf.png"
         },
         {
           "name": "shot-scene-shells.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-scene-shells.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-scene-shells.png"
         },
         {
           "name": "shot-scene-solco.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-scene-solco.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-scene-solco.png"
         },
         {
           "name": "shot-settings-lower.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-settings-lower.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-settings-lower.png"
         },
         {
           "name": "shot-settings-moments.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-settings-moments.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-settings-moments.png"
         },
         {
           "name": "shot-settings.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-settings.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-settings.png"
         },
         {
           "name": "shot-shape-cover-landscape-detail.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-shape-cover-landscape-detail.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-shape-cover-landscape-detail.png"
         },
         {
           "name": "shot-shape-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-shape-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-shape-cover-landscape.png"
         },
         {
           "name": "shot-shape-cover-portrait-detail.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-shape-cover-portrait-detail.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-shape-cover-portrait-detail.png"
         },
         {
           "name": "shot-shape-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-shape-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-shape-cover-portrait.png"
         },
         {
           "name": "shot-shape-main-landscape-detail.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-shape-main-landscape-detail.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-shape-main-landscape-detail.png"
         },
         {
           "name": "shot-shape-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-shape-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-shape-main-landscape.png"
         },
         {
           "name": "shot-shape-main-portrait-detail.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-shape-main-portrait-detail.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-shape-main-portrait-detail.png"
         },
         {
           "name": "shot-shape-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-shape-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-shape-main-portrait.png"
         },
         {
           "name": "shot-tie-open.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-tie-open.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-tie-open.png"
         },
         {
           "name": "shot-tie-typed.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-tie-typed.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-tie-typed.png"
         },
         {
           "name": "shot-tied.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-tied.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-tied.png"
         },
         {
           "name": "shot-waiting-home-detail.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-waiting-home-detail.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-waiting-home-detail.png"
         },
         {
           "name": "shot-waiting-home.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-waiting-home.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-waiting-home.png"
         },
         {
           "name": "shot-widget-examples-cover-2x2.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-examples-cover-2x2.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-examples-cover-2x2.png"
         },
         {
           "name": "shot-widget-examples-cover-4x2.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-examples-cover-4x2.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-examples-cover-4x2.png"
         },
         {
           "name": "shot-widget-examples-cover-4x4.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-examples-cover-4x4.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-examples-cover-4x4.png"
         },
         {
           "name": "shot-widget-examples-cover-full.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-examples-cover-full.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-examples-cover-full.png"
         },
         {
           "name": "shot-widget-examples-cover-tall.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-examples-cover-tall.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-examples-cover-tall.png"
         },
         {
           "name": "shot-widget-examples-main-4x2.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-examples-main-4x2.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-examples-main-4x2.png"
         },
         {
           "name": "shot-widget-examples-main-full.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-examples-main-full.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-examples-main-full.png"
         },
         {
           "name": "shot-widget-examples-main-half.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-examples-main-half.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-examples-main-half.png"
         },
         {
           "name": "shot-widget-examples-main-wide.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-examples-main-wide.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-examples-main-wide.png"
         },
         {
           "name": "shot-widget-one-cover-2x2.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-one-cover-2x2.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-one-cover-2x2.png"
         },
         {
           "name": "shot-widget-one-cover-4x2.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-one-cover-4x2.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-one-cover-4x2.png"
         },
         {
           "name": "shot-widget-one-cover-4x4.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-one-cover-4x4.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-one-cover-4x4.png"
         },
         {
           "name": "shot-widget-one-cover-full.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-one-cover-full.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-one-cover-full.png"
         },
         {
           "name": "shot-widget-one-cover-tall.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-one-cover-tall.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-one-cover-tall.png"
         },
         {
           "name": "shot-widget-one-main-4x2.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-one-main-4x2.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-one-main-4x2.png"
         },
         {
           "name": "shot-widget-one-main-full.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-one-main-full.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-one-main-full.png"
         },
         {
           "name": "shot-widget-one-main-half.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-one-main-half.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-one-main-half.png"
         },
         {
           "name": "shot-widget-one-main-wide.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget-one-main-wide.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget-one-main-wide.png"
         },
         {
           "name": "shot-widget.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-widget.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-widget.png"
         },
         {
           "name": "shot-win-edit-open.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-win-edit-open.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-win-edit-open.png"
         },
         {
           "name": "shot-win-edit-turned.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-win-edit-turned.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-win-edit-turned.png"
         },
         {
           "name": "shot-win-edit-upright.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-win-edit-upright.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-win-edit-upright.png"
         },
         {
           "name": "shot-win-thread-popup-narrow.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-win-thread-popup-narrow.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-win-thread-popup-narrow.png"
         },
         {
           "name": "shot-win-thread-popup-wide.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-win-thread-popup-wide.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-win-thread-popup-wide.png"
         },
         {
           "name": "shot-win-tie-turned.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-win-tie-turned.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-win-tie-turned.png"
         },
         {
           "name": "shot-win-tie-upright.png",
-          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-109/shot-win-tie-upright.png"
+          "url": "https://github.com/cerniera-studio/nodo/releases/download/build-111/shot-win-tie-upright.png"
         }
       ]
     }
