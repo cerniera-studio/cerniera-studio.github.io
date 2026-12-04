@@ -113,8 +113,33 @@
   },
   "nastro": {
     "build": 94,
-    "at": 1796409957,
-    "shots": []
+    "at": 1796411051,
+    "shots": [
+      {
+        "src": "previews/nastro/1.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "showcase-cover-still.png",
+        "bare": false
+      },
+      {
+        "src": "previews/nastro/2.webp",
+        "w": 1306,
+        "h": 560,
+        "label": "Cover screen",
+        "from": "showcase-cover-landscape.png",
+        "bare": false
+      },
+      {
+        "src": "previews/nastro/3.webp",
+        "w": 560,
+        "h": 584,
+        "label": "Main screen",
+        "from": "showcase-main-open.png",
+        "bare": false
+      }
+    ]
   },
   "solco": {
     "build": 78,
