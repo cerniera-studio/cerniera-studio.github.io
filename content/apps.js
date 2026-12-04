@@ -61,9 +61,8 @@ module.exports = [
     // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
     // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '1-cover-portrait-preview.png', label: 'Cover screen' },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '3-main-portrait-preview.png', label: 'Main screen' },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '4-main-landscape-preview.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'showcase/cover.png', label: 'Cover screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'showcase/main.png', label: 'Main screen' },
     ],
     name: 'Fold Widgets',
     repo: 'fold-widgets',
@@ -101,6 +100,7 @@ module.exports = [
     // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
       { from: 'release', path: 'showcase-cover-still.png', label: 'Cover screen' },
+      { from: 'release', path: 'showcase-cover-landscape.png', label: 'Cover screen' },
       { from: 'release', path: 'showcase-main-open.png', label: 'Main screen' },
     ],
     name: 'Nastro',
@@ -200,7 +200,8 @@ module.exports = [
     // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
       { from: 'branch', branch: 'screens', path: 'shot-shape-cover-portrait.png', label: 'Cover screen' },
-      { from: 'branch', branch: 'screens', path: 'shot-shape-main-landscape.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens', path: 'shot-showcase-main-travaso.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens', path: 'shot-showcase-main-fanale.png', label: 'Main screen' },
     ],
     name: 'Fold Motion',
     repo: 'fold-motion',
@@ -290,9 +291,9 @@ module.exports = [
     // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
     // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     previews: [
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '1-cover-portrait-settings.png', label: 'Cover screen' },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '6s-spia-home.png', label: 'Main screen' },
-      { from: 'branch', branch: 'screens-api33-swiftshader', path: '6-main-landscape-bar-over-app.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'showcase-capsule-allapps.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'showcase-capsule-over-app.png', label: 'Main screen' },
+      { from: 'branch', branch: 'screens-api33-swiftshader', path: 'showcase-pair-home.png', label: 'Main screen' },
     ],
     name: 'Fold Taskbar',
     repo: 'fold-taskbar',
