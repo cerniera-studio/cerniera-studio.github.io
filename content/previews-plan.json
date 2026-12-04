@@ -1,6 +1,6 @@
 {
   "cielo": {
-    "build": 50,
+    "build": 54,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -86,7 +86,7 @@
     ]
   },
   "nastro": {
-    "build": 80,
+    "build": 86,
     "shots": []
   },
   "solco": {

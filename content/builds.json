@@ -1,10 +1,10 @@
 {
   "cielo": {
-    "tag": "build-50",
-    "number": 50,
-    "published": "2026-12-03T21:57:34Z",
-    "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-50",
-    "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-50/Cielo.apk",
+    "tag": "build-54",
+    "number": 54,
+    "published": "2026-12-04T01:23:22Z",
+    "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-54",
+    "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-54/Cielo.apk",
     "shots": []
   },
   "fold-motion": {
@@ -32,11 +32,11 @@
     "shots": []
   },
   "nastro": {
-    "tag": "build-80",
-    "number": 80,
-    "published": "2026-12-03T21:57:07Z",
-    "page": "https://github.com/cerniera-studio/Nastro/releases/tag/build-80",
-    "apk": "https://github.com/cerniera-studio/Nastro/releases/download/build-80/Nastro.apk",
+    "tag": "build-86",
+    "number": 86,
+    "published": "2026-12-04T01:24:42Z",
+    "page": "https://github.com/cerniera-studio/Nastro/releases/tag/build-86",
+    "apk": "https://github.com/cerniera-studio/Nastro/releases/download/build-86/Nastro.apk",
     "shots": []
   },
   "solco": {
