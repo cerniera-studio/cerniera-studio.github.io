@@ -87,7 +87,20 @@
   },
   "nastro": {
     "build": 86,
-    "shots": []
+    "shots": [
+      {
+        "name": "showcase-cover-still.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-86/showcase-cover-still.png",
+        "label": "Cover screen",
+        "bare": false
+      },
+      {
+        "name": "showcase-main-open.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-86/showcase-main-open.png",
+        "label": "Main screen",
+        "bare": false
+      }
+    ]
   },
   "solco": {
     "build": 78,

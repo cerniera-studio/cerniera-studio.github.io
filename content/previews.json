@@ -112,9 +112,26 @@
     ]
   },
   "nastro": {
-    "build": 80,
-    "at": 1796342802,
-    "shots": []
+    "build": 86,
+    "at": 1796348030,
+    "shots": [
+      {
+        "src": "previews/nastro/1.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "showcase-cover-still.png",
+        "bare": false
+      },
+      {
+        "src": "previews/nastro/2.webp",
+        "w": 560,
+        "h": 584,
+        "label": "Main screen",
+        "from": "showcase-main-open.png",
+        "bare": false
+      }
+    ]
   },
   "solco": {
     "build": 78,
