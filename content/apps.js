@@ -74,7 +74,7 @@ module.exports = [
       ['Music', 'Whatever is playing, from whichever player is active: Spotify, Poweramp, any app with a media session.'],
       ['Agenda and Month', 'Today, then the next two weeks from your calendars. The month, Monday first, busy days dotted.'],
       ['Weather', 'Temperature, sky and the day’s range, with the coming hours on the large widget.'],
-      ['Glass finishes', 'Cristallo, Vetro, Smoked glass, Membrane, Rosso lacquer, Avorio, Carbonio and Ceramica adapt to the wallpaper behind each widget; Visconti and Paper are fixed.'],
+      ['Glass finishes', 'Cristallo, Vetro, Goccia, Smoked glass, Membrane, Rosso lacquer, Avorio, Carbonio, Ceramica and Ottone adapt to the wallpaper behind each widget; Visconti and Paper are fixed.'],
     ],
     download: actions('fold-widgets'),
     permissions: [
@@ -205,11 +205,11 @@ module.exports = [
     name: 'Fold Motion',
     repo: 'fold-motion',
     kind: 'Fold transitions',
-    line: 'A membrane that parts at the crease each time the phone opens.',
+    line: 'A transition drawn over the screen each time the phone opens and closes.',
     intro: 'A transition drawn over the screen as the Fold opens and closes. It learns your closing speed and fits itself inside it, measures its own frame timing, and restarts itself if the phone stops it.',
     features: [
-      ['Membrana', 'One membrane parts on two hanging curves from the hinge, thins where it is stretched, and snaps taut; closing, it seals into a last point of light.'],
-      ['Visconti, Giulietta, Fanale', 'A lacquer arch, a pair of rear lamps, a car locking: three more ways to open and close.'],
+      ['Travaso', 'Your screen pours out of the crease like a liquid and spreads to fill the glass; closing drains it back into the crease and pours it onto the cover.'],
+      ['Fanale, Otto, Circuito', 'Three ways with a pair of lamps: light rising from the hinge, figure-8 rings sweeping together, or light running in from the outer edges to the crease.'],
       ['Concentrato', 'Every style reads how fast you folded and keeps less detail the faster you go; the movement itself always stays.'],
     ],
     download: releases('fold-motion'),

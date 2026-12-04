@@ -22,7 +22,7 @@
     "repo": "cerniera-studio/fold-motion",
     "role": "cornerstone",
     "kind": "Fold transitions",
-    "line": "A membrane that parts at the crease each time the phone opens.",
+    "line": "A transition drawn over the screen each time the phone opens and closes.",
     "page": "https://cerniera-studio.github.io/apps/fold-motion.html",
     "build": {
       "tag": "build-148",
