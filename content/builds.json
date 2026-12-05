@@ -32,43 +32,43 @@
     "shots": []
   },
   "nastro": {
-    "tag": "build-94",
-    "number": 94,
-    "published": "2026-12-04T18:45:28Z",
-    "page": "https://github.com/cerniera-studio/Nastro/releases/tag/build-94",
-    "apk": "https://github.com/cerniera-studio/Nastro/releases/download/build-94/Nastro.apk",
+    "tag": "build-99",
+    "number": 99,
+    "published": "2026-12-04T23:52:56Z",
+    "page": "https://github.com/cerniera-studio/Nastro/releases/tag/build-99",
+    "apk": "https://github.com/cerniera-studio/Nastro/releases/download/build-99/Nastro.apk",
     "shots": [
       {
         "name": "shot-win-another-app.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-94/shot-win-another-app.png"
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-99/shot-win-another-app.png"
       },
       {
         "name": "shot-win-playing-cover-turned.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-94/shot-win-playing-cover-turned.png"
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-99/shot-win-playing-cover-turned.png"
       },
       {
         "name": "shot-win-playing-cover.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-94/shot-win-playing-cover.png"
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-99/shot-win-playing-cover.png"
       },
       {
         "name": "shot-win-playing-popup-narrow.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-94/shot-win-playing-popup-narrow.png"
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-99/shot-win-playing-popup-narrow.png"
       },
       {
         "name": "shot-win-playing-popup.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-94/shot-win-playing-popup.png"
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-99/shot-win-playing-popup.png"
       },
       {
         "name": "showcase-cover-landscape.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-94/showcase-cover-landscape.png"
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-99/showcase-cover-landscape.png"
       },
       {
         "name": "showcase-cover-still.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-94/showcase-cover-still.png"
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-99/showcase-cover-still.png"
       },
       {
         "name": "showcase-main-open.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-94/showcase-main-open.png"
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-99/showcase-main-open.png"
       }
     ]
   },
