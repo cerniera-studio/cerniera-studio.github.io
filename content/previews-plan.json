@@ -86,23 +86,23 @@
     ]
   },
   "nastro": {
-    "build": 106,
+    "build": 114,
     "shots": [
       {
         "name": "showcase-cover-still.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-106/showcase-cover-still.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-114/showcase-cover-still.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "showcase-cover-landscape.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-106/showcase-cover-landscape.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-114/showcase-cover-landscape.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "showcase-main-open.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-106/showcase-main-open.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-114/showcase-main-open.png",
         "label": "Main screen",
         "bare": false
       }
