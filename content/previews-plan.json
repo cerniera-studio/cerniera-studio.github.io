@@ -86,40 +86,40 @@
     ]
   },
   "nastro": {
-    "build": 119,
+    "build": 123,
     "shots": [
       {
         "name": "showcase-cover-still.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-119/showcase-cover-still.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-123/showcase-cover-still.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "showcase-cover-landscape.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-119/showcase-cover-landscape.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-123/showcase-cover-landscape.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "showcase-main-open.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-119/showcase-main-open.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-123/showcase-main-open.png",
         "label": "Main screen",
         "bare": false
       }
     ]
   },
   "solco": {
-    "build": 80,
+    "build": 85,
     "shots": [
       {
         "name": "shot-preview-solco.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-80/shot-preview-solco.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-85/shot-preview-solco.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait-solco.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-80/shot-shape-main-portrait-solco.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-85/shot-shape-main-portrait-solco.png",
         "label": "Main screen",
         "bare": false
       }
