@@ -208,33 +208,8 @@
     ]
   },
   "sveglia": {
-    "build": 60,
-    "at": 1796414719,
-    "shots": [
-      {
-        "src": "previews/sveglia/1.webp",
-        "w": 560,
-        "h": 1306,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-portrait-list.png",
-        "bare": false
-      },
-      {
-        "src": "previews/sveglia/2.webp",
-        "w": 560,
-        "h": 560,
-        "label": "Main screen",
-        "from": "shot-dawn-unfolded.png",
-        "bare": false
-      },
-      {
-        "src": "previews/sveglia/3.webp",
-        "w": 560,
-        "h": 1306,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-portrait-bedside.png",
-        "bare": false
-      }
-    ]
+    "build": 65,
+    "at": 1796959665,
+    "shots": []
   }
 }

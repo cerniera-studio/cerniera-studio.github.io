@@ -1,6 +1,6 @@
 {
   "cielo": {
-    "build": 55,
+    "build": 60,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -69,7 +69,7 @@
     ]
   },
   "fold-widgets": {
-    "build": 155,
+    "build": 157,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase/cover.png",
@@ -109,17 +109,17 @@
     ]
   },
   "solco": {
-    "build": 85,
+    "build": 87,
     "shots": [
       {
         "name": "shot-preview-solco.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-85/shot-preview-solco.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-87/shot-preview-solco.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait-solco.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-85/shot-shape-main-portrait-solco.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-87/shot-shape-main-portrait-solco.png",
         "label": "Main screen",
         "bare": false
       }
@@ -143,43 +143,24 @@
     ]
   },
   "riserva": {
-    "build": 40,
+    "build": 43,
     "shots": [
       {
         "name": "shot-shape-cover-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-40/shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-43/shot-shape-cover-portrait.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-40/shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-43/shot-shape-main-portrait.png",
         "label": "Main screen",
         "bare": false
       }
     ]
   },
   "sveglia": {
-    "build": 60,
-    "shots": [
-      {
-        "name": "shot-shape-cover-portrait-list.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-60/shot-shape-cover-portrait-list.png",
-        "label": "Cover screen",
-        "bare": false
-      },
-      {
-        "name": "shot-dawn-unfolded.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-60/shot-dawn-unfolded.png",
-        "label": "Main screen",
-        "bare": false
-      },
-      {
-        "name": "shot-shape-cover-portrait-bedside.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-60/shot-shape-cover-portrait-bedside.png",
-        "label": "Cover screen",
-        "bare": false
-      }
-    ]
+    "build": 65,
+    "shots": []
   }
 }
