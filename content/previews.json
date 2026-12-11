@@ -1,7 +1,7 @@
 {
   "cielo": {
-    "build": 55,
-    "at": 1796414719,
+    "build": 62,
+    "at": 1797022370,
     "shots": [
       {
         "src": "previews/cielo/1.webp",
@@ -30,8 +30,8 @@
     ]
   },
   "fold-motion": {
-    "build": 150,
-    "at": 1796414719,
+    "build": 154,
+    "at": 1797022370,
     "shots": [
       {
         "src": "previews/fold-motion/1.webp",
@@ -60,8 +60,8 @@
     ]
   },
   "fold-taskbar": {
-    "build": 184,
-    "at": 1796414719,
+    "build": 191,
+    "at": 1797022370,
     "shots": [
       {
         "src": "previews/fold-taskbar/1.webp",
@@ -90,8 +90,8 @@
     ]
   },
   "fold-widgets": {
-    "build": 155,
-    "at": 1796414719,
+    "build": 159,
+    "at": 1797022370,
     "shots": [
       {
         "src": "previews/fold-widgets/1.webp",
@@ -112,8 +112,8 @@
     ]
   },
   "nastro": {
-    "build": 94,
-    "at": 1796414719,
+    "build": 128,
+    "at": 1797022370,
     "shots": [
       {
         "src": "previews/nastro/1.webp",
@@ -142,8 +142,8 @@
     ]
   },
   "solco": {
-    "build": 78,
-    "at": 1796414719,
+    "build": 91,
+    "at": 1797022370,
     "shots": [
       {
         "src": "previews/solco/1.webp",
@@ -164,8 +164,8 @@
     ]
   },
   "nodo": {
-    "build": 111,
-    "at": 1796414719,
+    "build": 118,
+    "at": 1797022370,
     "shots": [
       {
         "src": "previews/nodo/1.webp",
@@ -186,8 +186,8 @@
     ]
   },
   "riserva": {
-    "build": 40,
-    "at": 1796414719,
+    "build": 47,
+    "at": 1797022370,
     "shots": [
       {
         "src": "previews/riserva/1.webp",
@@ -208,8 +208,33 @@
     ]
   },
   "sveglia": {
-    "build": 65,
-    "at": 1796959665,
-    "shots": []
+    "build": 69,
+    "at": 1797022370,
+    "shots": [
+      {
+        "src": "previews/sveglia/1.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-portrait-list.png",
+        "bare": false
+      },
+      {
+        "src": "previews/sveglia/2.webp",
+        "w": 560,
+        "h": 560,
+        "label": "Main screen",
+        "from": "shot-dawn-unfolded.png",
+        "bare": false
+      },
+      {
+        "src": "previews/sveglia/3.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-portrait-bedside.png",
+        "bare": false
+      }
+    ]
   }
 }
