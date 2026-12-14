@@ -1,6 +1,6 @@
 {
   "cielo": {
-    "build": 66,
+    "build": 68,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -23,7 +23,7 @@
     ]
   },
   "fold-motion": {
-    "build": 157,
+    "build": 159,
     "shots": [
       {
         "name": "screens:shot-shape-cover-portrait.png",
@@ -46,7 +46,7 @@
     ]
   },
   "fold-taskbar": {
-    "build": 198,
+    "build": 200,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase-capsule-allapps.png",
@@ -69,7 +69,7 @@
     ]
   },
   "fold-widgets": {
-    "build": 177,
+    "build": 179,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase/cover.png",
@@ -143,40 +143,40 @@
     ]
   },
   "riserva": {
-    "build": 48,
+    "build": 50,
     "shots": [
       {
         "name": "shot-shape-cover-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-shape-cover-portrait.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-shape-main-portrait.png",
         "label": "Main screen",
         "bare": false
       }
     ]
   },
   "sveglia": {
-    "build": 72,
+    "build": 74,
     "shots": [
       {
         "name": "shot-shape-cover-portrait-list.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-list.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-list.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-dawn-unfolded.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-dawn-unfolded.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-dawn-unfolded.png",
         "label": "Main screen",
         "bare": false
       },
       {
         "name": "shot-shape-cover-portrait-bedside.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-bedside.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-bedside.png",
         "label": "Cover screen",
         "bare": false
       }

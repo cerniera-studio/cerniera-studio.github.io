@@ -8,11 +8,11 @@
     "line": "The week’s weather, drawn as a sky.",
     "page": "https://cerniera-studio.github.io/apps/cielo.html",
     "build": {
-      "tag": "build-66",
-      "number": 66,
-      "published": "2026-12-13T16:09:16Z",
-      "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-66",
-      "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-66/Cielo.apk",
+      "tag": "build-68",
+      "number": 68,
+      "published": "2026-12-14T07:30:50Z",
+      "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-68",
+      "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-68/Cielo.apk",
       "shots": []
     }
   },
@@ -25,11 +25,11 @@
     "line": "A transition drawn over the screen each time the phone opens and closes.",
     "page": "https://cerniera-studio.github.io/apps/fold-motion.html",
     "build": {
-      "tag": "build-157",
-      "number": 157,
-      "published": "2026-12-13T16:09:37Z",
-      "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-157",
-      "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-157/FoldMotion.apk",
+      "tag": "build-159",
+      "number": 159,
+      "published": "2026-12-14T07:27:49Z",
+      "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-159",
+      "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-159/FoldMotion.apk",
       "shots": []
     }
   },
@@ -42,11 +42,11 @@
     "line": "A taskbar that works with any launcher, and rests as a single line of trim.",
     "page": "https://cerniera-studio.github.io/apps/fold-taskbar.html",
     "build": {
-      "tag": "build-198",
-      "number": 198,
-      "published": "2026-12-13T16:08:33Z",
-      "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-198",
-      "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-198/FoldTaskbar.apk",
+      "tag": "build-200",
+      "number": 200,
+      "published": "2026-12-14T07:36:18Z",
+      "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-200",
+      "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-200/FoldTaskbar.apk",
       "shots": []
     }
   },
@@ -59,11 +59,11 @@
     "line": "Music, agenda, weather and the month for the cover screen, in glass that reads the wallpaper behind it.",
     "page": "https://cerniera-studio.github.io/apps/fold-widgets.html",
     "build": {
-      "tag": "build-177",
-      "number": 177,
-      "published": "2026-12-13T16:09:03Z",
-      "page": "https://github.com/cerniera-studio/fold-widgets/releases/tag/build-177",
-      "apk": "https://github.com/cerniera-studio/fold-widgets/releases/download/build-177/FoldWidgets.apk",
+      "tag": "build-179",
+      "number": 179,
+      "published": "2026-12-14T07:28:17Z",
+      "page": "https://github.com/cerniera-studio/fold-widgets/releases/tag/build-179",
+      "apk": "https://github.com/cerniera-studio/fold-widgets/releases/download/build-179/FoldWidgets.apk",
       "shots": []
     }
   },
@@ -978,91 +978,91 @@
     "line": "A fuel gauge for the two screens, with a reserve lamp that says when to stay folded.",
     "page": "https://cerniera-studio.github.io/apps/riserva.html",
     "build": {
-      "tag": "build-48",
-      "number": 48,
-      "published": "2026-12-13T16:09:20Z",
-      "page": "https://github.com/cerniera-studio/Riserva/releases/tag/build-48",
-      "apk": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/Riserva.apk",
+      "tag": "build-50",
+      "number": 50,
+      "published": "2026-12-14T07:23:55Z",
+      "page": "https://github.com/cerniera-studio/Riserva/releases/tag/build-50",
+      "apk": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/Riserva.apk",
       "shots": [
         {
           "name": "shot-home-lower.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-home-lower.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-home-lower.png"
         },
         {
           "name": "shot-home-rates.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-home-rates.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-home-rates.png"
         },
         {
           "name": "shot-home-today.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-home-today.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-home-today.png"
         },
         {
           "name": "shot-home.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-home.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-home.png"
         },
         {
           "name": "shot-matrix-110x110.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-matrix-110x110.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-matrix-110x110.png"
         },
         {
           "name": "shot-matrix-110x50.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-matrix-110x50.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-matrix-110x50.png"
         },
         {
           "name": "shot-matrix-128x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-matrix-128x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-matrix-128x267.png"
         },
         {
           "name": "shot-matrix-177x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-matrix-177x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-matrix-177x226.png"
         },
         {
           "name": "shot-matrix-192x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-matrix-192x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-matrix-192x164.png"
         },
         {
           "name": "shot-matrix-255x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-matrix-255x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-matrix-255x164.png"
         },
         {
           "name": "shot-matrix-255x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-matrix-255x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-matrix-255x267.png"
         },
         {
           "name": "shot-matrix-300x120.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-matrix-300x120.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-matrix-300x120.png"
         },
         {
           "name": "shot-matrix-385x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-matrix-385x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-matrix-385x226.png"
         },
         {
           "name": "shot-preview_riserva.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-preview_riserva.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-preview_riserva.png"
         },
         {
           "name": "shot-reserve-top.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-reserve-top.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-reserve-top.png"
         },
         {
           "name": "shot-reserve.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-reserve.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-reserve.png"
         },
         {
           "name": "shot-shape-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-shape-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-shape-cover-landscape.png"
         },
         {
           "name": "shot-shape-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-shape-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-shape-cover-portrait.png"
         },
         {
           "name": "shot-shape-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-shape-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-shape-main-landscape.png"
         },
         {
           "name": "shot-shape-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-48/shot-shape-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-50/shot-shape-main-portrait.png"
         }
       ]
     }
@@ -1076,307 +1076,307 @@
     "line": "An alarm that wakes you with a dawn, and stops when you fold the phone.",
     "page": "https://cerniera-studio.github.io/apps/sveglia.html",
     "build": {
-      "tag": "build-72",
-      "number": 72,
-      "published": "2026-12-13T16:09:23Z",
-      "page": "https://github.com/cerniera-studio/sveglia/releases/tag/build-72",
-      "apk": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/Sveglia.apk",
+      "tag": "build-74",
+      "number": 74,
+      "published": "2026-12-14T07:36:37Z",
+      "page": "https://github.com/cerniera-studio/sveglia/releases/tag/build-74",
+      "apk": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/Sveglia.apk",
       "shots": [
         {
           "name": "shot-after-snooze.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-after-snooze.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-after-snooze.png"
         },
         {
           "name": "shot-bedside-QUIET.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-bedside-QUIET.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-bedside-QUIET.png"
         },
         {
           "name": "shot-bedside-SKY.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-bedside-SKY.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-bedside-SKY.png"
         },
         {
           "name": "shot-bedside-TIDE.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-bedside-TIDE.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-bedside-TIDE.png"
         },
         {
           "name": "shot-bedside-touched.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-bedside-touched.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-bedside-touched.png"
         },
         {
           "name": "shot-bedside.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-bedside.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-bedside.png"
         },
         {
           "name": "shot-chrono-before-end.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-chrono-before-end.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-chrono-before-end.png"
         },
         {
           "name": "shot-chrono-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-chrono-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-chrono-ringing.png"
         },
         {
           "name": "shot-chrono-stopped.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-chrono-stopped.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-chrono-stopped.png"
         },
         {
           "name": "shot-dawn-early.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-dawn-early.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-dawn-early.png"
         },
         {
           "name": "shot-dawn-late.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-dawn-late.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-dawn-late.png"
         },
         {
           "name": "shot-dawn-unfolded.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-dawn-unfolded.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-dawn-unfolded.png"
         },
         {
           "name": "shot-diurno-demo.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-diurno-demo.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-diurno-demo.png"
         },
         {
           "name": "shot-diurno-empty.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-diurno-empty.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-diurno-empty.png"
         },
         {
           "name": "shot-home-day.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-home-day.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-home-day.png"
         },
         {
           "name": "shot-home-lower.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-home-lower.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-home-lower.png"
         },
         {
           "name": "shot-home-morning.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-home-morning.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-home-morning.png"
         },
         {
           "name": "shot-home-unfolded.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-home-unfolded.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-home-unfolded.png"
         },
         {
           "name": "shot-home-with-alarm.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-home-with-alarm.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-home-with-alarm.png"
         },
         {
           "name": "shot-home.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-home.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-home.png"
         },
         {
           "name": "shot-new-alarm-scrolled.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-new-alarm-scrolled.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-new-alarm-scrolled.png"
         },
         {
           "name": "shot-new-alarm-turned.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-new-alarm-turned.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-new-alarm-turned.png"
         },
         {
           "name": "shot-new-alarm.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-new-alarm.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-new-alarm.png"
         },
         {
           "name": "shot-ringing-unfolded.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-ringing-unfolded.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-ringing-unfolded.png"
         },
         {
           "name": "shot-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-ringing.png"
         },
         {
           "name": "shot-settings-screensaver.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-settings-screensaver.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-settings-screensaver.png"
         },
         {
           "name": "shot-shape-cover-landscape-bedside.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-landscape-bedside.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-landscape-bedside.png"
         },
         {
           "name": "shot-shape-cover-landscape-chrono-set-timer.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-landscape-chrono-set-timer.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-landscape-chrono-set-timer.png"
         },
         {
           "name": "shot-shape-cover-landscape-chrono-set.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-landscape-chrono-set.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-landscape-chrono-set.png"
         },
         {
           "name": "shot-shape-cover-landscape-chrono-stopwatch.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-landscape-chrono-stopwatch.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-landscape-chrono-stopwatch.png"
         },
         {
           "name": "shot-shape-cover-landscape-chrono-timers.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-landscape-chrono-timers.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-landscape-chrono-timers.png"
         },
         {
           "name": "shot-shape-cover-landscape-dawn.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-landscape-dawn.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-landscape-dawn.png"
         },
         {
           "name": "shot-shape-cover-landscape-diurno.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-landscape-diurno.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-landscape-diurno.png"
         },
         {
           "name": "shot-shape-cover-landscape-list.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-landscape-list.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-landscape-list.png"
         },
         {
           "name": "shot-shape-cover-landscape-mattina.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-landscape-mattina.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-landscape-mattina.png"
         },
         {
           "name": "shot-shape-cover-landscape-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-landscape-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-landscape-ringing.png"
         },
         {
           "name": "shot-shape-cover-portrait-bedside.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-bedside.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-bedside.png"
         },
         {
           "name": "shot-shape-cover-portrait-chrono-set-timer.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-chrono-set-timer.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-chrono-set-timer.png"
         },
         {
           "name": "shot-shape-cover-portrait-chrono-set.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-chrono-set.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-chrono-set.png"
         },
         {
           "name": "shot-shape-cover-portrait-chrono-stopwatch.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-chrono-stopwatch.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-chrono-stopwatch.png"
         },
         {
           "name": "shot-shape-cover-portrait-chrono-timers.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-chrono-timers.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-chrono-timers.png"
         },
         {
           "name": "shot-shape-cover-portrait-dawn.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-dawn.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-dawn.png"
         },
         {
           "name": "shot-shape-cover-portrait-diurno.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-diurno.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-diurno.png"
         },
         {
           "name": "shot-shape-cover-portrait-list.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-list.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-list.png"
         },
         {
           "name": "shot-shape-cover-portrait-mattina.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-mattina.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-mattina.png"
         },
         {
           "name": "shot-shape-cover-portrait-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-cover-portrait-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-ringing.png"
         },
         {
           "name": "shot-shape-main-landscape-bedside.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-landscape-bedside.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-landscape-bedside.png"
         },
         {
           "name": "shot-shape-main-landscape-chrono-set-timer.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-landscape-chrono-set-timer.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-landscape-chrono-set-timer.png"
         },
         {
           "name": "shot-shape-main-landscape-chrono-set.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-landscape-chrono-set.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-landscape-chrono-set.png"
         },
         {
           "name": "shot-shape-main-landscape-chrono-stopwatch.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-landscape-chrono-stopwatch.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-landscape-chrono-stopwatch.png"
         },
         {
           "name": "shot-shape-main-landscape-chrono-timers.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-landscape-chrono-timers.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-landscape-chrono-timers.png"
         },
         {
           "name": "shot-shape-main-landscape-dawn.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-landscape-dawn.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-landscape-dawn.png"
         },
         {
           "name": "shot-shape-main-landscape-diurno.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-landscape-diurno.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-landscape-diurno.png"
         },
         {
           "name": "shot-shape-main-landscape-list.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-landscape-list.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-landscape-list.png"
         },
         {
           "name": "shot-shape-main-landscape-mattina.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-landscape-mattina.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-landscape-mattina.png"
         },
         {
           "name": "shot-shape-main-landscape-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-landscape-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-landscape-ringing.png"
         },
         {
           "name": "shot-shape-main-portrait-bedside.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-portrait-bedside.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-portrait-bedside.png"
         },
         {
           "name": "shot-shape-main-portrait-chrono-set-timer.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-portrait-chrono-set-timer.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-portrait-chrono-set-timer.png"
         },
         {
           "name": "shot-shape-main-portrait-chrono-set.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-portrait-chrono-set.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-portrait-chrono-set.png"
         },
         {
           "name": "shot-shape-main-portrait-chrono-stopwatch.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-portrait-chrono-stopwatch.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-portrait-chrono-stopwatch.png"
         },
         {
           "name": "shot-shape-main-portrait-chrono-timers.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-portrait-chrono-timers.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-portrait-chrono-timers.png"
         },
         {
           "name": "shot-shape-main-portrait-dawn.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-portrait-dawn.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-portrait-dawn.png"
         },
         {
           "name": "shot-shape-main-portrait-diurno.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-portrait-diurno.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-portrait-diurno.png"
         },
         {
           "name": "shot-shape-main-portrait-list.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-portrait-list.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-portrait-list.png"
         },
         {
           "name": "shot-shape-main-portrait-mattina.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-portrait-mattina.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-portrait-mattina.png"
         },
         {
           "name": "shot-shape-main-portrait-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-shape-main-portrait-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-main-portrait-ringing.png"
         },
         {
           "name": "shot-win-dawn-popup-full.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-win-dawn-popup-full.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-win-dawn-popup-full.png"
         },
         {
           "name": "shot-win-dawn-popup-narrow.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-win-dawn-popup-narrow.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-win-dawn-popup-narrow.png"
         },
         {
           "name": "shot-win-dawn-turned.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-win-dawn-turned.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-win-dawn-turned.png"
         },
         {
           "name": "shot-win-list-popup-narrow.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-win-list-popup-narrow.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-win-list-popup-narrow.png"
         },
         {
           "name": "shot-win-list-popup-wide.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-win-list-popup-wide.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-win-list-popup-wide.png"
         },
         {
           "name": "shot-win-ringing-popup-narrow.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-win-ringing-popup-narrow.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-win-ringing-popup-narrow.png"
         },
         {
           "name": "shot-win-sheet-turned.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-win-sheet-turned.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-win-sheet-turned.png"
         },
         {
           "name": "shot-win-sheet-upright.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-72/shot-win-sheet-upright.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-win-sheet-upright.png"
         }
       ]
     }
