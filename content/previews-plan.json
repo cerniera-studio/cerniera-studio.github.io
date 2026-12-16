@@ -126,17 +126,17 @@
     ]
   },
   "nodo": {
-    "build": 119,
+    "build": 121,
     "shots": [
       {
         "name": "shot-shape-cover-portrait.png",
-        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-119/shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-121/shot-shape-cover-portrait.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait.png",
-        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-119/shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-121/shot-shape-main-portrait.png",
         "label": "Main screen",
         "bare": false
       }
