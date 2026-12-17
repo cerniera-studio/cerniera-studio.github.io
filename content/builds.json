@@ -1,10 +1,10 @@
 {
   "cielo": {
-    "tag": "build-70",
-    "number": 70,
-    "published": "2026-12-14T14:01:08Z",
-    "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-70",
-    "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-70/Cielo.apk",
+    "tag": "build-73",
+    "number": 73,
+    "published": "2026-12-17T19:43:57Z",
+    "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-73",
+    "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-73/Cielo.apk",
     "shots": []
   },
   "fold-motion": {
