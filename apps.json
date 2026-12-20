@@ -76,59 +76,79 @@
     "line": "A portable cassette player for the music on your phone. The fold is the door.",
     "page": "https://cerniera-studio.github.io/apps/nastro.html",
     "build": {
-      "tag": "build-142",
-      "number": 142,
-      "published": "2026-12-19T00:52:37Z",
-      "page": "https://github.com/cerniera-studio/Nastro/releases/tag/build-142",
-      "apk": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/Nastro.apk",
+      "tag": "build-147",
+      "number": 147,
+      "published": "2026-12-20T14:19:13Z",
+      "page": "https://github.com/cerniera-studio/Nastro/releases/tag/build-147",
+      "apk": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/Nastro.apk",
       "shots": [
         {
           "name": "shot-win-another-app.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/shot-win-another-app.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-another-app.png"
         },
         {
           "name": "shot-win-call-ended.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/shot-win-call-ended.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-call-ended.png"
         },
         {
           "name": "shot-win-call-held.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/shot-win-call-held.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-call-held.png"
         },
         {
           "name": "shot-win-main-open-empty.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/shot-win-main-open-empty.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-main-open-empty.png"
         },
         {
           "name": "shot-win-main-open-turned.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/shot-win-main-open-turned.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-main-open-turned.png"
+        },
+        {
+          "name": "shot-win-nero-cover-turned.png",
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-nero-cover-turned.png"
+        },
+        {
+          "name": "shot-win-nero-cover.png",
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-nero-cover.png"
+        },
+        {
+          "name": "shot-win-nero-main.png",
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-nero-main.png"
+        },
+        {
+          "name": "shot-win-nero-settings.png",
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-nero-settings.png"
+        },
+        {
+          "name": "shot-win-nero-tilted.png",
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-nero-tilted.png"
         },
         {
           "name": "shot-win-playing-cover-turned.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/shot-win-playing-cover-turned.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-playing-cover-turned.png"
         },
         {
           "name": "shot-win-playing-cover.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/shot-win-playing-cover.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-playing-cover.png"
         },
         {
           "name": "shot-win-playing-popup-narrow.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/shot-win-playing-popup-narrow.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-playing-popup-narrow.png"
         },
         {
           "name": "shot-win-playing-popup.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/shot-win-playing-popup.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/shot-win-playing-popup.png"
         },
         {
           "name": "showcase-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/showcase-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/showcase-cover-landscape.png"
         },
         {
           "name": "showcase-cover-still.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/showcase-cover-still.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/showcase-cover-still.png"
         },
         {
           "name": "showcase-main-open.png",
-          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-142/showcase-main-open.png"
+          "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/showcase-main-open.png"
         }
       ]
     }
