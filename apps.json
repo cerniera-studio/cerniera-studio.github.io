@@ -8,11 +8,11 @@
     "line": "The week’s weather, drawn as a sky.",
     "page": "https://cerniera-studio.github.io/apps/cielo.html",
     "build": {
-      "tag": "build-82",
-      "number": 82,
-      "published": "2026-12-19T22:26:37Z",
-      "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-82",
-      "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-82/Cielo.apk",
+      "tag": "build-89",
+      "number": 89,
+      "published": "2026-12-21T16:04:46Z",
+      "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-89",
+      "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-89/Cielo.apk",
       "shots": []
     }
   },
@@ -42,11 +42,11 @@
     "line": "A taskbar that works with any launcher, and rests as a single line of trim.",
     "page": "https://cerniera-studio.github.io/apps/fold-taskbar.html",
     "build": {
-      "tag": "build-203",
-      "number": 203,
-      "published": "2026-12-19T00:52:55Z",
-      "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-203",
-      "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-203/FoldTaskbar.apk",
+      "tag": "build-205",
+      "number": 205,
+      "published": "2026-12-21T14:56:48Z",
+      "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-205",
+      "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-205/FoldTaskbar.apk",
       "shots": []
     }
   },

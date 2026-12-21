@@ -1,6 +1,6 @@
 {
   "cielo": {
-    "build": 82,
+    "build": 89,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -46,7 +46,7 @@
     ]
   },
   "fold-taskbar": {
-    "build": 203,
+    "build": 205,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase-capsule-allapps.png",
