@@ -1,5 +1,15 @@
 [
   {
+    "slug": "abaco",
+    "name": "Abaco",
+    "repo": "cerniera-studio/Abaco",
+    "role": "cornerstone",
+    "kind": "Calculator",
+    "line": "A calculator with a paper tape and a slide rule, made for every shape of the Fold.",
+    "page": "https://cerniera-studio.github.io/apps/abaco.html",
+    "build": null
+  },
+  {
     "slug": "cielo",
     "name": "Cielo",
     "repo": "cerniera-studio/Cielo",

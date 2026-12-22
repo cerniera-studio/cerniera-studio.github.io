@@ -319,4 +319,41 @@ module.exports = [
       'If Riserva is installed, battery readings handed straight to Riserva on the phone. Switch this off in Settings.',
     ],
   },
+  {
+    slug: 'abaco',
+    role: 'cornerstone',
+    // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
+    // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
+    // Abaco's shapes walk (tools/shapes.sh) attaches shot-shape-<shape>-<mode>.png to every release.
+    previews: [
+      { from: 'release', path: 'shot-shape-cover-portrait-calc.png', label: 'Cover screen' },
+      { from: 'release', path: 'shot-shape-main-portrait-calc.png', label: 'Main screen' },
+      { from: 'release', path: 'shot-shape-main-portrait-currency.png', label: 'Main screen' },
+    ],
+    name: 'Abaco',
+    repo: 'Abaco',
+    kind: 'Calculator',
+    line: 'A calculator with a paper tape and a slide rule, made for every shape of the Fold.',
+    intro: 'Exact decimals, so 0.1 + 0.2 is 0.3, and a live answer while you type. Every answer prints on a paper tape above the keys, to use again, copy or tear off. Conversions are read off a slide rule you drag.',
+    features: [
+      ['Exact, and live', 'Exact decimals, percent as you would expect it (50 + 10% is 55), and the answer showing while you type.'],
+      ['The tape', 'Every answer prints on a paper tape above the keys. Tap a line to use it, hold to copy, drag sideways to tear it off. Share sends the whole tape as text.'],
+      ['Convert on a slide rule', 'Currency, area, length, temperature, volume, mass, data, speed and time, read off a slide rule you can drag. Tip splits a bill, and Use sends the answer back to the calculator.'],
+      ['Currency, offline', 'Reference rates from central banks, refreshed once each working day and kept on the phone, with the past year of the pair on screen.'],
+      ['Every shape', 'Cover upright: one column. Cover turned: the tape on the left, the keys on the right. Main screen, either way round: two panes and the scientific keys. A Quick Settings tile opens it from the cover screen’s shade.'],
+    ],
+    download: releases('Abaco'),
+    permissions: [
+      ['Internet', 'Only for currency rates. Everything else works offline.'],
+      ['Quick Settings tile', 'Opens Abaco from the shade, on either screen.'],
+    ],
+    sent: [
+      { to: { name: 'Frankfurter', url: 'https://frankfurter.dev/', policy: 'https://frankfurter.dev/' }, what: 'Only currency codes: a request for the day’s rates and the list of currencies, and for the past year of the pair on screen. Your amounts and calculations are never sent.' },
+    ],
+    kept: [
+      'The tape: the answers you have printed, until you tear them off.',
+      'The day’s currency rates, and the past year of each pair you have looked at, so conversion works offline.',
+      'Your settings, such as how firmly the keys answer your touch.',
+    ],
+  },
 ];
