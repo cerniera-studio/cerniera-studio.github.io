@@ -23,7 +23,7 @@
     ]
   },
   "cielo": {
-    "build": 94,
+    "build": 100,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -183,26 +183,7 @@
     ]
   },
   "sveglia": {
-    "build": 74,
-    "shots": [
-      {
-        "name": "shot-shape-cover-portrait-list.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-list.png",
-        "label": "Cover screen",
-        "bare": false
-      },
-      {
-        "name": "shot-dawn-unfolded.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-dawn-unfolded.png",
-        "label": "Main screen",
-        "bare": false
-      },
-      {
-        "name": "shot-shape-cover-portrait-bedside.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-shape-cover-portrait-bedside.png",
-        "label": "Cover screen",
-        "bare": false
-      }
-    ]
+    "build": 81,
+    "shots": []
   }
 }
