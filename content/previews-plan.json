@@ -1,29 +1,29 @@
 {
   "abaco": {
-    "build": 25,
+    "build": 27,
     "shots": [
       {
         "name": "shot-shape-cover-portrait-calc.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-cover-portrait-calc.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-27/shot-shape-cover-portrait-calc.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait-calc.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-main-portrait-calc.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-27/shot-shape-main-portrait-calc.png",
         "label": "Main screen",
         "bare": false
       },
       {
         "name": "shot-currency-yen.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-currency-yen.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-27/shot-currency-yen.png",
         "label": "Cover screen",
         "bare": false
       }
     ]
   },
   "cielo": {
-    "build": 100,
+    "build": 114,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -46,7 +46,7 @@
     ]
   },
   "fold-motion": {
-    "build": 159,
+    "build": 161,
     "shots": [
       {
         "name": "screens:shot-shape-cover-portrait.png",
@@ -69,7 +69,7 @@
     ]
   },
   "fold-taskbar": {
-    "build": 205,
+    "build": 207,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase-capsule-allapps.png",
@@ -92,7 +92,7 @@
     ]
   },
   "fold-widgets": {
-    "build": 193,
+    "build": 195,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase/cover.png",
@@ -109,23 +109,23 @@
     ]
   },
   "nastro": {
-    "build": 147,
+    "build": 149,
     "shots": [
       {
         "name": "showcase-cover-still.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/showcase-cover-still.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-149/showcase-cover-still.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "showcase-cover-landscape.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/showcase-cover-landscape.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-149/showcase-cover-landscape.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "showcase-main-open.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-147/showcase-main-open.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-149/showcase-main-open.png",
         "label": "Main screen",
         "bare": false
       }
@@ -149,57 +149,57 @@
     ]
   },
   "nodo": {
-    "build": 124,
+    "build": 136,
     "shots": [
       {
         "name": "shot-shape-cover-portrait.png",
-        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-124/shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-136/shot-shape-cover-portrait.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait.png",
-        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-124/shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-136/shot-shape-main-portrait.png",
         "label": "Main screen",
         "bare": false
       }
     ]
   },
   "riserva": {
-    "build": 58,
+    "build": 60,
     "shots": [
       {
         "name": "shot-shape-cover-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-58/shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-60/shot-shape-cover-portrait.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-58/shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-60/shot-shape-main-portrait.png",
         "label": "Main screen",
         "bare": false
       }
     ]
   },
   "sveglia": {
-    "build": 81,
+    "build": 83,
     "shots": [
       {
         "name": "shot-shape-cover-portrait-list.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-81/shot-shape-cover-portrait-list.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-83/shot-shape-cover-portrait-list.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-dawn-unfolded.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-81/shot-dawn-unfolded.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-83/shot-dawn-unfolded.png",
         "label": "Main screen",
         "bare": false
       },
       {
         "name": "shot-shape-cover-portrait-bedside.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-81/shot-shape-cover-portrait-bedside.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-83/shot-shape-cover-portrait-bedside.png",
         "label": "Cover screen",
         "bare": false
       }
