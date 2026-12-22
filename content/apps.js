@@ -191,7 +191,11 @@ module.exports = [
     ],
     kept: [
       'Your places, and recent forecasts kept as a cache.',
+      'If you also use Fold Widgets or Sveglia, those two apps can read your home place and its forecast from Cielo, on the phone, so all three show the same weather. Fold Widgets keeps its own copy, which goes when you clear its storage or uninstall it.',
+      'Our other apps can see only when rain is next due, how likely it is and how much, never the place. “Share rain” in Cielo’s Settings turns that off.',
     ],
+    // This policy's own date, when it has changed since the shared one in build.js
+    policyDate: '22 December 2026',
   },
   {
     slug: 'fold-motion',
