@@ -325,10 +325,12 @@ module.exports = [
     // Previews: the app on the cover and the main screen, chosen by hand from the emulator's pictures
     // (from: 'release' = the newest build on main; from: 'branch' = the app's screenshots branch).
     // Abaco's shapes walk (tools/shapes.sh) attaches shot-shape-<shape>-<mode>.png to every release.
+    // Its convert shapes all keep the walk's −18,000 test amount, so currency comes from the
+    // emulator test's ¥5,000 in pounds (shot-currency-yen.png, taken at the cover's 823 × 1920).
     previews: [
       { from: 'release', path: 'shot-shape-cover-portrait-calc.png', label: 'Cover screen' },
       { from: 'release', path: 'shot-shape-main-portrait-calc.png', label: 'Main screen' },
-      { from: 'release', path: 'shot-shape-main-portrait-currency.png', label: 'Main screen' },
+      { from: 'release', path: 'shot-currency-yen.png', label: 'Cover screen' },
     ],
     name: 'Abaco',
     repo: 'Abaco',
