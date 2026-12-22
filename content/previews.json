@@ -236,5 +236,35 @@
         "bare": false
       }
     ]
+  },
+  "abaco": {
+    "build": 25,
+    "at": 1797937168,
+    "shots": [
+      {
+        "src": "previews/abaco/1.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-portrait-calc.png",
+        "bare": false
+      },
+      {
+        "src": "previews/abaco/2.webp",
+        "w": 560,
+        "h": 584,
+        "label": "Main screen",
+        "from": "shot-shape-main-portrait-calc.png",
+        "bare": false
+      },
+      {
+        "src": "previews/abaco/3.webp",
+        "w": 560,
+        "h": 584,
+        "label": "Main screen",
+        "from": "shot-shape-main-portrait-currency.png",
+        "bare": false
+      }
+    ]
   }
 }

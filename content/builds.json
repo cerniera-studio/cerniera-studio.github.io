@@ -1907,5 +1907,170 @@
         "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-74/shot-win-sheet-upright.png"
       }
     ]
+  },
+  "abaco": {
+    "tag": "build-25",
+    "number": 25,
+    "published": "2026-12-20T16:50:12Z",
+    "page": "https://github.com/cerniera-studio/Abaco/releases/tag/build-25",
+    "apk": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/Abaco.apk",
+    "shots": [
+      {
+        "name": "shot-calc-memory.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-calc-memory.png"
+      },
+      {
+        "name": "shot-calc-problem.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-calc-problem.png"
+      },
+      {
+        "name": "shot-calc-typing.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-calc-typing.png"
+      },
+      {
+        "name": "shot-convert-0.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-convert-0.png"
+      },
+      {
+        "name": "shot-convert-1.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-convert-1.png"
+      },
+      {
+        "name": "shot-convert-2.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-convert-2.png"
+      },
+      {
+        "name": "shot-convert-3.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-convert-3.png"
+      },
+      {
+        "name": "shot-convert-9.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-convert-9.png"
+      },
+      {
+        "name": "shot-convert-dragged.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-convert-dragged.png"
+      },
+      {
+        "name": "shot-convert-units.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-convert-units.png"
+      },
+      {
+        "name": "shot-currency-list.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-currency-list.png"
+      },
+      {
+        "name": "shot-currency-picked.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-currency-picked.png"
+      },
+      {
+        "name": "shot-currency-search-turned.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-currency-search-turned.png"
+      },
+      {
+        "name": "shot-currency-search.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-currency-search.png"
+      },
+      {
+        "name": "shot-currency-small.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-currency-small.png"
+      },
+      {
+        "name": "shot-currency-touch.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-currency-touch.png"
+      },
+      {
+        "name": "shot-currency-year.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-currency-year.png"
+      },
+      {
+        "name": "shot-currency-yen.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-currency-yen.png"
+      },
+      {
+        "name": "shot-currency.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-currency.png"
+      },
+      {
+        "name": "shot-s22-turned.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-s22-turned.png"
+      },
+      {
+        "name": "shot-s22.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-s22.png"
+      },
+      {
+        "name": "shot-settings-feel.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-settings-feel.png"
+      },
+      {
+        "name": "shot-settings.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-settings.png"
+      },
+      {
+        "name": "shot-shape-cover-landscape-calc.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-cover-landscape-calc.png"
+      },
+      {
+        "name": "shot-shape-cover-landscape-convert.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-cover-landscape-convert.png"
+      },
+      {
+        "name": "shot-shape-cover-landscape-currency.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-cover-landscape-currency.png"
+      },
+      {
+        "name": "shot-shape-cover-landscape-tip.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-cover-landscape-tip.png"
+      },
+      {
+        "name": "shot-shape-cover-portrait-calc.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-cover-portrait-calc.png"
+      },
+      {
+        "name": "shot-shape-cover-portrait-convert.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-cover-portrait-convert.png"
+      },
+      {
+        "name": "shot-shape-cover-portrait-currency.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-cover-portrait-currency.png"
+      },
+      {
+        "name": "shot-shape-cover-portrait-tip.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-cover-portrait-tip.png"
+      },
+      {
+        "name": "shot-shape-main-landscape-calc.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-main-landscape-calc.png"
+      },
+      {
+        "name": "shot-shape-main-landscape-convert.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-main-landscape-convert.png"
+      },
+      {
+        "name": "shot-shape-main-landscape-currency.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-main-landscape-currency.png"
+      },
+      {
+        "name": "shot-shape-main-landscape-tip.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-main-landscape-tip.png"
+      },
+      {
+        "name": "shot-shape-main-portrait-calc.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-main-portrait-calc.png"
+      },
+      {
+        "name": "shot-shape-main-portrait-convert.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-main-portrait-convert.png"
+      },
+      {
+        "name": "shot-shape-main-portrait-currency.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-main-portrait-currency.png"
+      },
+      {
+        "name": "shot-shape-main-portrait-tip.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-main-portrait-tip.png"
+      }
+    ]
   }
 }
