@@ -295,7 +295,7 @@ ${a.sent.map((s) => `  <li><strong><a href="${s.to.url}">${esc(s.to.name)}</a>:<
 <main class="doc">
   <span class="eyebrow">Privacy policy</span>
   <h1 class="display doc-title">${esc(a.name)}</h1>
-  <p class="fine">Last updated ${esc(SITE.policyDate)}</p>
+  <p class="fine">Last updated ${esc(a.policyDate || SITE.policyDate)}</p>
 
   <h2>In short</h2>
   <ul class="short">
