@@ -15,9 +15,9 @@
         "bare": false
       },
       {
-        "name": "shot-shape-main-portrait-currency.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-shape-main-portrait-currency.png",
-        "label": "Main screen",
+        "name": "shot-currency-yen.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-25/shot-currency-yen.png",
+        "label": "Cover screen",
         "bare": false
       }
     ]

@@ -239,7 +239,7 @@
   },
   "abaco": {
     "build": 25,
-    "at": 1797937168,
+    "at": 1797938004,
     "shots": [
       {
         "src": "previews/abaco/1.webp",
@@ -260,9 +260,9 @@
       {
         "src": "previews/abaco/3.webp",
         "w": 560,
-        "h": 584,
-        "label": "Main screen",
-        "from": "shot-shape-main-portrait-currency.png",
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "shot-currency-yen.png",
         "bare": false
       }
     ]
