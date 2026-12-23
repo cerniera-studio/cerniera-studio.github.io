@@ -68,10 +68,10 @@ module.exports = [
     repo: 'fold-widgets',
     kind: 'Cover-screen widgets',
     line: 'Music, agenda, weather and the month for the cover screen, in glass that reads the wallpaper behind it.',
-    intro: 'Widgets drawn for each screen of the Fold. Every one resizes freely and is redrawn at its exact size, choosing between four arrangements by shape: stack, poster, wide and, when very small, a tile.',
+    intro: 'Widgets drawn for each screen of the Fold. Every one resizes freely and is redrawn at its exact size, choosing its arrangement by shape, from a single column on the turned cover screen to a full page on the main screen.',
     features: [
-      ['Music', 'Whatever is playing, from whichever player is active: Spotify, Poweramp, any app with a media session.'],
-      ['Agenda and Month', 'Today, then the next two weeks from your calendars. The month, Monday first, busy days dotted.'],
+      ['Music', 'Whatever is playing, from whichever player is active: Spotify, Poweramp, any app with a media session. At full size, the album, the time played and left, and previous and next.'],
+      ['Agenda and Month', 'Today, then the next two weeks from your calendars. At full size, what is coming up next and the week ahead. The month, Monday first, busy days dotted.'],
       ['Weather', 'Temperature, sky and the day’s range, with the coming hours on the large widget.'],
       ['Glass finishes', 'Cristallo, Vetro, Goccia, Smoked glass, Membrane, Rosso lacquer, Avorio, Carbonio, Ceramica and Ottone adapt to the wallpaper behind each widget; Visconti and Paper are fixed.'],
     ],
