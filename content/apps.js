@@ -180,6 +180,7 @@ module.exports = [
       ['The week', 'Seven days on one scale. Tap a day and the curve flows into its hours.'],
       ['Now', 'Wind, sun and feels-like always; rain, UV, air quality and visibility only on days they matter.'],
       ['The fold', 'Unfolding, the page re-forms in two columns that come out of the crease, nearest first.'],
+      ['Half open', 'Stand the Fold half open and the page splits at the hinge: the sky, the temperature and the day’s tiles on the upright half, the curve and the week flat under your hand.'],
     ],
     download: actions('Cielo'),
     permissions: [
