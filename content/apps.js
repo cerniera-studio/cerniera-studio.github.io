@@ -79,9 +79,9 @@ module.exports = [
     permissions: [
       ['Notification access', 'The only way Android lets an app see other apps’ media sessions, for the Music widget. No notification content is read.'],
       ['Calendar', 'For the Agenda and Month widgets. Read on the phone only.'],
-      ['All-files access', 'Since Android 13, the only way to read the wallpaper image, so the glass can show what is behind it. Nothing else is read.'],
-      ['Accessibility service (Live mode)', 'Optional. Notices the launcher scrolling between home-screen pages so the glass keeps matching the wallpaper behind it.'],
-      ['Location', 'Optional. “Use my location” for the weather; “Allow all the time” only if you turn on Partenza’s leave-by times.'],
+      ['All-files access', 'Since Android 13, the only way to read the wallpaper image, so the glass can show what is behind it. Nothing else is read. Not in the Google Play version, where the glass takes the wallpaper’s colours or an image you choose.'],
+      ['Accessibility service (Live mode)', 'Optional, and not in the Google Play version. Notices the launcher scrolling between home-screen pages so the glass keeps matching the wallpaper behind it.'],
+      ['Location', 'Optional. “Use my location” for the weather; “Allow all the time” only if you turn on Partenza’s leave-by times, after a notice saying what it is for.'],
       ['Internet', 'For the weather and, if you set it up, Partenza.'],
     ],
     sent: [
