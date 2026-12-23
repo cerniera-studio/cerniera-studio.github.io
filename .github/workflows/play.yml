@@ -1,0 +1,54 @@
+# Google Play, from content/apps.js (23 Dec 2026). See claude/release-pipeline.md in the project.
+#
+# - Every change to content/apps.js on main sends the listing text of each app that has a play block.
+#   Checked on pull requests too, so a description that's too long for Play is caught before it lands.
+# - "Release to Play" (Actions → Play → Run workflow, or Officina) promotes an app's newest internal
+#   build to production, with its listing. Google reviews it before it goes live.
+# Needs the PLAY_SERVICE_ACCOUNT secret (organisation or repository). Without it every step reports
+# "switched off" and passes, so nothing breaks while the link isn't set up.
+name: Play
+
+on:
+  push:
+    branches: [main]
+    paths: ['content/apps.js', 'tools/play.js']
+  pull_request:
+    paths: ['content/apps.js', 'tools/play.js']
+  workflow_dispatch:
+    inputs:
+      action:
+        description: What to do
+        type: choice
+        options: [listing, release]
+        default: listing
+      app:
+        description: The app's slug (cielo, abaco…); empty = every app on Play (listing only)
+        type: string
+        default: ''
+
+concurrency:
+  group: play
+  cancel-in-progress: false
+
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Within Play's limits
+        run: node tools/play.js check
+      - name: Send the listing
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.action == 'listing')
+        env:
+          PLAY_SERVICE_ACCOUNT: ${{ secrets.PLAY_SERVICE_ACCOUNT }}
+        run: node tools/play.js listing ${{ inputs.app }}
+      - name: Release to production
+        if: github.event_name == 'workflow_dispatch' && inputs.action == 'release'
+        env:
+          PLAY_SERVICE_ACCOUNT: ${{ secrets.PLAY_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "${{ inputs.app }}" ]; then echo "::error::Name the app to release"; exit 1; fi
+          node tools/play.js release "${{ inputs.app }}"

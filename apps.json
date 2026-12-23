@@ -171,7 +171,8 @@
           "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-27/shot-shape-main-portrait-tip.png"
         }
       ]
-    }
+    },
+    "play": null
   },
   {
     "slug": "cielo",
@@ -188,7 +189,8 @@
       "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-114",
       "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-114/Cielo.apk",
       "shots": []
-    }
+    },
+    "play": null
   },
   {
     "slug": "fold-motion",
@@ -205,7 +207,8 @@
       "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-161",
       "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-161/FoldMotion.apk",
       "shots": []
-    }
+    },
+    "play": null
   },
   {
     "slug": "fold-taskbar",
@@ -222,7 +225,8 @@
       "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-207",
       "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-207/FoldTaskbar.apk",
       "shots": []
-    }
+    },
+    "play": null
   },
   {
     "slug": "fold-widgets",
@@ -239,7 +243,8 @@
       "page": "https://github.com/cerniera-studio/fold-widgets/releases/tag/build-195",
       "apk": "https://github.com/cerniera-studio/fold-widgets/releases/download/build-195/FoldWidgets.apk",
       "shots": []
-    }
+    },
+    "play": null
   },
   {
     "slug": "nastro",
@@ -325,7 +330,8 @@
           "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-149/showcase-main-open.png"
         }
       ]
-    }
+    },
+    "play": null
   },
   {
     "slug": "solco",
@@ -931,7 +937,8 @@
           "url": "https://github.com/cerniera-studio/Solco/releases/download/build-114/shot-turno-worn.png"
         }
       ]
-    }
+    },
+    "play": null
   },
   {
     "slug": "nodo",
@@ -1541,7 +1548,8 @@
           "url": "https://github.com/cerniera-studio/nodo/releases/download/build-136/shot-win-tie-upright.png"
         }
       ]
-    }
+    },
+    "play": null
   },
   {
     "slug": "riserva",
@@ -1979,7 +1987,8 @@
           "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-60/shot-words-how.png"
         }
       ]
-    }
+    },
+    "play": null
   },
   {
     "slug": "sveglia",
@@ -2301,6 +2310,7 @@
           "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-83/shot-win-ringing-popup-narrow.png"
         }
       ]
-    }
+    },
+    "play": null
   }
 ]

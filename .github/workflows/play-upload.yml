@@ -1,0 +1,53 @@
+# Puts an app's signed bundle on Play's internal track (23 Dec 2026). Called from an app's own build
+# workflow, after the job that makes the .aab, so every build on main reaches Play's internal track
+# (invisible to the public) at the same moment Officina gets the APK. Production only follows
+# "Release to Play" in play.yml.
+#
+# In the app's build.yml, once its applicationId is in content/apps.js with a play block:
+#
+#   play:
+#     needs: release-bundle
+#     if: github.ref == 'refs/heads/main'
+#     uses: cerniera-studio/cerniera-studio.github.io/.github/workflows/play-upload.yml@main
+#     with:
+#       app: cielo                    # its slug in content/apps.js
+#       artifact: release-bundle      # the name the .aab was uploaded under
+#       version-code: ${{ github.run_number }}
+#     secrets: inherit
+name: Play upload
+
+on:
+  workflow_call:
+    inputs:
+      app:
+        type: string
+        required: true
+      artifact:
+        type: string
+        required: true
+      version-code:
+        type: string
+        required: true
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: cerniera-studio/cerniera-studio.github.io
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - uses: actions/download-artifact@v4
+        with:
+          name: ${{ inputs.artifact }}
+          path: bundle
+      - name: To the internal track
+        env:
+          PLAY_SERVICE_ACCOUNT: ${{ secrets.PLAY_SERVICE_ACCOUNT }}
+        run: |
+          aab=$(find bundle -name '*.aab' | head -1)
+          if [ -z "$aab" ]; then echo "::error::No .aab in the ${{ inputs.artifact }} artifact"; exit 1; fi
+          node tools/play.js upload "${{ inputs.app }}" "$aab" "${{ inputs.version-code }}"
