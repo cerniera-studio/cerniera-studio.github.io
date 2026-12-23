@@ -455,6 +455,8 @@ function appsJson() {
     line: a.line,
     page: `https://${ORG}.github.io/apps/${a.slug}.html`,
     build: builds[a.slug] || null,
+    // On Google Play (23 Dec 2026): the applicationId, from the play block in content/apps.js.
+    play: a.play && a.play.package ? { package: a.play.package } : null,
   })), null, 2) + '\n';
 }
 

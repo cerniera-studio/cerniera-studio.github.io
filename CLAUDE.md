@@ -38,3 +38,12 @@ Mechack's standing rule for every repo and session. The full version is the proj
 3. **Visible by default.** What he asked for is on and visible once he installs the build, unless he said otherwise. If it needs a setting, permission or another app, ask before building.
 4. **Re-check before merging.** Whoever merges compares his exact words with what the code does, including work written by another session. Raise any difference with him first.
 5. **Say what he'll see.** Every "done" names what he will see and where, alongside main's commit and Build APK number.
+
+# One source, three destinations (23 Dec 2026)
+
+Mechack's rule: a tweak made in any session must reach **Officina, this site and Google Play** without him updating anything by hand. The full version is the project doc `claude/release-pipeline.md`.
+
+- **`content/apps.js` is the one place an app is described.** The site's pages, `apps.json` (Officina reads it) and the Play listing (`tools/play.js`) are all made from it. Never write an app's words anywhere else.
+- **A session that changes what an app does or shows** (a feature, a permission, what it sends) also updates that app's entry here, in the same piece of work, and merges it with the app's change.
+- **On Play = a `play` block** (`package`, optional `short` when `line` is over 80 characters, optional `whatsNew`). `node tools/play.js check` must pass; the Play workflow runs it on every pull request.
+- **Builds flow by themselves:** the Rack (hourly) brings each app's newest main build to the site and apps.json; `play-upload.yml` puts the same build on Play's internal track; production only on Mechack's word ("Release to Play").
