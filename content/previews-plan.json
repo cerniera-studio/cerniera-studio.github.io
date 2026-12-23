@@ -23,7 +23,7 @@
     ]
   },
   "cielo": {
-    "build": 114,
+    "build": 120,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -149,17 +149,17 @@
     ]
   },
   "nodo": {
-    "build": 136,
+    "build": 138,
     "shots": [
       {
         "name": "shot-shape-cover-portrait.png",
-        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-136/shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-138/shot-shape-cover-portrait.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait.png",
-        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-136/shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-138/shot-shape-main-portrait.png",
         "label": "Main screen",
         "bare": false
       }
