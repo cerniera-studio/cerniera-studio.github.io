@@ -69,7 +69,7 @@
     ]
   },
   "fold-taskbar": {
-    "build": 207,
+    "build": 210,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase-capsule-allapps.png",
@@ -92,7 +92,7 @@
     ]
   },
   "fold-widgets": {
-    "build": 195,
+    "build": 201,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase/cover.png",
@@ -166,17 +166,17 @@
     ]
   },
   "riserva": {
-    "build": 60,
+    "build": 64,
     "shots": [
       {
         "name": "shot-shape-cover-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-60/shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-64/shot-shape-cover-portrait.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-60/shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-64/shot-shape-main-portrait.png",
         "label": "Main screen",
         "bare": false
       }
