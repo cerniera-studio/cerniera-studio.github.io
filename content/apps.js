@@ -31,8 +31,8 @@ module.exports = [
     line: 'A live wallpaper of grain and light, moved only by the fold, your finger and the sun.',
     intro: 'Nothing on it moves unless something moves it. In Orbita, opening the phone stirs the grain one way along rings centred on the hinge and closing it the other, while the sun or moon rides a ring round the crease, low at dawn and highest at noon.',
     features: [
-      ['Eight styles, seven finishes', 'Delta, Deserto, Marea, Orbita, Orma, Sentiero, Stagione and Tronco, each a different force on the grain, in Bronzo, Carbonio, Grafite, Notte, Tabacco, Verderame or Visconti.'],
-      ['The sky at your place', 'The disc is the sun by day and the moon by night, with tonight’s true phase. On every style it dims and softens under the real cloud, and lifts when the sky clears. Deserto and Orma feel the real wind outside.'],
+      ['Seven styles, seven finishes', 'Deserto, Marea, Orbita, Orma, Sentiero, Stagione and Tronco, each a different force on the grain, in Bronzo, Carbonio, Grafite, Notte, Tabacco, Verderame or Visconti.'],
+      ['The sky at your place', 'The disc is the sun by day and the moon by night, with tonight’s true phase. On every style it dims and softens under the real cloud, the planets fade with it, and all lift when the sky clears. Deserto and Orma feel the real wind outside.'],
       ['Concentrato', 'A fast fold, read from the hinge sensor, leaves the bands emptier for a moment.'],
       ['Sipario', 'A second wallpaper of five scenes drawn at the Fold’s own scale: unfold, and the door swings away from what was standing beside it.'],
       ['Still at rest', 'Frames run only while grain is moving, after a fold or a touch, and once a minute for the sun.'],
@@ -50,7 +50,7 @@ module.exports = [
     ],
     kept: [
       'Your chosen style and finish.',
-      'Tronco’s daily rings (how long the phone was unfolded each day) and Delta’s week of charges.',
+      'Tronco’s daily rings (how long the phone was unfolded each day).',
       'Orma’s step count for today, read from the phone’s own step counter.',
       'Sentiero’s touches on the home screen: today only, raked away at midnight, and only while Sentiero is chosen.',
       'If Fold Widgets is installed, Copertina takes two colours from the artwork of what is playing. Only the colours pass between the two apps, on the phone.',
