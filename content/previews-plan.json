@@ -92,7 +92,7 @@
     ]
   },
   "fold-widgets": {
-    "build": 210,
+    "build": 220,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase/cover.png",
@@ -149,34 +149,34 @@
     ]
   },
   "nodo": {
-    "build": 138,
+    "build": 142,
     "shots": [
       {
         "name": "shot-shape-cover-portrait.png",
-        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-138/shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-142/shot-shape-cover-portrait.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait.png",
-        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-138/shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/nodo/releases/download/build-142/shot-shape-main-portrait.png",
         "label": "Main screen",
         "bare": false
       }
     ]
   },
   "riserva": {
-    "build": 64,
+    "build": 71,
     "shots": [
       {
         "name": "shot-shape-cover-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-64/shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-71/shot-shape-cover-portrait.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-64/shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-71/shot-shape-main-portrait.png",
         "label": "Main screen",
         "bare": false
       }
