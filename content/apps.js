@@ -32,20 +32,21 @@ module.exports = [
     intro: 'Nothing on it moves unless something moves it. In Orbita, opening the phone stirs the grain one way along rings centred on the hinge and closing it the other, while the sun or moon rides a ring round the crease, low at dawn and highest at noon.',
     features: [
       ['Eight styles, seven finishes', 'Delta, Deserto, Marea, Orbita, Orma, Sentiero, Stagione and Tronco, each a different force on the grain, in Bronzo, Carbonio, Grafite, Notte, Tabacco, Verderame or Visconti.'],
-      ['The sky at your place', 'The disc is the sun by day and the moon by night, with tonight’s true phase. Deserto and Orma feel the real wind outside.'],
+      ['The sky at your place', 'The disc is the sun by day and the moon by night, with tonight’s true phase. On every style it dims and softens under the real cloud, and lifts when the sky clears. Deserto and Orma feel the real wind outside.'],
       ['Concentrato', 'A fast fold, read from the hinge sensor, leaves the bands emptier for a moment.'],
       ['Sipario', 'A second wallpaper of five scenes drawn at the Fold’s own scale: unfold, and the door swings away from what was standing beside it.'],
       ['Still at rest', 'Frames run only while grain is moving, after a fold or a touch, and once a minute for the sun.'],
     ],
     download: releases('Solco'),
     permissions: [
-      ['Approximate location', 'Optional. Places the sun and moon, and fetches the wind for Deserto and Orma. Without it, Solco uses a default place.'],
+      ['Approximate location', 'Optional. Places the sun and moon, and fetches the cloud over them and the wind for Deserto and Orma. Without it, Solco uses a default place.'],
       ['Physical activity', 'Optional. Only for Orma, which presses today’s steps into the sand.'],
-      ['Internet', 'Only for the wind outside, for Deserto and Orma.'],
+      ['Internet', 'Only for the weather outside: the cloud over the sun and moon, and the wind for Deserto and Orma.'],
       ['Live wallpaper', 'So Solco can be set as your wallpaper.'],
     ],
+    policyDate: '24 December 2026',
     sent: [
-      { to: OPEN_METEO, what: 'Your latitude and longitude, rounded to two decimal places (about a kilometre), at most every 20 minutes and only while Deserto or Orma is on screen.' },
+      { to: OPEN_METEO, what: 'Your latitude and longitude, rounded to two decimal places (about a kilometre), at most every 20 minutes and only while Solco is on screen.' },
     ],
     kept: [
       'Your chosen style and finish.',
