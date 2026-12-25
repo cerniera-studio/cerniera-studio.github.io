@@ -240,6 +240,7 @@ module.exports = [
       { from: 'release', path: 'shot-shape-main-portrait.png', label: 'Main screen' },
     ],
     name: 'Nodo',
+    policyDate: '25 December 2026',
     repo: 'nodo',
     kind: 'Reminders',
     line: 'Reminders as knots on one thread. The crease is now.',
@@ -253,12 +254,13 @@ module.exports = [
     download: releases('nodo'),
     permissions: [
       ['Notifications and exact alarms', 'So a knot falls due on time.'],
-      ['Location, “Allow all the time”', 'Optional. Android hides Wi-Fi names unless an app has location. Nodo only reads the network’s name when Wi-Fi connects, to tell whether you are home. No location is recorded.'],
-      ['All-files access', 'Optional. Lets the widget’s glass finish show the wallpaper behind it.'],
+      ['Location, “Allow all the time”', 'Optional, and explained before Android asks. Android hides Wi-Fi names unless an app has location. Nodo reads the network’s name when Wi-Fi connects, even when the app is closed, to tell whether you are home for knots that wait until then. Where you are is never worked out or recorded.'],
     ],
     sent: [],
     kept: [
-      'Your knots, and the name of the Wi-Fi you set as home.',
+      'Your knots and settings. If Android’s own backup is on, they are part of your phone’s backup in your Google account.',
+      'The name of the Wi-Fi you set as home. It is left out of that backup, and goes only straight to a new phone when you move to one.',
+      'The next knot, or the apps knots wait for, are shown to Fold Widgets, Sveglia and Fold Taskbar if you have them, on the phone alone.',
     ],
   },
   {
