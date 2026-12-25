@@ -33,20 +33,22 @@
 
   <h2>What Cielo asks for, and why</h2>
   <dl class="perms">
-    <div><dt>Approximate location</dt><dd>Optional. “Use my location” for the forecast. You can search for places instead.</dd></div>
-    <div><dt>Internet</dt><dd>For the forecast, and to see when there is a network to fetch it for the widget.</dd></div>
+    <div><dt>Approximate location</dt><dd>Optional, and only the approximate kind. “Where I am” when you first open Cielo, or “Use my location” in Places, for the forecast there. You can search for places instead.</dd></div>
+    <div><dt>Internet</dt><dd>For the forecast, and to see when there is a network to fetch it: for the widget, and for “Share rain”.</dd></div>
   </dl>
   <p>Anything marked optional is asked for only when you turn on the feature that needs it, and the rest of the app works without it. You can withdraw any permission at any time in Android’s Settings.</p>
 
   <h2>What leaves your phone</h2>
   <p>Cielo sends the following, and nothing else. Like any request on the internet, each one also carries your phone’s IP address.</p>
 <ul>
-  <li><strong><a href="https://open-meteo.com/">Open-Meteo</a>:</strong> The latitude and longitude of each of your places (for the forecast and air quality), and the words you type when searching for a place. <a href="https://open-meteo.com/en/terms">Their terms and privacy</a>.</li>
+  <li><strong><a href="https://open-meteo.com/">Open-Meteo</a>:</strong> The latitude and longitude of each of your places (for the forecast and air quality), and the words you type when searching for a place. With Approdo on, also the area of your next diary event that has a place, for the weather there: a square about two kilometres across, never its address, name or time. <a href="https://open-meteo.com/en/terms">Their terms and privacy</a>.</li>
+  <li><strong><a href="https://developer.android.com/reference/android/location/Geocoder">Your phone’s place lookup</a>:</strong> Your approximate location, if you use it, and with Approdo on the same area of your next event, to find the name of the town. This is part of Android; on most phones Google provides it. <a href="https://policies.google.com/privacy">Their terms and privacy</a>.</li>
 </ul>
 
   <h2>What stays on your phone</h2>
   <ul>
     <li>Your places, and recent forecasts kept as a cache.</li>
+    <li>Your next diary event’s title, time and place, when Approdo is on. Cielo does not read your diary: Fold Widgets shares that one event with it on the phone. Without Fold Widgets there is nothing to share, and “Approdo” in Cielo’s Settings turns it off.</li>
     <li>If you also use Fold Widgets or Sveglia, those two apps can read your home place and its forecast from Cielo, on the phone, so all three show the same weather. Fold Widgets keeps its own copy, which goes when you clear its storage or uninstall it.</li>
     <li>Our other apps can see only when rain is next due, how likely it is and how much, never the place. “Share rain” in Cielo’s Settings turns that off.</li>
   </ul>
