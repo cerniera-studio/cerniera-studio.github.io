@@ -182,11 +182,12 @@ module.exports = [
       ['Now', 'Wind, sun and feels-like always; rain, UV, air quality and visibility only on days they matter.'],
       ['The fold', 'Unfolding, the page re-forms in two columns that come out of the crease, nearest first.'],
       ['Half open', 'Stand the Fold half open and the page splits at the hinge: the sky, the temperature and the day’s tiles on the upright half, the curve and the week flat under your hand.'],
+      ['On your home screen', 'A widget with the same forecast, in your units, that composes itself for any size from one cell to the whole screen. It wears Fold Widgets’ finish, or one of its own. A tap opens Cielo.'],
     ],
     download: actions('Cielo'),
     permissions: [
       ['Approximate location', 'Optional. “Use my location” for the forecast. You can search for places instead.'],
-      ['Internet', 'For the forecast.'],
+      ['Internet', 'For the forecast, and to see when there is a network to fetch it for the widget.'],
     ],
     sent: [
       { to: OPEN_METEO, what: 'The latitude and longitude of each of your places (for the forecast and air quality), and the words you type when searching for a place.' },
