@@ -188,14 +188,16 @@ module.exports = [
     ],
     download: actions('Cielo'),
     permissions: [
-      ['Approximate location', 'Optional. “Use my location” for the forecast. You can search for places instead.'],
-      ['Internet', 'For the forecast, and to see when there is a network to fetch it for the widget.'],
+      ['Approximate location', 'Optional, and only the approximate kind. “Where I am” when you first open Cielo, or “Use my location” in Places, for the forecast there. You can search for places instead.'],
+      ['Internet', 'For the forecast, and to see when there is a network to fetch it: for the widget, and for “Share rain”.'],
     ],
     sent: [
-      { to: OPEN_METEO, what: 'The latitude and longitude of each of your places (for the forecast and air quality), and the words you type when searching for a place.' },
+      { to: OPEN_METEO, what: 'The latitude and longitude of each of your places (for the forecast and air quality), and the words you type when searching for a place. With Approdo on, also the area of your next diary event that has a place, for the weather there: a square about two kilometres across, never its address, name or time.' },
+      { to: { name: 'Your phone’s place lookup', url: 'https://developer.android.com/reference/android/location/Geocoder', policy: 'https://policies.google.com/privacy' }, what: 'Your approximate location, if you use it, and with Approdo on the same area of your next event, to find the name of the town. This is part of Android; on most phones Google provides it.' },
     ],
     kept: [
       'Your places, and recent forecasts kept as a cache.',
+      'Your next diary event’s title, time and place, when Approdo is on. Cielo does not read your diary: Fold Widgets shares that one event with it on the phone. Without Fold Widgets there is nothing to share, and “Approdo” in Cielo’s Settings turns it off.',
       'If you also use Fold Widgets or Sveglia, those two apps can read your home place and its forecast from Cielo, on the phone, so all three show the same weather. Fold Widgets keeps its own copy, which goes when you clear its storage or uninstall it.',
       'Our other apps can see only when rain is next due, how likely it is and how much, never the place. “Share rain” in Cielo’s Settings turns that off.',
     ],
