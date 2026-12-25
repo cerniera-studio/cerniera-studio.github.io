@@ -142,9 +142,26 @@
     ]
   },
   "solco": {
-    "build": 126,
-    "at": 1798159309,
-    "shots": []
+    "build": 137,
+    "at": 1798194189,
+    "shots": [
+      {
+        "src": "previews/solco/1.webp",
+        "w": 560,
+        "h": 1120,
+        "label": "Cover screen",
+        "from": "shot-preview-solco.png",
+        "bare": false
+      },
+      {
+        "src": "previews/solco/2.webp",
+        "w": 560,
+        "h": 584,
+        "label": "Main screen",
+        "from": "shot-shape-main-portrait-solco.png",
+        "bare": false
+      }
+    ]
   },
   "nodo": {
     "build": 124,
