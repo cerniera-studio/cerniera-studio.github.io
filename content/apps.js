@@ -198,7 +198,7 @@ module.exports = [
       'Our other apps can see only when rain is next due, how likely it is and how much, never the place. “Share rain” in Cielo’s Settings turns that off.',
     ],
     // This policy's own date, when it has changed since the shared one in build.js
-    policyDate: '22 December 2026',
+    policyDate: '25 December 2026',
   },
   {
     slug: 'fold-motion',
