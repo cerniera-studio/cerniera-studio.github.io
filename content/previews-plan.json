@@ -23,7 +23,7 @@
     ]
   },
   "cielo": {
-    "build": 131,
+    "build": 137,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -92,7 +92,7 @@
     ]
   },
   "fold-widgets": {
-    "build": 252,
+    "build": 255,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase/cover.png",
@@ -183,23 +183,23 @@
     ]
   },
   "sveglia": {
-    "build": 96,
+    "build": 113,
     "shots": [
       {
         "name": "shot-shape-cover-portrait-list.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-96/shot-shape-cover-portrait-list.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-113/shot-shape-cover-portrait-list.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-dawn-unfolded.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-96/shot-dawn-unfolded.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-113/shot-dawn-unfolded.png",
         "label": "Main screen",
         "bare": false
       },
       {
         "name": "shot-shape-cover-portrait-bedside.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-96/shot-shape-cover-portrait-bedside.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-113/shot-shape-cover-portrait-bedside.png",
         "label": "Cover screen",
         "bare": false
       }
