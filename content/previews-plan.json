@@ -1,29 +1,29 @@
 {
   "abaco": {
-    "build": 36,
+    "build": 38,
     "shots": [
       {
         "name": "shot-shape-cover-portrait-calc.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-cover-portrait-calc.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-38/shot-shape-cover-portrait-calc.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait-calc.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-main-portrait-calc.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-38/shot-shape-main-portrait-calc.png",
         "label": "Main screen",
         "bare": false
       },
       {
         "name": "shot-currency-yen.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-currency-yen.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-38/shot-currency-yen.png",
         "label": "Cover screen",
         "bare": false
       }
     ]
   },
   "cielo": {
-    "build": 142,
+    "build": 143,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -69,7 +69,7 @@
     ]
   },
   "fold-taskbar": {
-    "build": 219,
+    "build": 221,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase-capsule-allapps.png",
@@ -92,7 +92,7 @@
     ]
   },
   "fold-widgets": {
-    "build": 255,
+    "build": 257,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase/cover.png",
@@ -183,23 +183,23 @@
     ]
   },
   "sveglia": {
-    "build": 113,
+    "build": 115,
     "shots": [
       {
         "name": "shot-shape-cover-portrait-list.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-113/shot-shape-cover-portrait-list.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-list.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-dawn-unfolded.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-113/shot-dawn-unfolded.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-dawn-unfolded.png",
         "label": "Main screen",
         "bare": false
       },
       {
         "name": "shot-shape-cover-portrait-bedside.png",
-        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-113/shot-shape-cover-portrait-bedside.png",
+        "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-bedside.png",
         "label": "Cover screen",
         "bare": false
       }

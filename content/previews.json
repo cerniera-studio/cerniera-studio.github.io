@@ -1,7 +1,7 @@
 {
   "cielo": {
-    "build": 73,
-    "at": 1797634052,
+    "build": 143,
+    "at": 1798239278,
     "shots": [
       {
         "src": "previews/cielo/1.webp",
@@ -30,8 +30,8 @@
     ]
   },
   "fold-motion": {
-    "build": 159,
-    "at": 1797634052,
+    "build": 171,
+    "at": 1798239278,
     "shots": [
       {
         "src": "previews/fold-motion/1.webp",
@@ -60,8 +60,8 @@
     ]
   },
   "fold-taskbar": {
-    "build": 200,
-    "at": 1797634052,
+    "build": 221,
+    "at": 1798239278,
     "shots": [
       {
         "src": "previews/fold-taskbar/1.webp",
@@ -90,8 +90,8 @@
     ]
   },
   "fold-widgets": {
-    "build": 181,
-    "at": 1797634052,
+    "build": 257,
+    "at": 1798239278,
     "shots": [
       {
         "src": "previews/fold-widgets/1.webp",
@@ -112,8 +112,8 @@
     ]
   },
   "nastro": {
-    "build": 134,
-    "at": 1797634052,
+    "build": 149,
+    "at": 1798239278,
     "shots": [
       {
         "src": "previews/nastro/1.webp",
@@ -164,8 +164,8 @@
     ]
   },
   "nodo": {
-    "build": 124,
-    "at": 1797634052,
+    "build": 170,
+    "at": 1798239278,
     "shots": [
       {
         "src": "previews/nodo/1.webp",
@@ -186,8 +186,8 @@
     ]
   },
   "riserva": {
-    "build": 50,
-    "at": 1797634052,
+    "build": 87,
+    "at": 1798239278,
     "shots": [
       {
         "src": "previews/riserva/1.webp",
