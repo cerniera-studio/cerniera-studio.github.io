@@ -1,10 +1,10 @@
 {
   "cielo": {
-    "tag": "build-129",
-    "number": 129,
-    "published": "2026-12-25T02:51:15Z",
-    "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-129",
-    "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-129/Cielo.apk",
+    "tag": "build-131",
+    "number": 131,
+    "published": "2026-12-25T10:24:07Z",
+    "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-131",
+    "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-131/Cielo.apk",
     "shots": []
   },
   "fold-motion": {
@@ -24,11 +24,11 @@
     "shots": []
   },
   "fold-widgets": {
-    "tag": "build-250",
-    "number": 250,
-    "published": "2026-12-25T02:35:48Z",
-    "page": "https://github.com/cerniera-studio/fold-widgets/releases/tag/build-250",
-    "apk": "https://github.com/cerniera-studio/fold-widgets/releases/download/build-250/FoldWidgets.apk",
+    "tag": "build-252",
+    "number": 252,
+    "published": "2026-12-25T10:24:18Z",
+    "page": "https://github.com/cerniera-studio/fold-widgets/releases/tag/build-252",
+    "apk": "https://github.com/cerniera-studio/fold-widgets/releases/download/build-252/FoldWidgets.apk",
     "shots": []
   },
   "nastro": {

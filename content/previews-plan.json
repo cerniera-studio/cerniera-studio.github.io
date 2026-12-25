@@ -23,7 +23,7 @@
     ]
   },
   "cielo": {
-    "build": 129,
+    "build": 131,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -92,7 +92,7 @@
     ]
   },
   "fold-widgets": {
-    "build": 250,
+    "build": 252,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase/cover.png",
