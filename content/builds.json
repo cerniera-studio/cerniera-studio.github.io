@@ -8,11 +8,11 @@
     "shots": []
   },
   "fold-motion": {
-    "tag": "build-169",
-    "number": 169,
-    "published": "2026-12-24T08:12:42Z",
-    "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-169",
-    "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-169/FoldMotion.apk",
+    "tag": "build-171",
+    "number": 171,
+    "published": "2026-12-25T08:57:31Z",
+    "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-171",
+    "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-171/FoldMotion.apk",
     "shots": []
   },
   "fold-taskbar": {
@@ -109,309 +109,12 @@
     ]
   },
   "solco": {
-    "tag": "build-127",
-    "number": 127,
-    "published": "2026-12-25T01:02:40Z",
-    "page": "https://github.com/cerniera-studio/Solco/releases/tag/build-127",
-    "apk": "https://github.com/cerniera-studio/Solco/releases/download/build-127/Solco.apk",
-    "shots": [
-      {
-        "name": "a33-shot-posa-settings.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-settings.png"
-      },
-      {
-        "name": "a33-shot-posa-Stagione-cover-cleared.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Stagione-cover-cleared.png"
-      },
-      {
-        "name": "a33-shot-posa-Stagione-cover-none.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Stagione-cover-none.png"
-      },
-      {
-        "name": "a33-shot-posa-Stagione-cover-page1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Stagione-cover-page1.png"
-      },
-      {
-        "name": "a33-shot-posa-Stagione-cover-page2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Stagione-cover-page2.png"
-      },
-      {
-        "name": "a33-shot-posa-Stagione-main-cleared.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Stagione-main-cleared.png"
-      },
-      {
-        "name": "a33-shot-posa-Stagione-main-none.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Stagione-main-none.png"
-      },
-      {
-        "name": "a33-shot-posa-Stagione-main-page1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Stagione-main-page1.png"
-      },
-      {
-        "name": "a33-shot-posa-Stagione-main-page2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Stagione-main-page2.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-cover-cleared.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-cover-cleared.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-cover-locked.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-cover-locked.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-cover-none.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-cover-none.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-cover-page1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-cover-page1.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-cover-page2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-cover-page2.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-cover-turned-cleared.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-cover-turned-cleared.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-cover-turned-none.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-cover-turned-none.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-cover-turned-page1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-cover-turned-page1.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-cover-turned-page2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-cover-turned-page2.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-main-cleared.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-main-cleared.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-main-none.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-main-none.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-main-page1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-main-page1.png"
-      },
-      {
-        "name": "a33-shot-posa-Tronco-main-page2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-Tronco-main-page2.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-closes-1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-closes-1.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-closes-2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-closes-2.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-closes-3.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-closes-3.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-closes-4.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-closes-4.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-closes-5.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-closes-5.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-closes-rest.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-closes-rest.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-closes-setting.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-closes-setting.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-lifts-1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-lifts-1.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-lifts-2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-lifts-2.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-lifts-3.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-lifts-3.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-lifts-4.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-lifts-4.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-lifts-5.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-lifts-5.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-lifts-rest.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-lifts-rest.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-lifts-setting.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-lifts-setting.png"
-      },
-      {
-        "name": "a33-shot-posa-velatura-overcast.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a33-shot-posa-velatura-overcast.png"
-      },
-      {
-        "name": "a35-shot-posa-settings.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-settings.png"
-      },
-      {
-        "name": "a35-shot-posa-Stagione-cover-cleared.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Stagione-cover-cleared.png"
-      },
-      {
-        "name": "a35-shot-posa-Stagione-cover-none.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Stagione-cover-none.png"
-      },
-      {
-        "name": "a35-shot-posa-Stagione-cover-page1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Stagione-cover-page1.png"
-      },
-      {
-        "name": "a35-shot-posa-Stagione-cover-page2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Stagione-cover-page2.png"
-      },
-      {
-        "name": "a35-shot-posa-Stagione-main-cleared.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Stagione-main-cleared.png"
-      },
-      {
-        "name": "a35-shot-posa-Stagione-main-none.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Stagione-main-none.png"
-      },
-      {
-        "name": "a35-shot-posa-Stagione-main-page1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Stagione-main-page1.png"
-      },
-      {
-        "name": "a35-shot-posa-Stagione-main-page2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Stagione-main-page2.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-cover-cleared.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-cover-cleared.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-cover-locked.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-cover-locked.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-cover-none.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-cover-none.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-cover-page1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-cover-page1.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-cover-page2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-cover-page2.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-cover-turned-cleared.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-cover-turned-cleared.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-cover-turned-none.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-cover-turned-none.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-cover-turned-page1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-cover-turned-page1.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-cover-turned-page2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-cover-turned-page2.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-main-cleared.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-main-cleared.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-main-none.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-main-none.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-main-page1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-main-page1.png"
-      },
-      {
-        "name": "a35-shot-posa-Tronco-main-page2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-Tronco-main-page2.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-closes-1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-closes-1.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-closes-2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-closes-2.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-closes-3.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-closes-3.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-closes-4.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-closes-4.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-closes-5.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-closes-5.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-closes-rest.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-closes-rest.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-closes-setting.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-closes-setting.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-lifts-1.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-lifts-1.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-lifts-2.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-lifts-2.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-lifts-3.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-lifts-3.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-lifts-4.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-lifts-4.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-lifts-5.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-lifts-5.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-lifts-rest.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-lifts-rest.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-lifts-setting.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-lifts-setting.png"
-      },
-      {
-        "name": "a35-shot-posa-velatura-overcast.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-127/a35-shot-posa-velatura-overcast.png"
-      }
-    ]
+    "tag": "build-137",
+    "number": 137,
+    "published": "2026-12-25T09:27:21Z",
+    "page": "https://github.com/cerniera-studio/Solco/releases/tag/build-137",
+    "apk": "https://github.com/cerniera-studio/Solco/releases/download/build-137/Solco.apk",
+    "shots": []
   },
   "nodo": {
     "tag": "build-170",
@@ -2237,167 +1940,163 @@
     ]
   },
   "abaco": {
-    "tag": "build-34",
-    "number": 34,
-    "published": "2026-12-24T16:41:22Z",
-    "page": "https://github.com/cerniera-studio/Abaco/releases/tag/build-34",
-    "apk": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/Abaco.apk",
+    "tag": "build-36",
+    "number": 36,
+    "published": "2026-12-25T08:57:39Z",
+    "page": "https://github.com/cerniera-studio/Abaco/releases/tag/build-36",
+    "apk": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/Abaco.apk",
     "shots": [
       {
         "name": "shot-calc-memory.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-calc-memory.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-calc-memory.png"
       },
       {
         "name": "shot-calc-problem.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-calc-problem.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-calc-problem.png"
       },
       {
         "name": "shot-calc-typing.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-calc-typing.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-calc-typing.png"
       },
       {
         "name": "shot-convert-0.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-convert-0.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-convert-0.png"
       },
       {
         "name": "shot-convert-1.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-convert-1.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-convert-1.png"
       },
       {
         "name": "shot-convert-2.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-convert-2.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-convert-2.png"
       },
       {
         "name": "shot-convert-3.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-convert-3.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-convert-3.png"
       },
       {
         "name": "shot-convert-9.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-convert-9.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-convert-9.png"
       },
       {
         "name": "shot-convert-dragged.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-convert-dragged.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-convert-dragged.png"
       },
       {
         "name": "shot-convert-units.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-convert-units.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-convert-units.png"
       },
       {
         "name": "shot-currency-list.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-currency-list.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-currency-list.png"
       },
       {
         "name": "shot-currency-picked.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-currency-picked.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-currency-picked.png"
       },
       {
         "name": "shot-currency-search-turned.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-currency-search-turned.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-currency-search-turned.png"
       },
       {
         "name": "shot-currency-search.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-currency-search.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-currency-search.png"
       },
       {
         "name": "shot-currency-small.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-currency-small.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-currency-small.png"
       },
       {
         "name": "shot-currency-touch.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-currency-touch.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-currency-touch.png"
       },
       {
         "name": "shot-currency-year.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-currency-year.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-currency-year.png"
       },
       {
         "name": "shot-currency-yen.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-currency-yen.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-currency-yen.png"
       },
       {
         "name": "shot-currency.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-currency.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-currency.png"
       },
       {
         "name": "shot-s22-turned.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-s22-turned.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-s22-turned.png"
       },
       {
         "name": "shot-s22.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-s22.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-s22.png"
       },
       {
         "name": "shot-settings-feel.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-settings-feel.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-settings-feel.png"
       },
       {
         "name": "shot-settings.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-settings.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-settings.png"
       },
       {
         "name": "shot-shape-cover-landscape-calc.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-cover-landscape-calc.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-cover-landscape-calc.png"
       },
       {
         "name": "shot-shape-cover-landscape-convert.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-cover-landscape-convert.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-cover-landscape-convert.png"
       },
       {
         "name": "shot-shape-cover-landscape-currency.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-cover-landscape-currency.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-cover-landscape-currency.png"
       },
       {
         "name": "shot-shape-cover-landscape-tip.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-cover-landscape-tip.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-cover-landscape-tip.png"
       },
       {
         "name": "shot-shape-cover-portrait-calc.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-cover-portrait-calc.png"
-      },
-      {
-        "name": "shot-shape-cover-portrait-convert.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-cover-portrait-convert.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-cover-portrait-calc.png"
       },
       {
         "name": "shot-shape-cover-portrait-currency.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-cover-portrait-currency.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-cover-portrait-currency.png"
       },
       {
         "name": "shot-shape-cover-portrait-tip.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-cover-portrait-tip.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-cover-portrait-tip.png"
       },
       {
         "name": "shot-shape-main-landscape-calc.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-main-landscape-calc.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-main-landscape-calc.png"
       },
       {
         "name": "shot-shape-main-landscape-convert.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-main-landscape-convert.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-main-landscape-convert.png"
       },
       {
         "name": "shot-shape-main-landscape-currency.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-main-landscape-currency.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-main-landscape-currency.png"
       },
       {
         "name": "shot-shape-main-landscape-tip.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-main-landscape-tip.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-main-landscape-tip.png"
       },
       {
         "name": "shot-shape-main-portrait-calc.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-main-portrait-calc.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-main-portrait-calc.png"
       },
       {
         "name": "shot-shape-main-portrait-convert.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-main-portrait-convert.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-main-portrait-convert.png"
       },
       {
         "name": "shot-shape-main-portrait-currency.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-main-portrait-currency.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-main-portrait-currency.png"
       },
       {
         "name": "shot-shape-main-portrait-tip.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-34/shot-shape-main-portrait-tip.png"
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-36/shot-shape-main-portrait-tip.png"
       }
     ]
   }
