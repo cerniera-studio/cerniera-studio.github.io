@@ -179,7 +179,7 @@ module.exports = [
     features: [
       ['The day as one line', 'Slide a finger along the temperature curve and the screen travels to that hour. Rain is a bead per hour, as full as its chance.'],
       ['The week', 'Seven days on one scale. Tap a day and the curve flows into its hours.'],
-      ['Now', 'Wind, sun and feels-like always; rain, UV, air quality and visibility only on days they matter.'],
+      ['Now', 'Wind, sun and feels-like always; rain, UV, air quality and visibility only on days they matter. Temperature, wind and visibility each in the unit you choose.'],
       ['The fold', 'Unfolding, the page re-forms in two columns that come out of the crease, nearest first.'],
       ['Half open', 'Stand the Fold half open and the page splits at the hinge: the sky, the temperature and the day’s tiles on the upright half, the curve and the week flat under your hand.'],
       ['On your home screen', 'A widget with the same forecast, in your units, that composes itself for any size from one cell to the whole screen. It wears Fold Widgets’ finish, or one of its own. A tap opens Cielo.'],
