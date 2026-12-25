@@ -183,11 +183,11 @@
     "line": "The week’s weather, drawn as a sky.",
     "page": "https://cerniera-studio.github.io/apps/cielo.html",
     "build": {
-      "tag": "build-137",
-      "number": 137,
-      "published": "2026-12-25T16:09:21Z",
-      "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-137",
-      "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-137/Cielo.apk",
+      "tag": "build-142",
+      "number": 142,
+      "published": "2026-12-25T17:44:43Z",
+      "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-142",
+      "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-142/Cielo.apk",
       "shots": []
     },
     "play": null
