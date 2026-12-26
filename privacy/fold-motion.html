@@ -19,7 +19,7 @@
 <main class="doc">
   <span class="eyebrow">Privacy policy</span>
   <h1 class="display doc-title">Fold Motion</h1>
-  <p class="fine">Last updated 26 November 2026</p>
+  <p class="fine">Last updated 26 December 2026</p>
 
   <h2>In short</h2>
   <ul class="short">
@@ -34,6 +34,8 @@
   <h2>What Fold Motion asks for, and why</h2>
   <dl class="perms">
     <div><dt>Display over other apps</dt><dd>To draw the transition over whatever is on screen.</dd></div>
+    <div><dt>Accessibility service</dt><dd>Optional. The only way an app can draw over the lock screen, and used for nothing else: it asks for no events, can’t read the screen, takes no touches and never unlocks the phone.</dd></div>
+    <div><dt>Usage access</dt><dd>Optional. If you choose “The app” as Travaso’s light, tells it which app the screen is opening onto, so the light can take that app’s colour.</dd></div>
     <div><dt>Notifications and a foreground service</dt><dd>A silent notification shows the animation is running, so Android keeps it alive.</dd></div>
     <div><dt>Ignore battery optimisation, start at boot</dt><dd>So the transition is still there after a restart or a long sleep.</dd></div>
   </dl>
@@ -45,6 +47,8 @@
   <h2>What stays on your phone</h2>
   <ul>
     <li>Your style and settings, and the closing speed it has learned.</li>
+    <li>How many times the phone was opened, and how many of those were onto the lock screen: two counts and the day they began.</li>
+    <li>A short log of recent folds, for finding faults.</li>
   </ul>
   
   <p>We never receive any of this. To delete it, clear Fold Motion’s storage in Android’s Settings, or uninstall the app.</p>

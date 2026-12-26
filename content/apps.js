@@ -245,17 +245,23 @@ module.exports = [
       ['Travaso', 'Your screen pours out of the crease like a liquid and spreads to fill the glass; closing drains it back into the crease and pours it onto the cover.'],
       ['Fanale, Otto, Circuito', 'Three ways with a pair of lamps: light rising from the hinge, figure-8 rings sweeping together, or light running in from the outer edges to the crease.'],
       ['Concentrato', 'Every style reads how fast you folded and keeps less detail the faster you go; the movement itself always stays.'],
+      ['Chiavistello', 'Opened while locked, the phone plays the same transition onto the lock screen, and the lock stays as it is.'],
     ],
     download: releases('fold-motion'),
     permissions: [
       ['Display over other apps', 'To draw the transition over whatever is on screen.'],
+      ['Accessibility service', 'Optional. The only way an app can draw over the lock screen, and used for nothing else: it asks for no events, can’t read the screen, takes no touches and never unlocks the phone.'],
+      ['Usage access', 'Optional. If you choose “The app” as Travaso’s light, tells it which app the screen is opening onto, so the light can take that app’s colour.'],
       ['Notifications and a foreground service', 'A silent notification shows the animation is running, so Android keeps it alive.'],
       ['Ignore battery optimisation, start at boot', 'So the transition is still there after a restart or a long sleep.'],
     ],
     sent: [],
     kept: [
       'Your style and settings, and the closing speed it has learned.',
+      'How many times the phone was opened, and how many of those were onto the lock screen: two counts and the day they began.',
+      'A short log of recent folds, for finding faults.',
     ],
+    policyDate: '26 December 2026',
   },
   {
     slug: 'nodo',

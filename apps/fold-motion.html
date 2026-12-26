@@ -35,6 +35,7 @@
             <li><span class="numeral" aria-hidden="true">I</span><div class="stack-4"><span class="tenet-name">Travaso</span><span class="tenet-line">Your screen pours out of the crease like a liquid and spreads to fill the glass; closing drains it back into the crease and pours it onto the cover.</span></div></li>
             <li><span class="numeral" aria-hidden="true">II</span><div class="stack-4"><span class="tenet-name">Fanale, Otto, Circuito</span><span class="tenet-line">Three ways with a pair of lamps: light rising from the hinge, figure-8 rings sweeping together, or light running in from the outer edges to the crease.</span></div></li>
             <li><span class="numeral" aria-hidden="true">III</span><div class="stack-4"><span class="tenet-name">Concentrato</span><span class="tenet-line">Every style reads how fast you folded and keeps less detail the faster you go; the movement itself always stays.</span></div></li>
+            <li><span class="numeral" aria-hidden="true">IV</span><div class="stack-4"><span class="tenet-name">Chiavistello</span><span class="tenet-line">Opened while locked, the phone plays the same transition onto the lock screen, and the lock stays as it is.</span></div></li>
           </ol>
         </section>
         <figure class="quote"><blockquote>The ultimate aim of all visual arts is the complete building!</blockquote><figcaption class="caps">Walter Gropius, Bauhaus manifesto, 1919</figcaption></figure>
@@ -75,6 +76,8 @@
           <h2 class="eyebrow" id="asks">What it asks for</h2>
           <dl class="perms">
             <div><dt>Display over other apps</dt><dd>To draw the transition over whatever is on screen.</dd></div>
+            <div><dt>Accessibility service</dt><dd>Optional. The only way an app can draw over the lock screen, and used for nothing else: it asks for no events, can’t read the screen, takes no touches and never unlocks the phone.</dd></div>
+            <div><dt>Usage access</dt><dd>Optional. If you choose “The app” as Travaso’s light, tells it which app the screen is opening onto, so the light can take that app’s colour.</dd></div>
             <div><dt>Notifications and a foreground service</dt><dd>A silent notification shows the animation is running, so Android keeps it alive.</dd></div>
             <div><dt>Ignore battery optimisation, start at boot</dt><dd>So the transition is still there after a restart or a long sleep.</dd></div>
           </dl>
