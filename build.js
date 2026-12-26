@@ -10,8 +10,10 @@ const path = require('path');
 
 const ROLE_ORDER = { cornerstone: 0, complementary: 1 };
 const ROLE_NAME = { cornerstone: 'Cornerstone', complementary: 'Complementary' };
-const apps = require('./content/apps').slice().sort((a, b) =>
-  (ROLE_ORDER[a.role] - ROLE_ORDER[b.role]) || a.name.localeCompare(b.name, 'en'));
+const everyApp = require('./content/apps').slice().sort((a, b) =>
+  ((ROLE_ORDER[a.role] ?? 2) - (ROLE_ORDER[b.role] ?? 2)) || a.name.localeCompare(b.name, 'en'));
+// The apps with a page here. An unlisted one has only its privacy policy (26 Dec 2026).
+const apps = everyApp.filter((a) => !a.unlisted);
 const BUILDS_FILE = path.join(__dirname, 'content', 'builds.json');
 let builds = {};
 
@@ -281,15 +283,15 @@ function privacyPage(a) {
   const sent = a.sent.length
     ? `<p>${esc(a.name)} sends the following, and nothing else. Like any request on the internet, each one also carries your phone’s IP address.</p>
 <ul>
-${a.sent.map((s) => `  <li><strong><a href="${s.to.url}">${esc(s.to.name)}</a>:</strong> ${esc(s.what)} <a href="${s.to.policy}">Their terms and privacy</a>.</li>`).join('\n')}
+${a.sent.map((s) => `  <li><strong>${s.to.url ? `<a href="${s.to.url}">${esc(s.to.name)}</a>` : esc(s.to.name)}:</strong> ${esc(s.what)}${s.to.policy ? ` <a href="${s.to.policy}">Their terms and privacy</a>.` : ''}</li>`).join('\n')}
 </ul>`
     : `<p>Nothing. ${esc(a.name)} has no internet access and does not send any information off your phone.</p>`;
 
   return `${head({ title: `${a.name} privacy policy · ${SITE.studio}`, description: `How ${a.name} handles your information.`, base: '../' })}
 <body class="page">
 <header class="page-top">
-  <a href="../apps/${a.slug}.html" class="back"><span aria-hidden="true">←</span> ${esc(a.name)}</a>
-  <span>Privacy</span>
+  ${a.unlisted ? `<a href="../privacy.html" class="back"><span aria-hidden="true">←</span> Privacy</a>` : `<a href="../apps/${a.slug}.html" class="back"><span aria-hidden="true">←</span> ${esc(a.name)}</a>`}
+  <span>${a.unlisted ? esc(a.name) : 'Privacy'}</span>
 </header>
 
 <main class="doc">
@@ -301,7 +303,7 @@ ${a.sent.map((s) => `  <li><strong><a href="${s.to.url}">${esc(s.to.name)}</a>:<
   <ul class="short">
     <li>No account, no adverts, no analytics, no tracking.</li>
     <li>${a.sent.length ? `The only things that leave your phone are listed under “What leaves your phone”.` : 'Nothing leaves your phone.'}</li>
-    <li>Everything else stays on your phone, and goes when you uninstall the app.</li>
+    <li>Everything else stays on your phone${a.backup ? ', apart from Android’s own backup if you keep one' : ''}, and goes when you uninstall the app.</li>
   </ul>
 
   <h2>Who we are</h2>
@@ -322,7 +324,10 @@ ${a.kept.map((k) => `    <li>${esc(k)}</li>`).join('\n')}
   </ul>
   ${a.notes ? `<p>${esc(a.notes)}</p>` : ''}
   <p>We never receive any of this. To delete it, clear ${esc(a.name)}${a.name.endsWith('s') ? '’' : '’s'} storage in Android’s Settings, or uninstall the app.</p>
-
+${a.backup ? `
+  <h2>Android’s backup</h2>
+  <p>${esc(a.backup)} You can turn the backup off, or delete it, in Android’s Settings.</p>
+` : ''}
   <h2>Crash reports</h2>
   <p>If ${esc(a.name)} crashes, a report of the error is saved on your phone and shown the next time you open the app. It is sent only if you choose to share it, using Android’s share sheet, to whoever you pick.</p>
 
@@ -350,12 +355,12 @@ function privacyIndex() {
 <main class="doc">
   <span class="eyebrow">Privacy</span>
   <h1 class="display doc-title">Kept on the phone</h1>
-  <p>${esc(SITE.studio)}’s apps have no accounts, adverts, analytics or tracking. What they know about you stays on your phone. A few fetch the weather, and they send only a place to do it. Each app has its own policy, listed here.</p>
+  <p>${esc(SITE.studio)}’s apps have no accounts, adverts, analytics or tracking. What they know about you stays on your phone. Some fetch what you ask for, such as a forecast, a currency rate or an article, and send only what that takes. Each app has its own policy, listed here.</p>
 
   <table class="ledger">
     <thead><tr><th scope="col">App</th><th scope="col">Leaves your phone</th><th scope="col">Policy</th></tr></thead>
     <tbody>
-${apps.map((a) => `      <tr><th scope="row">${esc(a.name)}</th><td>${a.sent.length ? a.sent.map((s) => esc(s.to.name)).join(', ') : 'Nothing'}</td><td><a href="privacy/${a.slug}.html">Read<span class="sr"> the ${esc(a.name)} policy</span></a></td></tr>`).join('\n')}
+${everyApp.map((a) => `      <tr><th scope="row">${esc(a.name)}</th><td>${a.sent.length ? a.sent.map((s) => esc(s.to.name)).join(', ') : 'Nothing'}</td><td><a href="privacy/${a.slug}.html">Read<span class="sr"> the ${esc(a.name)} policy</span></a></td></tr>`).join('\n')}
     </tbody>
   </table>
 
@@ -472,7 +477,7 @@ function appsJson() {
   if (fs.existsSync(PREVIEWS_FILE)) previews = JSON.parse(fs.readFileSync(PREVIEWS_FILE, 'utf8'));
   write('index.html', home());
   apps.forEach((a, i) => write(`apps/${a.slug}.html`, appPage(a, i)));
-  apps.forEach((a) => write(`privacy/${a.slug}.html`, privacyPage(a)));
+  everyApp.forEach((a) => write(`privacy/${a.slug}.html`, privacyPage(a)));
   write('privacy.html', privacyIndex());
   write('apps.json', appsJson());
 })();

@@ -15,6 +15,15 @@ const OPEN_METEO = {
   policy: 'https://open-meteo.com/en/terms',
 };
 
+// Android's own lookup of a place's name or position. On most phones Google provides it.
+const PLACE_LOOKUP = {
+  name: 'Your phone’s place lookup',
+  url: 'https://developer.android.com/reference/android/location/Geocoder',
+  policy: 'https://policies.google.com/privacy',
+};
+
+// backup: what Android's own backup carries, when the app takes part in it (from its manifest and rules).
+// unlisted: the app has a privacy policy here, but no page of its own and no place in apps.json yet.
 module.exports = [
   {
     slug: 'solco',
@@ -81,20 +90,26 @@ module.exports = [
     download: actions('fold-widgets'),
     permissions: [
       ['Notification access', 'The only way Android lets an app see other apps’ media sessions, for the Music widget. No notification content is read.'],
-      ['Calendar', 'For the Agenda and Month widgets. Read on the phone only.'],
+      ['Calendar', 'For the Agenda, Month and Momento widgets, read on the phone. If you turn on Partenza’s leave-by times, where your next event is also gets looked up, as set out under “What leaves your phone”.'],
       ['All-files access', 'Since Android 13, the only way to read the wallpaper image, so the glass can show what is behind it. Nothing else is read. Not in the Google Play version, where the glass takes the wallpaper’s colours or an image you choose.'],
       ['Accessibility service (Live mode)', 'Optional, and not in the Google Play version. Notices the launcher scrolling between home-screen pages so the glass keeps matching the wallpaper behind it.'],
-      ['Location', 'Optional. “Use my location” for the weather; “Allow all the time” only if you turn on Partenza’s leave-by times, after a notice saying what it is for.'],
+      ['Approximate location', 'Optional. “Use my location” for the weather, and where the drive starts for Partenza’s leave-by times. “Allow all the time” is only for Partenza, after a notice saying what it is for: it lets a leave-by time start from where you are, even when the app is closed or not in use.'],
       ['Internet', 'For the weather and, if you set it up, Partenza.'],
     ],
     sent: [
       { to: OPEN_METEO, what: 'The latitude and longitude of your weather place (for the forecast and air quality), and the words you type when searching for a place.' },
-      { to: { name: 'TomTom', url: 'https://www.tomtom.com/', policy: 'https://www.tomtom.com/privacy/' }, what: 'Only if you add your own TomTom key for Partenza: where a drive starts and where it is going, to work out when to leave. The key stays on the phone.' },
+      { to: PLACE_LOOKUP, what: 'Your approximate location, if you use it for the weather, to find the name of the town. With Partenza on, also the place written in your next calendar event, to find it on the map. This is part of Android; on most phones Google provides it.' },
+      { to: { name: 'TomTom', url: 'https://www.tomtom.com/', policy: 'https://www.tomtom.com/privacy/' }, what: 'Only if you add your own TomTom key to turn Partenza on: your approximate location, or where the phone was last seen, and where your next event is, to time the drive. If the phone can’t find the event’s place, the place as written in your calendar. Your key goes with each request, to TomTom alone. The event’s title is never sent.' },
     ],
     kept: [
-      'Your widget settings, finishes and places.',
+      'Your widget settings, finishes and places, and the last forecast.',
       'A wallpaper image you choose yourself for the glass, if you choose one.',
+      'What Momento has learned from your taps: which widget you reach for at which time of the week. Settings lists it, with a reset.',
+      'With Partenza on: your TomTom key, where the phone was last seen, your next event’s title, time and place, the places already looked up, and a log of recent checks.',
+      'Some of this is shared with our other apps if you have them, on the phone alone: your next event and when to leave for it with Fold Taskbar and Cielo, and two colours from the artwork of what is playing with Solco. In return, Momento reads your next reminder from Nodo, the article you are part-way through from Dorso, and the forecast from Cielo.',
     ],
+    backup: 'If Android’s own backup is on, what Fold Widgets keeps is part of your phone’s backup in your Google account. That includes your places, and with Partenza on, your TomTom key and its record of your next event and where the phone was last seen.',
+    policyDate: '26 December 2026',
   },
   {
     slug: 'nastro',
@@ -151,17 +166,24 @@ module.exports = [
     ],
     download: releases('sveglia'),
     permissions: [
-      ['Alarms and full-screen alerts', 'To ring on time and show the wake screen over the lock screen.'],
-      ['Calendar', 'Optional. Shows your first event on the wake screen.'],
-      ['Approximate location and internet', 'Optional. The morning’s weather on the wake screen.'],
-      ['Notifications, display over other apps', 'For the alarm itself and the dawn that comes before it.'],
+      ['Alarms and full-screen alerts', 'To ring on time, after a restart too, and show the wake screen over the lock screen.'],
+      ['Notifications, and appearing on top of other apps', 'For the alarm itself, the dawn that comes before it, and timers.'],
+      ['Calendar', 'Optional. Shows your first event when the alarm rings, offers an alarm the evening before an early start, and shows what is coming up beside the bedside clock.'],
+      ['Sleep, through Health Connect', 'Optional. Reads last night’s sleep sessions (when you went to bed, when you woke, and the stages between) to show how long you slept once you stop the alarm. They are read only while that page or Sveglia’s settings are open, and are never kept, sent, shared or used for anything else. Sveglia writes nothing to Health Connect.'],
+      ['Approximate location', 'Optional, and read only while Sveglia is open. For the real sunrise and sunset where you are, and the morning’s weather. Without it, Sveglia uses Leeds.'],
+      ['Internet', 'For the morning’s weather, when Cielo has no forecast to share.'],
     ],
     sent: [
-      { to: OPEN_METEO, what: 'Your approximate latitude and longitude, for the morning’s weather.' },
+      { to: OPEN_METEO, what: 'Your approximate latitude and longitude (or Leeds’s, until you allow location), for the morning’s weather. If you have Cielo, Sveglia reads Cielo’s forecast on the phone instead.' },
+      { to: PLACE_LOOKUP, what: 'Your approximate location, if you allow it, to find the name of the town. This is part of Android; on most phones Google provides it.' },
     ],
     kept: [
-      'Your alarms and settings. They survive restarts and clock changes.',
+      'Your alarms, timers and settings. They survive restarts and clock changes.',
+      'Your approximate place, and the last forecast.',
+      'If you have our other apps, on the phone alone: Sveglia reads Cielo’s forecast and your next reminder from Nodo, tells Solco how far the dawn has come, and tells Fold Widgets when an alarm is stopped.',
     ],
+    backup: 'If Android’s own backup is on, your alarms, timers, settings, approximate place and last forecast are part of your phone’s backup in your Google account. Your sleep and your calendar are not: Sveglia never keeps them.',
+    policyDate: '26 December 2026',
   },
   {
     slug: 'cielo',
@@ -193,7 +215,7 @@ module.exports = [
     ],
     sent: [
       { to: OPEN_METEO, what: 'The latitude and longitude of each of your places (for the forecast and air quality), and the words you type when searching for a place. With Approdo on, also the area of your next diary event that has a place, for the weather there: a square about two kilometres across, never its address, name or time.' },
-      { to: { name: 'Your phone’s place lookup', url: 'https://developer.android.com/reference/android/location/Geocoder', policy: 'https://policies.google.com/privacy' }, what: 'Your approximate location, if you use it, and with Approdo on the same area of your next event, to find the name of the town. This is part of Android; on most phones Google provides it.' },
+      { to: PLACE_LOOKUP, what: 'Your approximate location, if you use it, and with Approdo on the same area of your next event, to find the name of the village, town or city. This is part of Android; on most phones Google provides it.' },
     ],
     kept: [
       'Your places, and recent forecasts kept as a cache.',
@@ -202,7 +224,7 @@ module.exports = [
       'Our other apps can see only when rain is next due, how likely it is and how much, never the place. “Share rain” in Cielo’s Settings turns that off.',
     ],
     // This policy's own date, when it has changed since the shared one in build.js
-    policyDate: '25 December 2026',
+    policyDate: '26 December 2026',
   },
   {
     slug: 'fold-motion',
@@ -245,7 +267,7 @@ module.exports = [
       { from: 'release', path: 'shot-shape-main-portrait.png', label: 'Main screen' },
     ],
     name: 'Nodo',
-    policyDate: '25 December 2026',
+    policyDate: '26 December 2026',
     repo: 'nodo',
     kind: 'Reminders',
     line: 'Reminders as knots on one thread. The crease is now.',
@@ -263,10 +285,11 @@ module.exports = [
     ],
     sent: [],
     kept: [
-      'Your knots and settings. If Android’s own backup is on, they are part of your phone’s backup in your Google account.',
-      'The name of the Wi-Fi you set as home. It is left out of that backup, and goes only straight to a new phone when you move to one.',
+      'Your knots and settings.',
+      'The name of the Wi-Fi you set as home.',
       'The next knot, or the apps knots wait for, are shown to Fold Widgets, Sveglia and Fold Taskbar if you have them, on the phone alone.',
     ],
+    backup: 'If Android’s own backup is on, your knots and settings are part of your phone’s backup in your Google account. The name of your home Wi-Fi is left out of it, and goes only straight to a new phone when you move to one.',
   },
   {
     slug: 'riserva',
@@ -368,7 +391,32 @@ module.exports = [
     kept: [
       'The tape: the answers you have printed, until you tear them off.',
       'The day’s currency rates, and the past year of each pair you have looked at, so conversion works offline.',
-      'Your settings, such as how firmly the keys answer your touch.',
+      'The number in memory, and your settings, such as how firmly the keys answer your touch.',
     ],
+    backup: 'If Android’s own backup is on, the tape, the number in memory and your settings are part of your phone’s backup in your Google account. Currency rates are left out.',
+    policyDate: '26 December 2026',
+  },
+  {
+    slug: 'dorso',
+    unlisted: true,
+    name: 'Dorso',
+    repo: 'Dorso',
+    permissions: [
+      ['Internet', 'To fetch the pages you share or paste, with their pictures, and to look up a word when you ask.'],
+    ],
+    sent: [
+      { to: { name: 'The sites you read' }, what: 'When you share or paste a link, Dorso asks that site for the page and its pictures, as a web browser would. Some sites only answer a full browser: Dorso then opens the page in one of its own, out of sight, where the site’s scripts and cookies work as they do in any browser. What the site does with a visit is set by its own privacy policy.' },
+      { to: { name: 'Sites you sign in to' }, what: 'Optional. You sign in on the site’s own page, opened inside Dorso, and what you type goes to that site. Dorso does not read or keep your password. The site’s cookies stay in Dorso, so your subscription opens there, until you sign out.' },
+      { to: { name: 'Free Dictionary API', url: 'https://dictionaryapi.dev/', policy: 'https://dictionaryapi.dev/' }, what: 'The one word you ask the meaning of. If you choose to search the web for it instead, the words go to your phone’s search app or Google.' },
+    ],
+    kept: [
+      'The articles you save, with their pictures and addresses, your place in each, folded corners, highlights and underlining.',
+      'Your commonplace book of marked passages. They stay in it when you take an article off the shelf.',
+      'Which sites you have signed in to, and their cookies.',
+      'Your reading settings.',
+      'The title of the article you are part-way through, its site and how much is left are shown to Fold Widgets if you have it, on the phone alone.',
+    ],
+    backup: 'If Android’s own backup is on, your saved articles, commonplace book and settings are part of your phone’s backup in your Google account. Pictures are left out of it, and go only straight to a new phone when you move to one. Sign-ins and cookies are never copied.',
+    policyDate: '26 December 2026',
   },
 ];
