@@ -23,7 +23,7 @@
     ]
   },
   "cielo": {
-    "build": 143,
+    "build": 150,
     "shots": [
       {
         "name": "screens-api33-guest:showcase-cover-edinburgh.png",
@@ -132,17 +132,17 @@
     ]
   },
   "solco": {
-    "build": 139,
+    "build": 141,
     "shots": [
       {
         "name": "shot-preview-solco.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-139/shot-preview-solco.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-141/shot-preview-solco.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait-solco.png",
-        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-139/shot-shape-main-portrait-solco.png",
+        "url": "https://github.com/cerniera-studio/Solco/releases/download/build-141/shot-shape-main-portrait-solco.png",
         "label": "Main screen",
         "bare": false
       }
