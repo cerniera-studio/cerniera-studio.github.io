@@ -19,13 +19,13 @@
 <main class="doc">
   <span class="eyebrow">Privacy policy</span>
   <h1 class="display doc-title">Fold Widgets</h1>
-  <p class="fine">Last updated 26 November 2026</p>
+  <p class="fine">Last updated 26 December 2026</p>
 
   <h2>In short</h2>
   <ul class="short">
     <li>No account, no adverts, no analytics, no tracking.</li>
     <li>The only things that leave your phone are listed under “What leaves your phone”.</li>
-    <li>Everything else stays on your phone, and goes when you uninstall the app.</li>
+    <li>Everything else stays on your phone, apart from Android’s own backup if you keep one, and goes when you uninstall the app.</li>
   </ul>
 
   <h2>Who we are</h2>
@@ -34,10 +34,10 @@
   <h2>What Fold Widgets asks for, and why</h2>
   <dl class="perms">
     <div><dt>Notification access</dt><dd>The only way Android lets an app see other apps’ media sessions, for the Music widget. No notification content is read.</dd></div>
-    <div><dt>Calendar</dt><dd>For the Agenda and Month widgets. Read on the phone only.</dd></div>
+    <div><dt>Calendar</dt><dd>For the Agenda, Month and Momento widgets, read on the phone. If you turn on Partenza’s leave-by times, where your next event is also gets looked up, as set out under “What leaves your phone”.</dd></div>
     <div><dt>All-files access</dt><dd>Since Android 13, the only way to read the wallpaper image, so the glass can show what is behind it. Nothing else is read. Not in the Google Play version, where the glass takes the wallpaper’s colours or an image you choose.</dd></div>
     <div><dt>Accessibility service (Live mode)</dt><dd>Optional, and not in the Google Play version. Notices the launcher scrolling between home-screen pages so the glass keeps matching the wallpaper behind it.</dd></div>
-    <div><dt>Location</dt><dd>Optional. “Use my location” for the weather; “Allow all the time” only if you turn on Partenza’s leave-by times, after a notice saying what it is for.</dd></div>
+    <div><dt>Approximate location</dt><dd>Optional. “Use my location” for the weather, and where the drive starts for Partenza’s leave-by times. “Allow all the time” is only for Partenza, after a notice saying what it is for: it lets a leave-by time start from where you are, even when the app is closed or not in use.</dd></div>
     <div><dt>Internet</dt><dd>For the weather and, if you set it up, Partenza.</dd></div>
   </dl>
   <p>Anything marked optional is asked for only when you turn on the feature that needs it, and the rest of the app works without it. You can withdraw any permission at any time in Android’s Settings.</p>
@@ -46,16 +46,23 @@
   <p>Fold Widgets sends the following, and nothing else. Like any request on the internet, each one also carries your phone’s IP address.</p>
 <ul>
   <li><strong><a href="https://open-meteo.com/">Open-Meteo</a>:</strong> The latitude and longitude of your weather place (for the forecast and air quality), and the words you type when searching for a place. <a href="https://open-meteo.com/en/terms">Their terms and privacy</a>.</li>
-  <li><strong><a href="https://www.tomtom.com/">TomTom</a>:</strong> Only if you add your own TomTom key for Partenza: where a drive starts and where it is going, to work out when to leave. The key stays on the phone. <a href="https://www.tomtom.com/privacy/">Their terms and privacy</a>.</li>
+  <li><strong><a href="https://developer.android.com/reference/android/location/Geocoder">Your phone’s place lookup</a>:</strong> Your approximate location, if you use it for the weather, to find the name of the town. With Partenza on, also the place written in your next calendar event, to find it on the map. This is part of Android; on most phones Google provides it. <a href="https://policies.google.com/privacy">Their terms and privacy</a>.</li>
+  <li><strong><a href="https://www.tomtom.com/">TomTom</a>:</strong> Only if you add your own TomTom key to turn Partenza on: your approximate location, or where the phone was last seen, and where your next event is, to time the drive. If the phone can’t find the event’s place, the place as written in your calendar. Your key goes with each request, to TomTom alone. The event’s title is never sent. <a href="https://www.tomtom.com/privacy/">Their terms and privacy</a>.</li>
 </ul>
 
   <h2>What stays on your phone</h2>
   <ul>
-    <li>Your widget settings, finishes and places.</li>
+    <li>Your widget settings, finishes and places, and the last forecast.</li>
     <li>A wallpaper image you choose yourself for the glass, if you choose one.</li>
+    <li>What Momento has learned from your taps: which widget you reach for at which time of the week. Settings lists it, with a reset.</li>
+    <li>With Partenza on: your TomTom key, where the phone was last seen, your next event’s title, time and place, the places already looked up, and a log of recent checks.</li>
+    <li>Some of this is shared with our other apps if you have them, on the phone alone: your next event and when to leave for it with Fold Taskbar and Cielo, and two colours from the artwork of what is playing with Solco. In return, Momento reads your next reminder from Nodo, the article you are part-way through from Dorso, and the forecast from Cielo.</li>
   </ul>
   
   <p>We never receive any of this. To delete it, clear Fold Widgets’ storage in Android’s Settings, or uninstall the app.</p>
+
+  <h2>Android’s backup</h2>
+  <p>If Android’s own backup is on, what Fold Widgets keeps is part of your phone’s backup in your Google account. That includes your places, and with Partenza on, your TomTom key and its record of your next event and where the phone was last seen. You can turn the backup off, or delete it, in Android’s Settings.</p>
 
   <h2>Crash reports</h2>
   <p>If Fold Widgets crashes, a report of the error is saved on your phone and shown the next time you open the app. It is sent only if you choose to share it, using Android’s share sheet, to whoever you pick.</p>

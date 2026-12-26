@@ -19,13 +19,13 @@
 <main class="doc">
   <span class="eyebrow">Privacy policy</span>
   <h1 class="display doc-title">Sveglia</h1>
-  <p class="fine">Last updated 26 November 2026</p>
+  <p class="fine">Last updated 26 December 2026</p>
 
   <h2>In short</h2>
   <ul class="short">
     <li>No account, no adverts, no analytics, no tracking.</li>
     <li>The only things that leave your phone are listed under “What leaves your phone”.</li>
-    <li>Everything else stays on your phone, and goes when you uninstall the app.</li>
+    <li>Everything else stays on your phone, apart from Android’s own backup if you keep one, and goes when you uninstall the app.</li>
   </ul>
 
   <h2>Who we are</h2>
@@ -33,25 +33,33 @@
 
   <h2>What Sveglia asks for, and why</h2>
   <dl class="perms">
-    <div><dt>Alarms and full-screen alerts</dt><dd>To ring on time and show the wake screen over the lock screen.</dd></div>
-    <div><dt>Calendar</dt><dd>Optional. Shows your first event on the wake screen.</dd></div>
-    <div><dt>Approximate location and internet</dt><dd>Optional. The morning’s weather on the wake screen.</dd></div>
-    <div><dt>Notifications, display over other apps</dt><dd>For the alarm itself and the dawn that comes before it.</dd></div>
+    <div><dt>Alarms and full-screen alerts</dt><dd>To ring on time, after a restart too, and show the wake screen over the lock screen.</dd></div>
+    <div><dt>Notifications, and appearing on top of other apps</dt><dd>For the alarm itself, the dawn that comes before it, and timers.</dd></div>
+    <div><dt>Calendar</dt><dd>Optional. Shows your first event when the alarm rings, offers an alarm the evening before an early start, and shows what is coming up beside the bedside clock.</dd></div>
+    <div><dt>Sleep, through Health Connect</dt><dd>Optional. Reads last night’s sleep sessions (when you went to bed, when you woke, and the stages between) to show how long you slept once you stop the alarm. They are read only while that page or Sveglia’s settings are open, and are never kept, sent, shared or used for anything else. Sveglia writes nothing to Health Connect.</dd></div>
+    <div><dt>Approximate location</dt><dd>Optional, and read only while Sveglia is open. For the real sunrise and sunset where you are, and the morning’s weather. Without it, Sveglia uses Leeds.</dd></div>
+    <div><dt>Internet</dt><dd>For the morning’s weather, when Cielo has no forecast to share.</dd></div>
   </dl>
   <p>Anything marked optional is asked for only when you turn on the feature that needs it, and the rest of the app works without it. You can withdraw any permission at any time in Android’s Settings.</p>
 
   <h2>What leaves your phone</h2>
   <p>Sveglia sends the following, and nothing else. Like any request on the internet, each one also carries your phone’s IP address.</p>
 <ul>
-  <li><strong><a href="https://open-meteo.com/">Open-Meteo</a>:</strong> Your approximate latitude and longitude, for the morning’s weather. <a href="https://open-meteo.com/en/terms">Their terms and privacy</a>.</li>
+  <li><strong><a href="https://open-meteo.com/">Open-Meteo</a>:</strong> Your approximate latitude and longitude (or Leeds’s, until you allow location), for the morning’s weather. If you have Cielo, Sveglia reads Cielo’s forecast on the phone instead. <a href="https://open-meteo.com/en/terms">Their terms and privacy</a>.</li>
+  <li><strong><a href="https://developer.android.com/reference/android/location/Geocoder">Your phone’s place lookup</a>:</strong> Your approximate location, if you allow it, to find the name of the town. This is part of Android; on most phones Google provides it. <a href="https://policies.google.com/privacy">Their terms and privacy</a>.</li>
 </ul>
 
   <h2>What stays on your phone</h2>
   <ul>
-    <li>Your alarms and settings. They survive restarts and clock changes.</li>
+    <li>Your alarms, timers and settings. They survive restarts and clock changes.</li>
+    <li>Your approximate place, and the last forecast.</li>
+    <li>If you have our other apps, on the phone alone: Sveglia reads Cielo’s forecast and your next reminder from Nodo, tells Solco how far the dawn has come, and tells Fold Widgets when an alarm is stopped.</li>
   </ul>
   
   <p>We never receive any of this. To delete it, clear Sveglia’s storage in Android’s Settings, or uninstall the app.</p>
+
+  <h2>Android’s backup</h2>
+  <p>If Android’s own backup is on, your alarms, timers, settings, approximate place and last forecast are part of your phone’s backup in your Google account. Your sleep and your calendar are not: Sveglia never keeps them. You can turn the backup off, or delete it, in Android’s Settings.</p>
 
   <h2>Crash reports</h2>
   <p>If Sveglia crashes, a report of the error is saved on your phone and shown the next time you open the app. It is sent only if you choose to share it, using Android’s share sheet, to whoever you pick.</p>
