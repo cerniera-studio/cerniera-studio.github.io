@@ -313,7 +313,9 @@ ${a.sent.map((s) => `  <li><strong>${s.to.url ? `<a href="${s.to.url}">${esc(s.t
   <dl class="perms">
 ${a.permissions.map(([p, why]) => `    <div><dt>${esc(p)}</dt><dd>${esc(why)}</dd></div>`).join('\n')}
   </dl>
-  <p>Anything marked optional is asked for only when you turn on the feature that needs it, and the rest of the app works without it. You can withdraw any permission at any time in Android’s Settings.</p>
+  ${!a.installOnly
+    ? `<p>Anything marked optional is asked for only when you turn on the feature that needs it, and the rest of the app works without it. You can withdraw any permission at any time in Android’s Settings.</p>`
+    : `<p>${esc(a.name)} asks for nothing while it runs: these are granted when the app is installed, and none of them reaches anything personal.</p>`}
 
   <h2>What leaves your phone</h2>
   ${sent}
