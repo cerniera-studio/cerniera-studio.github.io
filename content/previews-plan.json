@@ -1,22 +1,22 @@
 {
   "abaco": {
-    "build": 42,
+    "build": 45,
     "shots": [
       {
         "name": "shot-shape-cover-portrait-calc.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-42/shot-shape-cover-portrait-calc.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-45/shot-shape-cover-portrait-calc.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait-calc.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-42/shot-shape-main-portrait-calc.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-45/shot-shape-main-portrait-calc.png",
         "label": "Main screen",
         "bare": false
       },
       {
         "name": "shot-currency-yen.png",
-        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-42/shot-currency-yen.png",
+        "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-45/shot-currency-yen.png",
         "label": "Cover screen",
         "bare": false
       }
