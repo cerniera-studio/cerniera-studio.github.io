@@ -8,19 +8,19 @@
     "shots": []
   },
   "fold-motion": {
-    "tag": "build-177",
-    "number": 177,
-    "published": "2026-12-26T17:53:35Z",
-    "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-177",
-    "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-177/FoldMotion.apk",
+    "tag": "build-181",
+    "number": 181,
+    "published": "2026-12-27T14:27:02Z",
+    "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-181",
+    "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-181/FoldMotion.apk",
     "shots": []
   },
   "fold-taskbar": {
-    "tag": "build-223",
-    "number": 223,
-    "published": "2026-12-26T09:02:16Z",
-    "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-223",
-    "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-223/FoldTaskbar.apk",
+    "tag": "build-227",
+    "number": 227,
+    "published": "2026-12-27T11:57:18Z",
+    "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-227",
+    "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-227/FoldTaskbar.apk",
     "shots": []
   },
   "fold-widgets": {

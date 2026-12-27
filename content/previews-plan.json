@@ -46,7 +46,7 @@
     ]
   },
   "fold-motion": {
-    "build": 177,
+    "build": 181,
     "shots": [
       {
         "name": "screens:shot-shape-cover-portrait.png",
@@ -69,7 +69,7 @@
     ]
   },
   "fold-taskbar": {
-    "build": 223,
+    "build": 227,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase-capsule-allapps.png",
