@@ -389,6 +389,7 @@ module.exports = [
     download: releases('Abaco'),
     permissions: [
       ['Internet', 'Only for currency rates. Everything else works offline.'],
+      ['Vibration', 'For the feel of the keys and the slide rule. It follows your phone’s touch vibration setting, and you can soften it in Abaco’s settings.'],
       ['Quick Settings tile', 'Opens Abaco from the shade, on either screen.'],
     ],
     sent: [
@@ -397,10 +398,12 @@ module.exports = [
     kept: [
       'The tape: the answers you have printed, until you tear them off.',
       'The day’s currency rates, and the past year of each pair you have looked at, so conversion works offline.',
-      'The number in memory, and your settings, such as how firmly the keys answer your touch.',
+      'The number in memory, the sum you are part way through (and the amount in the converter), and your settings, such as how firmly the keys answer your touch.',
     ],
-    backup: 'If Android’s own backup is on, the tape, the number in memory and your settings are part of your phone’s backup in your Google account. Currency rates are left out.',
-    policyDate: '26 December 2026',
+    // Every permission is granted at install: no withdrawable-permission paragraph on its policy
+    installOnly: true,
+    backup: 'If Android’s own backup is on, the tape, the number in memory, the sum part way through and your settings are part of your phone’s backup in your Google account. Currency rates are left out.',
+    policyDate: '27 December 2026',
   },
   {
     slug: 'dorso',
