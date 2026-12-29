@@ -411,11 +411,11 @@
     "line": "A taskbar that works with any launcher, and rests as a single line of trim.",
     "page": "https://cerniera-studio.github.io/apps/fold-taskbar.html",
     "build": {
-      "tag": "build-250",
-      "number": 250,
-      "published": "2026-12-27T20:55:56Z",
-      "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-250",
-      "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-250/FoldTaskbar.apk",
+      "tag": "build-269",
+      "number": 269,
+      "published": "2026-12-28T22:15:07Z",
+      "page": "https://github.com/cerniera-studio/fold-taskbar/releases/tag/build-269",
+      "apk": "https://github.com/cerniera-studio/fold-taskbar/releases/download/build-269/FoldTaskbar.apk",
       "shots": []
     },
     "play": null
