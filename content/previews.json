@@ -208,8 +208,8 @@
     ]
   },
   "sveglia": {
-    "build": 81,
-    "at": 1797959637,
+    "build": 115,
+    "at": 1798567219,
     "shots": [
       {
         "src": "previews/sveglia/1.webp",
@@ -238,8 +238,8 @@
     ]
   },
   "abaco": {
-    "build": 25,
-    "at": 1797938004,
+    "build": 62,
+    "at": 1798567219,
     "shots": [
       {
         "src": "previews/abaco/1.webp",
