@@ -8,359 +8,355 @@
     "line": "A calculator with a paper tape and a slide rule, made for every shape of the Fold.",
     "page": "https://cerniera-studio.github.io/apps/abaco.html",
     "build": {
-      "tag": "build-64",
-      "number": 64,
-      "published": "2026-12-30T03:59:21Z",
-      "page": "https://github.com/cerniera-studio/Abaco/releases/tag/build-64",
-      "apk": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/Abaco.apk",
+      "tag": "build-66",
+      "number": 66,
+      "published": "2026-12-30T18:36:56Z",
+      "page": "https://github.com/cerniera-studio/Abaco/releases/tag/build-66",
+      "apk": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/Abaco.apk",
       "shots": [
         {
           "name": "shot-calc-memory.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-calc-memory.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-calc-memory.png"
         },
         {
           "name": "shot-calc-problem.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-calc-problem.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-calc-problem.png"
         },
         {
           "name": "shot-calc-typing.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-calc-typing.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-calc-typing.png"
         },
         {
           "name": "shot-convert-0.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-convert-0.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-convert-0.png"
         },
         {
           "name": "shot-convert-1.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-convert-1.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-convert-1.png"
         },
         {
           "name": "shot-convert-2.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-convert-2.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-convert-2.png"
         },
         {
           "name": "shot-convert-3.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-convert-3.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-convert-3.png"
         },
         {
           "name": "shot-convert-9.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-convert-9.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-convert-9.png"
         },
         {
           "name": "shot-convert-dragged.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-convert-dragged.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-convert-dragged.png"
         },
         {
           "name": "shot-convert-units.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-convert-units.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-convert-units.png"
         },
         {
           "name": "shot-currency-list.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-currency-list.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-currency-list.png"
         },
         {
           "name": "shot-currency-picked.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-currency-picked.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-currency-picked.png"
         },
         {
           "name": "shot-currency-search-turned.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-currency-search-turned.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-currency-search-turned.png"
         },
         {
           "name": "shot-currency-search.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-currency-search.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-currency-search.png"
         },
         {
           "name": "shot-currency-small.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-currency-small.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-currency-small.png"
         },
         {
           "name": "shot-currency-touch.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-currency-touch.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-currency-touch.png"
         },
         {
           "name": "shot-currency-year.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-currency-year.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-currency-year.png"
         },
         {
           "name": "shot-currency-yen.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-currency-yen.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-currency-yen.png"
         },
         {
           "name": "shot-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-currency.png"
         },
         {
           "name": "shot-s22-turned.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-s22-turned.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-s22-turned.png"
         },
         {
           "name": "shot-s22.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-s22.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-s22.png"
         },
         {
           "name": "shot-settings-feel.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-settings-feel.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-settings-feel.png"
         },
         {
           "name": "shot-settings.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-settings.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-settings.png"
         },
         {
           "name": "shot-shape-cover-landscape-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-cover-landscape-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-cover-landscape-calc.png"
         },
         {
           "name": "shot-shape-cover-landscape-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-cover-landscape-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-cover-landscape-convert.png"
         },
         {
           "name": "shot-shape-cover-landscape-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-cover-landscape-currency.png"
-        },
-        {
-          "name": "shot-shape-cover-landscape-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-cover-landscape-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-cover-landscape-currency.png"
         },
         {
           "name": "shot-shape-cover-portrait-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-cover-portrait-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-cover-portrait-calc.png"
         },
         {
           "name": "shot-shape-cover-portrait-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-cover-portrait-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-cover-portrait-convert.png"
         },
         {
           "name": "shot-shape-cover-portrait-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-cover-portrait-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-cover-portrait-currency.png"
         },
         {
           "name": "shot-shape-cover-portrait-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-cover-portrait-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-cover-portrait-tip.png"
         },
         {
           "name": "shot-shape-flip-landscape-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-flip-landscape-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-flip-landscape-calc.png"
         },
         {
           "name": "shot-shape-flip-landscape-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-flip-landscape-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-flip-landscape-convert.png"
         },
         {
           "name": "shot-shape-flip-landscape-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-flip-landscape-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-flip-landscape-currency.png"
         },
         {
           "name": "shot-shape-flip-landscape-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-flip-landscape-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-flip-landscape-tip.png"
         },
         {
           "name": "shot-shape-flip-portrait-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-flip-portrait-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-flip-portrait-calc.png"
         },
         {
           "name": "shot-shape-flip-portrait-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-flip-portrait-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-flip-portrait-convert.png"
         },
         {
           "name": "shot-shape-flip-portrait-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-flip-portrait-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-flip-portrait-currency.png"
         },
         {
           "name": "shot-shape-flip-portrait-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-flip-portrait-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-flip-portrait-tip.png"
         },
         {
           "name": "shot-shape-main-landscape-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-main-landscape-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-main-landscape-calc.png"
         },
         {
           "name": "shot-shape-main-landscape-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-main-landscape-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-main-landscape-convert.png"
         },
         {
           "name": "shot-shape-main-landscape-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-main-landscape-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-main-landscape-currency.png"
         },
         {
           "name": "shot-shape-main-landscape-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-main-landscape-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-main-landscape-tip.png"
         },
         {
           "name": "shot-shape-main-portrait-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-main-portrait-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-main-portrait-calc.png"
         },
         {
           "name": "shot-shape-main-portrait-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-main-portrait-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-main-portrait-convert.png"
         },
         {
           "name": "shot-shape-main-portrait-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-main-portrait-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-main-portrait-currency.png"
         },
         {
           "name": "shot-shape-main-portrait-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-main-portrait-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-main-portrait-tip.png"
         },
         {
           "name": "shot-shape-s22-landscape-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22-landscape-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22-landscape-calc.png"
         },
         {
           "name": "shot-shape-s22-landscape-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22-landscape-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22-landscape-convert.png"
         },
         {
           "name": "shot-shape-s22-landscape-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22-landscape-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22-landscape-currency.png"
         },
         {
           "name": "shot-shape-s22-landscape-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22-landscape-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22-landscape-tip.png"
         },
         {
           "name": "shot-shape-s22-portrait-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22-portrait-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22-portrait-calc.png"
         },
         {
           "name": "shot-shape-s22-portrait-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22-portrait-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22-portrait-convert.png"
         },
         {
           "name": "shot-shape-s22-portrait-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22-portrait-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22-portrait-currency.png"
         },
         {
           "name": "shot-shape-s22-portrait-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22-portrait-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22-portrait-tip.png"
         },
         {
           "name": "shot-shape-s22text-landscape-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22text-landscape-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22text-landscape-calc.png"
         },
         {
           "name": "shot-shape-s22text-landscape-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22text-landscape-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22text-landscape-convert.png"
         },
         {
           "name": "shot-shape-s22text-landscape-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22text-landscape-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22text-landscape-currency.png"
         },
         {
           "name": "shot-shape-s22text-landscape-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22text-landscape-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22text-landscape-tip.png"
         },
         {
           "name": "shot-shape-s22text-portrait-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22text-portrait-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22text-portrait-calc.png"
         },
         {
           "name": "shot-shape-s22text-portrait-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22text-portrait-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22text-portrait-convert.png"
         },
         {
           "name": "shot-shape-s22text-portrait-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22text-portrait-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22text-portrait-currency.png"
         },
         {
           "name": "shot-shape-s22text-portrait-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-s22text-portrait-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-s22text-portrait-tip.png"
         },
         {
           "name": "shot-shape-small-landscape-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-small-landscape-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-small-landscape-calc.png"
         },
         {
           "name": "shot-shape-small-landscape-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-small-landscape-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-small-landscape-convert.png"
         },
         {
           "name": "shot-shape-small-landscape-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-small-landscape-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-small-landscape-currency.png"
         },
         {
           "name": "shot-shape-small-landscape-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-small-landscape-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-small-landscape-tip.png"
         },
         {
           "name": "shot-shape-small-portrait-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-small-portrait-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-small-portrait-calc.png"
         },
         {
           "name": "shot-shape-small-portrait-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-small-portrait-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-small-portrait-convert.png"
         },
         {
           "name": "shot-shape-small-portrait-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-small-portrait-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-small-portrait-currency.png"
         },
         {
           "name": "shot-shape-small-portrait-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-small-portrait-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-small-portrait-tip.png"
         },
         {
           "name": "shot-shape-tablet-landscape-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tablet-landscape-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tablet-landscape-calc.png"
         },
         {
           "name": "shot-shape-tablet-landscape-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tablet-landscape-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tablet-landscape-convert.png"
         },
         {
           "name": "shot-shape-tablet-landscape-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tablet-landscape-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tablet-landscape-currency.png"
         },
         {
           "name": "shot-shape-tablet-landscape-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tablet-landscape-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tablet-landscape-tip.png"
         },
         {
           "name": "shot-shape-tablet-portrait-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tablet-portrait-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tablet-portrait-calc.png"
         },
         {
           "name": "shot-shape-tablet-portrait-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tablet-portrait-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tablet-portrait-convert.png"
         },
         {
           "name": "shot-shape-tablet-portrait-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tablet-portrait-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tablet-portrait-currency.png"
         },
         {
           "name": "shot-shape-tablet-portrait-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tablet-portrait-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tablet-portrait-tip.png"
         },
         {
           "name": "shot-shape-tall-landscape-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tall-landscape-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tall-landscape-calc.png"
         },
         {
           "name": "shot-shape-tall-landscape-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tall-landscape-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tall-landscape-convert.png"
         },
         {
           "name": "shot-shape-tall-landscape-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tall-landscape-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tall-landscape-currency.png"
         },
         {
           "name": "shot-shape-tall-landscape-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tall-landscape-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tall-landscape-tip.png"
         },
         {
           "name": "shot-shape-tall-portrait-calc.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tall-portrait-calc.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tall-portrait-calc.png"
         },
         {
           "name": "shot-shape-tall-portrait-convert.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tall-portrait-convert.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tall-portrait-convert.png"
         },
         {
           "name": "shot-shape-tall-portrait-currency.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tall-portrait-currency.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tall-portrait-currency.png"
         },
         {
           "name": "shot-shape-tall-portrait-tip.png",
-          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-64/shot-shape-tall-portrait-tip.png"
+          "url": "https://github.com/cerniera-studio/Abaco/releases/download/build-66/shot-shape-tall-portrait-tip.png"
         }
       ]
     },
@@ -375,11 +371,11 @@
     "line": "The week’s weather, drawn as a sky.",
     "page": "https://cerniera-studio.github.io/apps/cielo.html",
     "build": {
-      "tag": "build-150",
-      "number": 150,
-      "published": "2026-12-26T12:39:07Z",
-      "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-150",
-      "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-150/Cielo.apk",
+      "tag": "build-152",
+      "number": 152,
+      "published": "2026-12-30T16:47:09Z",
+      "page": "https://github.com/cerniera-studio/Cielo/releases/tag/build-152",
+      "apk": "https://github.com/cerniera-studio/Cielo/releases/download/build-152/Cielo.apk",
       "shots": []
     },
     "play": null
@@ -429,11 +425,11 @@
     "line": "Music, agenda, weather and the month for the cover screen, in glass that reads the wallpaper behind it.",
     "page": "https://cerniera-studio.github.io/apps/fold-widgets.html",
     "build": {
-      "tag": "build-257",
-      "number": 257,
-      "published": "2026-12-25T22:04:44Z",
-      "page": "https://github.com/cerniera-studio/fold-widgets/releases/tag/build-257",
-      "apk": "https://github.com/cerniera-studio/fold-widgets/releases/download/build-257/FoldWidgets.apk",
+      "tag": "build-259",
+      "number": 259,
+      "published": "2026-12-30T15:52:25Z",
+      "page": "https://github.com/cerniera-studio/fold-widgets/releases/tag/build-259",
+      "apk": "https://github.com/cerniera-studio/fold-widgets/releases/download/build-259/FoldWidgets.apk",
       "shots": []
     },
     "play": null
@@ -2228,719 +2224,959 @@
     "line": "A fuel gauge for the two screens, with a reserve lamp that says when to stay folded.",
     "page": "https://cerniera-studio.github.io/apps/riserva.html",
     "build": {
-      "tag": "build-91",
-      "number": 91,
-      "published": "2026-12-26T09:02:14Z",
-      "page": "https://github.com/cerniera-studio/Riserva/releases/tag/build-91",
-      "apk": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/Riserva.apk",
+      "tag": "build-94",
+      "number": 94,
+      "published": "2026-12-30T15:53:19Z",
+      "page": "https://github.com/cerniera-studio/Riserva/releases/tag/build-94",
+      "apk": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/Riserva.apk",
       "shots": [
         {
           "name": "shot-apps-learning-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-learning-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-learning-cover-landscape.png"
         },
         {
           "name": "shot-apps-learning-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-learning-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-learning-cover-portrait.png"
         },
         {
           "name": "shot-apps-learning-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-learning-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-learning-main-landscape.png"
         },
         {
           "name": "shot-apps-learning-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-learning-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-learning-main-portrait.png"
         },
         {
           "name": "shot-apps-list-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-list-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-list-cover-landscape.png"
         },
         {
           "name": "shot-apps-list-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-list-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-list-cover-portrait.png"
         },
         {
           "name": "shot-apps-list-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-list-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-list-main-landscape.png"
         },
         {
           "name": "shot-apps-list-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-list-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-list-main-portrait.png"
         },
         {
           "name": "shot-apps-real-each.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-real-each.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-real-each.png"
         },
         {
           "name": "shot-apps-real.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-real.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-real.png"
         },
         {
           "name": "shot-apps-tap-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-tap-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-tap-cover-landscape.png"
         },
         {
           "name": "shot-apps-tap-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-tap-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-tap-cover-portrait.png"
         },
         {
           "name": "shot-apps-tap-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-tap-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-tap-main-landscape.png"
         },
         {
           "name": "shot-apps-tap-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-tap-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-tap-main-portrait.png"
         },
         {
           "name": "shot-apps-update-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-update-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-update-cover-landscape.png"
         },
         {
           "name": "shot-apps-update-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-update-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-update-cover-portrait.png"
         },
         {
           "name": "shot-apps-update-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-update-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-update-main-landscape.png"
         },
         {
           "name": "shot-apps-update-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-apps-update-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-apps-update-main-portrait.png"
         },
         {
           "name": "shot-done-matrix-110x110.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-110x110.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-110x110.png"
         },
         {
           "name": "shot-done-matrix-110x50.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-110x50.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-110x50.png"
         },
         {
           "name": "shot-done-matrix-128x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-128x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-128x267.png"
         },
         {
           "name": "shot-done-matrix-130x420.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-130x420.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-130x420.png"
         },
         {
           "name": "shot-done-matrix-177x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-177x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-177x226.png"
         },
         {
           "name": "shot-done-matrix-192x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-192x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-192x164.png"
         },
         {
           "name": "shot-done-matrix-248x184.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-248x184.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-248x184.png"
         },
         {
           "name": "shot-done-matrix-255x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-255x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-255x164.png"
         },
         {
           "name": "shot-done-matrix-255x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-255x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-255x267.png"
         },
         {
           "name": "shot-done-matrix-260x260.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-260x260.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-260x260.png"
         },
         {
           "name": "shot-done-matrix-300x120.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-300x120.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-300x120.png"
         },
         {
           "name": "shot-done-matrix-340x170.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-340x170.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-340x170.png"
         },
         {
           "name": "shot-done-matrix-385x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-385x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-385x226.png"
         },
         {
           "name": "shot-done-matrix-430x536.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-430x536.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-430x536.png"
         },
         {
           "name": "shot-done-matrix-560x200.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-560x200.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-560x200.png"
         },
         {
           "name": "shot-done-matrix-72x200.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-72x200.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-72x200.png"
         },
         {
           "name": "shot-done-matrix-72x360.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-72x360.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-72x360.png"
         },
         {
           "name": "shot-done-matrix-795x176.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-795x176.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-795x176.png"
         },
         {
           "name": "shot-done-matrix-96x380.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-done-matrix-96x380.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-done-matrix-96x380.png"
         },
         {
           "name": "shot-fill-cover-night.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-cover-night.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-cover-night.png"
         },
         {
           "name": "shot-fill-done-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-done-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-done-cover-landscape.png"
         },
         {
           "name": "shot-fill-done-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-done-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-done-cover-portrait.png"
         },
         {
           "name": "shot-fill-done-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-done-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-done-main-landscape.png"
         },
         {
           "name": "shot-fill-done-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-done-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-done-main-portrait.png"
         },
         {
           "name": "shot-fill-filling-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-filling-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-filling-cover-landscape.png"
         },
         {
           "name": "shot-fill-filling-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-filling-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-filling-cover-portrait.png"
         },
         {
           "name": "shot-fill-filling-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-filling-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-filling-main-landscape.png"
         },
         {
           "name": "shot-fill-filling-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-filling-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-filling-main-portrait.png"
         },
         {
           "name": "shot-fill-main-night.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-main-night.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-main-night.png"
         },
         {
           "name": "shot-fill-short-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-short-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-short-cover-landscape.png"
         },
         {
           "name": "shot-fill-short-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-short-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-short-cover-portrait.png"
         },
         {
           "name": "shot-fill-short-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-short-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-short-main-landscape.png"
         },
         {
           "name": "shot-fill-short-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-fill-short-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-fill-short-main-portrait.png"
         },
         {
           "name": "shot-filling-matrix-110x110.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-110x110.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-110x110.png"
         },
         {
           "name": "shot-filling-matrix-110x50.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-110x50.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-110x50.png"
         },
         {
           "name": "shot-filling-matrix-128x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-128x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-128x267.png"
         },
         {
           "name": "shot-filling-matrix-130x420.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-130x420.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-130x420.png"
         },
         {
           "name": "shot-filling-matrix-177x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-177x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-177x226.png"
         },
         {
           "name": "shot-filling-matrix-192x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-192x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-192x164.png"
         },
         {
           "name": "shot-filling-matrix-248x184.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-248x184.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-248x184.png"
         },
         {
           "name": "shot-filling-matrix-255x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-255x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-255x164.png"
         },
         {
           "name": "shot-filling-matrix-255x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-255x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-255x267.png"
         },
         {
           "name": "shot-filling-matrix-260x260.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-260x260.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-260x260.png"
         },
         {
           "name": "shot-filling-matrix-300x120.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-300x120.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-300x120.png"
         },
         {
           "name": "shot-filling-matrix-340x170.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-340x170.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-340x170.png"
         },
         {
           "name": "shot-filling-matrix-385x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-385x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-385x226.png"
         },
         {
           "name": "shot-filling-matrix-430x536.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-430x536.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-430x536.png"
         },
         {
           "name": "shot-filling-matrix-560x200.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-560x200.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-560x200.png"
         },
         {
           "name": "shot-filling-matrix-72x200.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-72x200.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-72x200.png"
         },
         {
           "name": "shot-filling-matrix-72x360.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-72x360.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-72x360.png"
         },
         {
           "name": "shot-filling-matrix-795x176.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-795x176.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-795x176.png"
         },
         {
           "name": "shot-filling-matrix-96x380.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-filling-matrix-96x380.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-filling-matrix-96x380.png"
         },
         {
           "name": "shot-home-lower.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-home-lower.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-home-lower.png"
         },
         {
           "name": "shot-home-rates.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-home-rates.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-home-rates.png"
         },
         {
           "name": "shot-home-today.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-home-today.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-home-today.png"
         },
         {
           "name": "shot-home.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-home.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-home.png"
         },
         {
           "name": "shot-learning-795x176.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-learning-795x176.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-learning-795x176.png"
         },
         {
           "name": "shot-line-cover-night.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-cover-night.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-cover-night.png"
         },
         {
           "name": "shot-line-heavy-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-cover-landscape.png"
         },
         {
           "name": "shot-line-heavy-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-cover-portrait.png"
         },
         {
           "name": "shot-line-heavy-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-main-landscape.png"
         },
         {
           "name": "shot-line-heavy-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-main-portrait.png"
         },
         {
           "name": "shot-line-heavy-matrix-128x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-matrix-128x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-matrix-128x267.png"
         },
         {
           "name": "shot-line-heavy-matrix-192x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-matrix-192x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-matrix-192x164.png"
         },
         {
           "name": "shot-line-heavy-matrix-255x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-matrix-255x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-matrix-255x164.png"
         },
         {
           "name": "shot-line-heavy-matrix-255x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-matrix-255x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-matrix-255x267.png"
         },
         {
           "name": "shot-line-heavy-matrix-300x120.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-matrix-300x120.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-matrix-300x120.png"
         },
         {
           "name": "shot-line-heavy-matrix-385x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-matrix-385x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-matrix-385x226.png"
         },
         {
           "name": "shot-line-heavy-matrix-72x200.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-matrix-72x200.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-matrix-72x200.png"
         },
         {
           "name": "shot-line-heavy-matrix-72x360.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-matrix-72x360.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-matrix-72x360.png"
         },
         {
           "name": "shot-line-heavy-matrix-795x176.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-matrix-795x176.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-matrix-795x176.png"
         },
         {
           "name": "shot-line-heavy-matrix-96x380.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-heavy-matrix-96x380.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-heavy-matrix-96x380.png"
         },
         {
           "name": "shot-line-learning-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-learning-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-learning-cover-landscape.png"
         },
         {
           "name": "shot-line-learning-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-learning-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-learning-cover-portrait.png"
         },
         {
           "name": "shot-line-learning-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-learning-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-learning-main-landscape.png"
         },
         {
           "name": "shot-line-learning-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-learning-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-learning-main-portrait.png"
         },
         {
           "name": "shot-line-low-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-cover-landscape.png"
         },
         {
           "name": "shot-line-low-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-cover-portrait.png"
         },
         {
           "name": "shot-line-low-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-main-landscape.png"
         },
         {
           "name": "shot-line-low-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-main-portrait.png"
         },
         {
           "name": "shot-line-low-matrix-128x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-matrix-128x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-matrix-128x267.png"
         },
         {
           "name": "shot-line-low-matrix-192x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-matrix-192x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-matrix-192x164.png"
         },
         {
           "name": "shot-line-low-matrix-255x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-matrix-255x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-matrix-255x164.png"
         },
         {
           "name": "shot-line-low-matrix-255x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-matrix-255x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-matrix-255x267.png"
         },
         {
           "name": "shot-line-low-matrix-300x120.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-matrix-300x120.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-matrix-300x120.png"
         },
         {
           "name": "shot-line-low-matrix-385x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-matrix-385x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-matrix-385x226.png"
         },
         {
           "name": "shot-line-low-matrix-72x200.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-matrix-72x200.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-matrix-72x200.png"
         },
         {
           "name": "shot-line-low-matrix-72x360.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-matrix-72x360.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-matrix-72x360.png"
         },
         {
           "name": "shot-line-low-matrix-795x176.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-matrix-795x176.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-matrix-795x176.png"
         },
         {
           "name": "shot-line-low-matrix-96x380.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-low-matrix-96x380.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-low-matrix-96x380.png"
         },
         {
           "name": "shot-line-main-night.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-main-night.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-main-night.png"
         },
         {
           "name": "shot-line-ok-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-cover-landscape.png"
         },
         {
           "name": "shot-line-ok-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-cover-portrait.png"
         },
         {
           "name": "shot-line-ok-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-main-landscape.png"
         },
         {
           "name": "shot-line-ok-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-main-portrait.png"
         },
         {
           "name": "shot-line-ok-matrix-128x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-matrix-128x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-matrix-128x267.png"
         },
         {
           "name": "shot-line-ok-matrix-192x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-matrix-192x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-matrix-192x164.png"
         },
         {
           "name": "shot-line-ok-matrix-255x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-matrix-255x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-matrix-255x164.png"
         },
         {
           "name": "shot-line-ok-matrix-255x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-matrix-255x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-matrix-255x267.png"
         },
         {
           "name": "shot-line-ok-matrix-300x120.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-matrix-300x120.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-matrix-300x120.png"
         },
         {
           "name": "shot-line-ok-matrix-385x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-matrix-385x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-matrix-385x226.png"
         },
         {
           "name": "shot-line-ok-matrix-72x200.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-matrix-72x200.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-matrix-72x200.png"
         },
         {
           "name": "shot-line-ok-matrix-72x360.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-matrix-72x360.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-matrix-72x360.png"
         },
         {
           "name": "shot-line-ok-matrix-795x176.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-matrix-795x176.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-matrix-795x176.png"
         },
         {
           "name": "shot-line-ok-matrix-96x380.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-line-ok-matrix-96x380.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-line-ok-matrix-96x380.png"
         },
         {
           "name": "shot-matrix-110x110.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-110x110.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-110x110.png"
         },
         {
           "name": "shot-matrix-110x50.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-110x50.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-110x50.png"
         },
         {
           "name": "shot-matrix-128x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-128x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-128x267.png"
         },
         {
           "name": "shot-matrix-130x420.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-130x420.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-130x420.png"
         },
         {
           "name": "shot-matrix-177x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-177x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-177x226.png"
         },
         {
           "name": "shot-matrix-192x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-192x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-192x164.png"
         },
         {
           "name": "shot-matrix-248x184.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-248x184.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-248x184.png"
         },
         {
           "name": "shot-matrix-255x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-255x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-255x164.png"
         },
         {
           "name": "shot-matrix-255x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-255x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-255x267.png"
         },
         {
           "name": "shot-matrix-260x260.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-260x260.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-260x260.png"
         },
         {
           "name": "shot-matrix-300x120.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-300x120.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-300x120.png"
         },
         {
           "name": "shot-matrix-340x170.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-340x170.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-340x170.png"
         },
         {
           "name": "shot-matrix-385x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-385x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-385x226.png"
         },
         {
           "name": "shot-matrix-430x536.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-430x536.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-430x536.png"
         },
         {
           "name": "shot-matrix-560x200.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-560x200.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-560x200.png"
         },
         {
           "name": "shot-matrix-72x200.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-72x200.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-72x200.png"
         },
         {
           "name": "shot-matrix-72x360.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-72x360.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-72x360.png"
         },
         {
           "name": "shot-matrix-795x176.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-795x176.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-795x176.png"
         },
         {
           "name": "shot-matrix-96x380.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-matrix-96x380.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-matrix-96x380.png"
         },
         {
           "name": "shot-plug-in-lower.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-plug-in-lower.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-plug-in-lower.png"
         },
         {
           "name": "shot-plug-in.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-plug-in.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-plug-in.png"
         },
         {
           "name": "shot-plug-out.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-plug-out.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-plug-out.png"
         },
         {
           "name": "shot-preview_riserva.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-preview_riserva.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-preview_riserva.png"
         },
         {
           "name": "shot-reserve-top.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-reserve-top.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-reserve-top.png"
         },
         {
           "name": "shot-reserve.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-reserve.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-reserve.png"
         },
         {
           "name": "shot-shape-cover-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-shape-cover-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-shape-cover-landscape.png"
         },
         {
           "name": "shot-shape-cover-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-shape-cover-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-shape-cover-portrait.png"
         },
         {
           "name": "shot-shape-main-landscape.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-shape-main-landscape.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-shape-main-landscape.png"
         },
         {
           "name": "shot-shape-main-portrait.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-shape-main-portrait.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-shape-main-portrait.png"
         },
         {
           "name": "shot-short-matrix-110x110.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-110x110.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-110x110.png"
         },
         {
           "name": "shot-short-matrix-110x50.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-110x50.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-110x50.png"
         },
         {
           "name": "shot-short-matrix-128x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-128x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-128x267.png"
         },
         {
           "name": "shot-short-matrix-130x420.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-130x420.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-130x420.png"
         },
         {
           "name": "shot-short-matrix-177x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-177x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-177x226.png"
         },
         {
           "name": "shot-short-matrix-192x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-192x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-192x164.png"
         },
         {
           "name": "shot-short-matrix-248x184.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-248x184.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-248x184.png"
         },
         {
           "name": "shot-short-matrix-255x164.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-255x164.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-255x164.png"
         },
         {
           "name": "shot-short-matrix-255x267.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-255x267.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-255x267.png"
         },
         {
           "name": "shot-short-matrix-260x260.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-260x260.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-260x260.png"
         },
         {
           "name": "shot-short-matrix-300x120.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-300x120.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-300x120.png"
         },
         {
           "name": "shot-short-matrix-340x170.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-340x170.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-340x170.png"
         },
         {
           "name": "shot-short-matrix-385x226.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-385x226.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-385x226.png"
         },
         {
           "name": "shot-short-matrix-430x536.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-430x536.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-430x536.png"
         },
         {
           "name": "shot-short-matrix-560x200.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-560x200.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-560x200.png"
         },
         {
           "name": "shot-short-matrix-72x200.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-72x200.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-72x200.png"
         },
         {
           "name": "shot-short-matrix-72x360.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-72x360.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-72x360.png"
         },
         {
           "name": "shot-short-matrix-795x176.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-795x176.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-795x176.png"
         },
         {
           "name": "shot-short-matrix-96x380.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-short-matrix-96x380.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-short-matrix-96x380.png"
+        },
+        {
+          "name": "shot-trip-charging-cover-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-charging-cover-landscape.png"
+        },
+        {
+          "name": "shot-trip-charging-cover-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-charging-cover-portrait.png"
+        },
+        {
+          "name": "shot-trip-charging-main-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-charging-main-landscape.png"
+        },
+        {
+          "name": "shot-trip-charging-main-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-charging-main-portrait.png"
+        },
+        {
+          "name": "shot-trip-empty-cover-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-cover-landscape.png"
+        },
+        {
+          "name": "shot-trip-empty-cover-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-cover-portrait.png"
+        },
+        {
+          "name": "shot-trip-empty-main-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-main-landscape.png"
+        },
+        {
+          "name": "shot-trip-empty-main-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-main-portrait.png"
+        },
+        {
+          "name": "shot-trip-empty-matrix-128x267.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-matrix-128x267.png"
+        },
+        {
+          "name": "shot-trip-empty-matrix-192x164.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-matrix-192x164.png"
+        },
+        {
+          "name": "shot-trip-empty-matrix-255x164.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-matrix-255x164.png"
+        },
+        {
+          "name": "shot-trip-empty-matrix-255x267.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-matrix-255x267.png"
+        },
+        {
+          "name": "shot-trip-empty-matrix-300x120.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-matrix-300x120.png"
+        },
+        {
+          "name": "shot-trip-empty-matrix-385x226.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-matrix-385x226.png"
+        },
+        {
+          "name": "shot-trip-empty-matrix-72x200.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-matrix-72x200.png"
+        },
+        {
+          "name": "shot-trip-empty-matrix-72x360.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-matrix-72x360.png"
+        },
+        {
+          "name": "shot-trip-empty-matrix-795x176.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-matrix-795x176.png"
+        },
+        {
+          "name": "shot-trip-empty-matrix-96x380.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-empty-matrix-96x380.png"
+        },
+        {
+          "name": "shot-trip-enough-cover-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-cover-landscape.png"
+        },
+        {
+          "name": "shot-trip-enough-cover-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-cover-portrait.png"
+        },
+        {
+          "name": "shot-trip-enough-main-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-main-landscape.png"
+        },
+        {
+          "name": "shot-trip-enough-main-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-main-portrait.png"
+        },
+        {
+          "name": "shot-trip-enough-matrix-128x267.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-matrix-128x267.png"
+        },
+        {
+          "name": "shot-trip-enough-matrix-192x164.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-matrix-192x164.png"
+        },
+        {
+          "name": "shot-trip-enough-matrix-255x164.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-matrix-255x164.png"
+        },
+        {
+          "name": "shot-trip-enough-matrix-255x267.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-matrix-255x267.png"
+        },
+        {
+          "name": "shot-trip-enough-matrix-300x120.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-matrix-300x120.png"
+        },
+        {
+          "name": "shot-trip-enough-matrix-385x226.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-matrix-385x226.png"
+        },
+        {
+          "name": "shot-trip-enough-matrix-72x200.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-matrix-72x200.png"
+        },
+        {
+          "name": "shot-trip-enough-matrix-72x360.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-matrix-72x360.png"
+        },
+        {
+          "name": "shot-trip-enough-matrix-795x176.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-matrix-795x176.png"
+        },
+        {
+          "name": "shot-trip-enough-matrix-96x380.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-enough-matrix-96x380.png"
+        },
+        {
+          "name": "shot-trip-learning-cover-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-learning-cover-landscape.png"
+        },
+        {
+          "name": "shot-trip-learning-cover-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-learning-cover-portrait.png"
+        },
+        {
+          "name": "shot-trip-learning-main-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-learning-main-landscape.png"
+        },
+        {
+          "name": "shot-trip-learning-main-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-learning-main-portrait.png"
+        },
+        {
+          "name": "shot-trip-page-1000.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-page-1000.png"
+        },
+        {
+          "name": "shot-trip-page-1500.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-page-1500.png"
+        },
+        {
+          "name": "shot-trip-page-760.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-page-760.png"
+        },
+        {
+          "name": "shot-trip-past-cover-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-past-cover-landscape.png"
+        },
+        {
+          "name": "shot-trip-past-cover-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-past-cover-portrait.png"
+        },
+        {
+          "name": "shot-trip-past-main-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-past-main-landscape.png"
+        },
+        {
+          "name": "shot-trip-past-main-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-past-main-portrait.png"
+        },
+        {
+          "name": "shot-trip-real-notice.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-real-notice.png"
+        },
+        {
+          "name": "shot-trip-real-settings.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-real-settings.png"
+        },
+        {
+          "name": "shot-trip-real.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-real.png"
+        },
+        {
+          "name": "shot-trip-short-cover-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-cover-landscape.png"
+        },
+        {
+          "name": "shot-trip-short-cover-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-cover-portrait.png"
+        },
+        {
+          "name": "shot-trip-short-main-landscape.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-main-landscape.png"
+        },
+        {
+          "name": "shot-trip-short-main-portrait.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-main-portrait.png"
+        },
+        {
+          "name": "shot-trip-short-matrix-128x267.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-matrix-128x267.png"
+        },
+        {
+          "name": "shot-trip-short-matrix-192x164.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-matrix-192x164.png"
+        },
+        {
+          "name": "shot-trip-short-matrix-255x164.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-matrix-255x164.png"
+        },
+        {
+          "name": "shot-trip-short-matrix-255x267.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-matrix-255x267.png"
+        },
+        {
+          "name": "shot-trip-short-matrix-300x120.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-matrix-300x120.png"
+        },
+        {
+          "name": "shot-trip-short-matrix-385x226.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-matrix-385x226.png"
+        },
+        {
+          "name": "shot-trip-short-matrix-72x200.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-matrix-72x200.png"
+        },
+        {
+          "name": "shot-trip-short-matrix-72x360.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-matrix-72x360.png"
+        },
+        {
+          "name": "shot-trip-short-matrix-795x176.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-matrix-795x176.png"
+        },
+        {
+          "name": "shot-trip-short-matrix-96x380.png",
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-trip-short-matrix-96x380.png"
         },
         {
           "name": "shot-with-taskbar.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-with-taskbar.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-with-taskbar.png"
         },
         {
           "name": "shot-words-1100.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-words-1100.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-words-1100.png"
         },
         {
           "name": "shot-words-1700.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-words-1700.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-words-1700.png"
         },
         {
           "name": "shot-words-500.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-words-500.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-words-500.png"
         },
         {
           "name": "shot-words-charging.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-words-charging.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-words-charging.png"
         },
         {
           "name": "shot-words-how.png",
-          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-91/shot-words-how.png"
+          "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-94/shot-words-how.png"
         }
       ]
     },
@@ -2955,435 +3191,435 @@
     "line": "An alarm that wakes you with a dawn, and stops when you fold the phone.",
     "page": "https://cerniera-studio.github.io/apps/sveglia.html",
     "build": {
-      "tag": "build-115",
-      "number": 115,
-      "published": "2026-12-25T22:14:58Z",
-      "page": "https://github.com/cerniera-studio/sveglia/releases/tag/build-115",
-      "apk": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/Sveglia.apk",
+      "tag": "build-117",
+      "number": 117,
+      "published": "2026-12-30T16:42:12Z",
+      "page": "https://github.com/cerniera-studio/sveglia/releases/tag/build-117",
+      "apk": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/Sveglia.apk",
       "shots": [
         {
           "name": "shot-after-snooze.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-after-snooze.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-after-snooze.png"
         },
         {
           "name": "shot-bedside-QUIET.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-bedside-QUIET.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-bedside-QUIET.png"
         },
         {
           "name": "shot-bedside-SKY.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-bedside-SKY.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-bedside-SKY.png"
         },
         {
           "name": "shot-bedside-TIDE.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-bedside-TIDE.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-bedside-TIDE.png"
         },
         {
           "name": "shot-bedside-touched.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-bedside-touched.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-bedside-touched.png"
         },
         {
           "name": "shot-bedside.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-bedside.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-bedside.png"
         },
         {
           "name": "shot-chrono-before-end.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-chrono-before-end.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-chrono-before-end.png"
         },
         {
           "name": "shot-chrono-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-chrono-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-chrono-ringing.png"
         },
         {
           "name": "shot-chrono-stopped.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-chrono-stopped.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-chrono-stopped.png"
         },
         {
           "name": "shot-dawn-early.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-dawn-early.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-dawn-early.png"
         },
         {
           "name": "shot-dawn-late.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-dawn-late.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-dawn-late.png"
         },
         {
           "name": "shot-dawn-unfolded.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-dawn-unfolded.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-dawn-unfolded.png"
         },
         {
           "name": "shot-deroga-back.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-deroga-back.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-deroga-back.png"
         },
         {
           "name": "shot-deroga-earlier-set.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-deroga-earlier-set.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-deroga-earlier-set.png"
         },
         {
           "name": "shot-deroga-earlier.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-deroga-earlier.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-deroga-earlier.png"
         },
         {
           "name": "shot-deroga-later-set.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-deroga-later-set.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-deroga-later-set.png"
         },
         {
           "name": "shot-deroga-later-turned.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-deroga-later-turned.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-deroga-later-turned.png"
         },
         {
           "name": "shot-deroga-later.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-deroga-later.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-deroga-later.png"
         },
         {
           "name": "shot-deroga-off-sheet.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-deroga-off-sheet.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-deroga-off-sheet.png"
         },
         {
           "name": "shot-deroga-off.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-deroga-off.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-deroga-off.png"
         },
         {
           "name": "shot-deroga-sheet.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-deroga-sheet.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-deroga-sheet.png"
         },
         {
           "name": "shot-diurno-demo.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-diurno-demo.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-diurno-demo.png"
         },
         {
           "name": "shot-diurno-empty.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-diurno-empty.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-diurno-empty.png"
         },
         {
           "name": "shot-edit-back.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-edit-back.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-edit-back.png"
         },
         {
           "name": "shot-edit-down.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-edit-down.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-edit-down.png"
         },
         {
           "name": "shot-edit-main.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-edit-main.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-edit-main.png"
         },
         {
           "name": "shot-edit-timer-main.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-edit-timer-main.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-edit-timer-main.png"
         },
         {
           "name": "shot-edit-timer-turned.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-edit-timer-turned.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-edit-timer-turned.png"
         },
         {
           "name": "shot-edit-turned.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-edit-turned.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-edit-turned.png"
         },
         {
           "name": "shot-edit-typing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-edit-typing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-edit-typing.png"
         },
         {
           "name": "shot-edit-unfolded-1503x1568-Hour.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-edit-unfolded-1503x1568-Hour.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-edit-unfolded-1503x1568-Hour.png"
         },
         {
           "name": "shot-edit-unfolded-1503x1568-Minute.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-edit-unfolded-1503x1568-Minute.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-edit-unfolded-1503x1568-Minute.png"
         },
         {
           "name": "shot-edit-unfolded-1568x1503-Hour.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-edit-unfolded-1568x1503-Hour.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-edit-unfolded-1568x1503-Hour.png"
         },
         {
           "name": "shot-edit-unfolded-1568x1503-Minute.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-edit-unfolded-1568x1503-Minute.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-edit-unfolded-1568x1503-Minute.png"
         },
         {
           "name": "shot-home-day.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-home-day.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-home-day.png"
         },
         {
           "name": "shot-home-lower.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-home-lower.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-home-lower.png"
         },
         {
           "name": "shot-home-morning.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-home-morning.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-home-morning.png"
         },
         {
           "name": "shot-home-unfolded.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-home-unfolded.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-home-unfolded.png"
         },
         {
           "name": "shot-home-with-alarm.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-home-with-alarm.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-home-with-alarm.png"
         },
         {
           "name": "shot-home.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-home.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-home.png"
         },
         {
           "name": "shot-new-alarm-scrolled.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-new-alarm-scrolled.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-new-alarm-scrolled.png"
         },
         {
           "name": "shot-new-alarm-turned.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-new-alarm-turned.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-new-alarm-turned.png"
         },
         {
           "name": "shot-new-alarm.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-new-alarm.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-new-alarm.png"
         },
         {
           "name": "shot-ringing-unfolded.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-ringing-unfolded.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-ringing-unfolded.png"
         },
         {
           "name": "shot-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-ringing.png"
         },
         {
           "name": "shot-settings-screensaver.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-settings-screensaver.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-settings-screensaver.png"
         },
         {
           "name": "shot-shape-cover-landscape-bedside.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-bedside.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-bedside.png"
         },
         {
           "name": "shot-shape-cover-landscape-chrono-set-timer.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-chrono-set-timer.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-chrono-set-timer.png"
         },
         {
           "name": "shot-shape-cover-landscape-chrono-set.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-chrono-set.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-chrono-set.png"
         },
         {
           "name": "shot-shape-cover-landscape-chrono-stopwatch.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-chrono-stopwatch.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-chrono-stopwatch.png"
         },
         {
           "name": "shot-shape-cover-landscape-chrono-timers.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-chrono-timers.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-chrono-timers.png"
         },
         {
           "name": "shot-shape-cover-landscape-dawn.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-dawn.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-dawn.png"
         },
         {
           "name": "shot-shape-cover-landscape-deroga-dark.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-deroga-dark.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-deroga-dark.png"
         },
         {
           "name": "shot-shape-cover-landscape-deroga.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-deroga.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-deroga.png"
         },
         {
           "name": "shot-shape-cover-landscape-diurno.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-diurno.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-diurno.png"
         },
         {
           "name": "shot-shape-cover-landscape-forecast.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-forecast.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-forecast.png"
         },
         {
           "name": "shot-shape-cover-landscape-list.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-list.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-list.png"
         },
         {
           "name": "shot-shape-cover-landscape-mattina.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-mattina.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-mattina.png"
         },
         {
           "name": "shot-shape-cover-landscape-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-landscape-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-landscape-ringing.png"
         },
         {
           "name": "shot-shape-cover-portrait-bedside.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-bedside.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-bedside.png"
         },
         {
           "name": "shot-shape-cover-portrait-chrono-set-timer.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-chrono-set-timer.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-chrono-set-timer.png"
         },
         {
           "name": "shot-shape-cover-portrait-chrono-set.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-chrono-set.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-chrono-set.png"
         },
         {
           "name": "shot-shape-cover-portrait-chrono-stopwatch.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-chrono-stopwatch.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-chrono-stopwatch.png"
         },
         {
           "name": "shot-shape-cover-portrait-chrono-timers.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-chrono-timers.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-chrono-timers.png"
         },
         {
           "name": "shot-shape-cover-portrait-dawn.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-dawn.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-dawn.png"
         },
         {
           "name": "shot-shape-cover-portrait-deroga-dark.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-deroga-dark.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-deroga-dark.png"
         },
         {
           "name": "shot-shape-cover-portrait-deroga.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-deroga.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-deroga.png"
         },
         {
           "name": "shot-shape-cover-portrait-diurno.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-diurno.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-diurno.png"
         },
         {
           "name": "shot-shape-cover-portrait-forecast.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-forecast.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-forecast.png"
         },
         {
           "name": "shot-shape-cover-portrait-list.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-list.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-list.png"
         },
         {
           "name": "shot-shape-cover-portrait-mattina.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-mattina.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-mattina.png"
         },
         {
           "name": "shot-shape-cover-portrait-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-cover-portrait-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-cover-portrait-ringing.png"
         },
         {
           "name": "shot-shape-main-landscape-bedside.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-bedside.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-bedside.png"
         },
         {
           "name": "shot-shape-main-landscape-chrono-set-timer.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-chrono-set-timer.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-chrono-set-timer.png"
         },
         {
           "name": "shot-shape-main-landscape-chrono-set.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-chrono-set.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-chrono-set.png"
         },
         {
           "name": "shot-shape-main-landscape-chrono-stopwatch.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-chrono-stopwatch.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-chrono-stopwatch.png"
         },
         {
           "name": "shot-shape-main-landscape-chrono-timers.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-chrono-timers.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-chrono-timers.png"
         },
         {
           "name": "shot-shape-main-landscape-dawn.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-dawn.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-dawn.png"
         },
         {
           "name": "shot-shape-main-landscape-deroga-dark.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-deroga-dark.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-deroga-dark.png"
         },
         {
           "name": "shot-shape-main-landscape-deroga.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-deroga.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-deroga.png"
         },
         {
           "name": "shot-shape-main-landscape-diurno.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-diurno.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-diurno.png"
         },
         {
           "name": "shot-shape-main-landscape-forecast.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-forecast.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-forecast.png"
         },
         {
           "name": "shot-shape-main-landscape-list.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-list.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-list.png"
         },
         {
           "name": "shot-shape-main-landscape-mattina.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-mattina.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-mattina.png"
         },
         {
           "name": "shot-shape-main-landscape-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-landscape-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-landscape-ringing.png"
         },
         {
           "name": "shot-shape-main-portrait-bedside.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-bedside.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-bedside.png"
         },
         {
           "name": "shot-shape-main-portrait-chrono-set-timer.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-chrono-set-timer.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-chrono-set-timer.png"
         },
         {
           "name": "shot-shape-main-portrait-chrono-set.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-chrono-set.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-chrono-set.png"
         },
         {
           "name": "shot-shape-main-portrait-chrono-stopwatch.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-chrono-stopwatch.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-chrono-stopwatch.png"
         },
         {
           "name": "shot-shape-main-portrait-chrono-timers.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-chrono-timers.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-chrono-timers.png"
         },
         {
           "name": "shot-shape-main-portrait-dawn.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-dawn.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-dawn.png"
         },
         {
           "name": "shot-shape-main-portrait-deroga-dark.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-deroga-dark.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-deroga-dark.png"
         },
         {
           "name": "shot-shape-main-portrait-deroga.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-deroga.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-deroga.png"
         },
         {
           "name": "shot-shape-main-portrait-diurno.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-diurno.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-diurno.png"
         },
         {
           "name": "shot-shape-main-portrait-forecast.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-forecast.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-forecast.png"
         },
         {
           "name": "shot-shape-main-portrait-list.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-list.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-list.png"
         },
         {
           "name": "shot-shape-main-portrait-mattina.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-mattina.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-mattina.png"
         },
         {
           "name": "shot-shape-main-portrait-ringing.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-shape-main-portrait-ringing.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-shape-main-portrait-ringing.png"
         },
         {
           "name": "shot-win-dawn-popup-full.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-win-dawn-popup-full.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-win-dawn-popup-full.png"
         },
         {
           "name": "shot-win-dawn-popup-narrow.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-win-dawn-popup-narrow.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-win-dawn-popup-narrow.png"
         },
         {
           "name": "shot-win-dawn-turned.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-win-dawn-turned.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-win-dawn-turned.png"
         },
         {
           "name": "shot-win-list-popup-narrow.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-win-list-popup-narrow.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-win-list-popup-narrow.png"
         },
         {
           "name": "shot-win-list-popup-wide.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-win-list-popup-wide.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-win-list-popup-wide.png"
         },
         {
           "name": "shot-win-ringing-popup-narrow.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-win-ringing-popup-narrow.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-win-ringing-popup-narrow.png"
         },
         {
           "name": "shot-win-sheet-turned.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-win-sheet-turned.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-win-sheet-turned.png"
         },
         {
           "name": "shot-win-sheet-upright.png",
-          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-115/shot-win-sheet-upright.png"
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-117/shot-win-sheet-upright.png"
         }
       ]
     },
