@@ -246,11 +246,12 @@ module.exports = [
       ['Fanale, Otto, Circuito', 'Three ways with a pair of lamps: light rising from the hinge, figure-8 rings sweeping together, or light running in from the outer edges to the crease.'],
       ['Concentrato', 'Every style reads how fast you folded and keeps less detail the faster you go; the movement itself always stays.'],
       ['Chiavistello', 'Opened while locked, the phone plays the same transition onto the lock screen, and the lock stays as it is.'],
+      ['Ritorno', 'Closed onto a locked cover, the light comes back out of the hinge and crosses the lock screen, your clock readable beneath it.'],
     ],
     download: releases('fold-motion'),
     permissions: [
       ['Display over other apps', 'To draw the transition over whatever is on screen.'],
-      ['Accessibility service', 'Optional. The only way an app can draw over the lock screen, and used for nothing else: it asks for no events, can’t read the screen, takes no touches and never unlocks the phone.'],
+      ['Accessibility service', 'Optional. Lets the transition be drawn over the lock screen as you open and close the phone, and over apps that hide other apps’ drawing. Used for nothing else: it asks for no events, can’t read the screen, takes no touches and never unlocks the phone.'],
       ['Usage access', 'Optional. If you choose “The app” as Travaso’s light, tells it which app the screen is opening onto, so the light can take that app’s colour.'],
       ['Notifications and a foreground service', 'A silent notification shows the animation is running, so Android keeps it alive.'],
       ['Ignore battery optimisation, start at boot', 'So the transition is still there after a restart or a long sleep.'],
@@ -259,9 +260,10 @@ module.exports = [
     kept: [
       'Your style and settings, and the closing speed it has learned.',
       'How many times the phone was opened, and how many of those were onto the lock screen: two counts and the day they began.',
+      'How many times the phone was closed, how many of those were onto a locked cover and how many onto a dark one, and how often the light crossed the lock screen: four counts and the day they began.',
       'A short log of recent folds, for finding faults.',
     ],
-    policyDate: '26 December 2026',
+    policyDate: '31 December 2026',
   },
   {
     slug: 'nodo',
