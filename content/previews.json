@@ -142,8 +142,8 @@
     ]
   },
   "solco": {
-    "build": 137,
-    "at": 1798194189,
+    "build": 148,
+    "at": 1798808654,
     "shots": [
       {
         "src": "previews/solco/1.webp",
@@ -186,26 +186,9 @@
     ]
   },
   "riserva": {
-    "build": 87,
-    "at": 1798239278,
-    "shots": [
-      {
-        "src": "previews/riserva/1.webp",
-        "w": 560,
-        "h": 1306,
-        "label": "Cover screen",
-        "from": "shot-shape-cover-portrait.png",
-        "bare": false
-      },
-      {
-        "src": "previews/riserva/2.webp",
-        "w": 560,
-        "h": 584,
-        "label": "Main screen",
-        "from": "shot-shape-main-portrait.png",
-        "bare": false
-      }
-    ]
+    "build": 103,
+    "at": 1798808654,
+    "shots": []
   },
   "sveglia": {
     "build": 115,
