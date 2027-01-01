@@ -187,8 +187,25 @@
   },
   "riserva": {
     "build": 103,
-    "at": 1798808654,
-    "shots": []
+    "at": 1798824256,
+    "shots": [
+      {
+        "src": "previews/riserva/1.webp",
+        "w": 560,
+        "h": 1306,
+        "label": "Cover screen",
+        "from": "shot-shape-cover-portrait.png",
+        "bare": false
+      },
+      {
+        "src": "previews/riserva/2.webp",
+        "w": 560,
+        "h": 584,
+        "label": "Main screen",
+        "from": "shot-shape-main-portrait.png",
+        "bare": false
+      }
+    ]
   },
   "sveglia": {
     "build": 115,
