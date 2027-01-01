@@ -69,7 +69,7 @@
     ]
   },
   "fold-taskbar": {
-    "build": 290,
+    "build": 304,
     "shots": [
       {
         "name": "screens-api33-swiftshader:showcase-capsule-allapps.png",
@@ -109,23 +109,23 @@
     ]
   },
   "nastro": {
-    "build": 151,
+    "build": 158,
     "shots": [
       {
         "name": "showcase-cover-still.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-151/showcase-cover-still.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-158/showcase-cover-still.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "showcase-cover-landscape.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-151/showcase-cover-landscape.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-158/showcase-cover-landscape.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "showcase-main-open.png",
-        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-151/showcase-main-open.png",
+        "url": "https://github.com/cerniera-studio/Nastro/releases/download/build-158/showcase-main-open.png",
         "label": "Main screen",
         "bare": false
       }
@@ -166,17 +166,17 @@
     ]
   },
   "riserva": {
-    "build": 103,
+    "build": 109,
     "shots": [
       {
         "name": "shot-shape-cover-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-103/shot-shape-cover-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-109/shot-shape-cover-portrait.png",
         "label": "Cover screen",
         "bare": false
       },
       {
         "name": "shot-shape-main-portrait.png",
-        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-103/shot-shape-main-portrait.png",
+        "url": "https://github.com/cerniera-studio/Riserva/releases/download/build-109/shot-shape-main-portrait.png",
         "label": "Main screen",
         "bare": false
       }
