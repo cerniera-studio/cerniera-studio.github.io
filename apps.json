@@ -393,11 +393,11 @@
     "line": "A transition drawn over the screen each time the phone opens and closes.",
     "page": "https://cerniera-studio.github.io/apps/fold-motion.html",
     "build": {
-      "tag": "build-191",
-      "number": 191,
-      "published": "2026-12-31T01:54:32Z",
-      "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-191",
-      "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-191/FoldMotion.apk",
+      "tag": "build-198",
+      "number": 198,
+      "published": "2026-12-31T23:21:45Z",
+      "page": "https://github.com/cerniera-studio/fold-motion/releases/tag/build-198",
+      "apk": "https://github.com/cerniera-studio/fold-motion/releases/download/build-198/FoldMotion.apk",
       "shots": []
     },
     "play": null
