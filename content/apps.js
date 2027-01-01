@@ -346,6 +346,7 @@ module.exports = [
     intro: 'One UI switches its own taskbar off when another launcher is the default. Fold Taskbar replaces it on the main screen, home screen included, and vanishes the instant the phone starts to fold.',
     features: [
       ['Pinned and recent apps', 'Pinned on the left, recent on the right, an all-apps grid in between. Hold an app for split screen, a pop-up, or to pin it.'],
+      ['Undo', 'Unpin an app, or take a recent app or a pair off the bar, and for a few seconds a small plaque beside it offers Undo. It goes back exactly where it was.'],
       ['Search the grid', 'Touch the field in the all-apps grid and type: first letters, initials or a near miss all find the app, and Enter opens the marked one.'],
       ['True split screen', 'Drag any app out of the bar and One UI’s own drop zones, picker and divider take over. Save two apps as a pair.'],
       ['Trim', 'The bar rests as a fine line of trim; the first touch wakes it, icons rising from your finger.'],
