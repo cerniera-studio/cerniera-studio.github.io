@@ -42,7 +42,8 @@ module.exports = [
     features: [
       ['Seven styles, seven finishes', 'Crinale, Deserto, Marea, Orbita, Orma, Scia and Sentiero, each moved by a different force, in Bronzo, Carbonio, Grafite, Notte, Tabacco, Verderame or Visconti.'],
       ['The sky at your place', 'The disc is the sun by day and the moon by night, with tonight’s true phase. On every style it dims and softens under the real cloud, the planets fade with it, and all lift when the sky clears. Deserto, Orma and Scia feel the real wind outside.'],
-      ['Deserto, Orma and Sentiero', 'Smooth sand under one real sky: a great dune, today’s footprints walking away to the horizon, and raked gravel marked by your touch. The sun, moon and planets stand over them in their true directions, and the sand shows its grain only while it moves.'],
+      ['Deserto, Orma and Sentiero', 'Sand drawn grain by grain under one real sky: a great dune, today’s footprints walking away to the horizon, and raked gravel marked by your touch. The sun, moon and planets stand over them in their true directions, and the light falls from their side.'],
+      ['Sand you can feel', 'Draw a finger through it and the sand gives way: it heaps ahead, banks on both sides and throws its own shadow, and the ripples bend round you, then return. The phone answers with the faintest tick for the grain and a firmer one at each ripple.'],
       ['Scia', 'The sun or moon over open water, and the wake of light it lays towards you, each glint a wave that has tilted to catch it. The real wind breaks the wake wide; unfolding parts a swell from the hinge.'],
       ['Crinale', 'Your last seven days as seven ridges, rising in the hours you had the phone unfolded. Today’s stands nearest and grows as the day goes.'],
       ['Concentrato', 'A fast fold, read from the hinge sensor, leaves the bands emptier for a moment.'],
@@ -55,8 +56,9 @@ module.exports = [
       ['Physical activity', 'Optional. Only for Orma, which presses today’s steps into the sand.'],
       ['Internet', 'Only for the weather outside: the cloud over the sun and moon, and the wind for Deserto, Orma and Scia.'],
       ['Live wallpaper', 'So Solco can be set as your wallpaper.'],
+      ['Vibration', 'Only to let you feel the sand under your finger. Turn it off in Solco’s settings.'],
     ],
-    policyDate: '25 December 2026',
+    policyDate: '2 January 2027',
     sent: [
       { to: OPEN_METEO, what: 'Your latitude and longitude, rounded to two decimal places (about a kilometre), at most every 20 minutes and only while Solco is on screen.' },
     ],
