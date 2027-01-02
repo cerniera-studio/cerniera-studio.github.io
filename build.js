@@ -239,7 +239,7 @@ function appPage(a, i) {
         <section aria-labelledby="features">
           <h2 class="eyebrow" id="features">On the fold</h2>
           <ol class="tenets">
-${a.features.map(([t, d], k) => `            <li><span class="numeral" aria-hidden="true">${['I', 'II', 'III', 'IV', 'V', 'VI'][k]}</span><div class="stack-4"><span class="tenet-name">${esc(t)}</span><span class="tenet-line">${esc(d)}</span></div></li>`).join('\n')}
+${a.features.map(([t, d], k) => `            <li><span class="numeral" aria-hidden="true">${['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'][k]}</span><div class="stack-4"><span class="tenet-name">${esc(t)}</span><span class="tenet-line">${esc(d)}</span></div></li>`).join('\n')}
           </ol>
         </section>
         ${quote(i + 1)}

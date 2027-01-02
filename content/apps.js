@@ -40,8 +40,9 @@ module.exports = [
     line: 'A live wallpaper of grain and light, moved only by the fold, your finger and the sun.',
     intro: 'Nothing on it moves unless something moves it. In Orbita, opening the phone stirs the grain one way along rings centred on the hinge and closing it the other, while the sun or moon rides a ring round the crease, low at dawn and highest at noon.',
     features: [
-      ['Seven styles, seven finishes', 'Crinale, Deserto, Marea, Orbita, Orma, Scia and Sentiero, each a different force on the grain, in Bronzo, Carbonio, Grafite, Notte, Tabacco, Verderame or Visconti.'],
+      ['Seven styles, seven finishes', 'Crinale, Deserto, Marea, Orbita, Orma, Scia and Sentiero, each moved by a different force, in Bronzo, Carbonio, Grafite, Notte, Tabacco, Verderame or Visconti.'],
       ['The sky at your place', 'The disc is the sun by day and the moon by night, with tonight’s true phase. On every style it dims and softens under the real cloud, the planets fade with it, and all lift when the sky clears. Deserto, Orma and Scia feel the real wind outside.'],
+      ['Deserto, Orma and Sentiero', 'Smooth sand under one real sky: a great dune, today’s footprints walking away to the horizon, and raked gravel marked by your touch. The sun, moon and planets stand over them in their true directions, and the sand shows its grain only while it moves.'],
       ['Scia', 'The sun or moon over open water, and the wake of light it lays towards you, each glint a wave that has tilted to catch it. The real wind breaks the wake wide; unfolding parts a swell from the hinge.'],
       ['Crinale', 'Your last seven days as seven ridges, rising in the hours you had the phone unfolded. Today’s stands nearest and grows as the day goes.'],
       ['Concentrato', 'A fast fold, read from the hinge sensor, leaves the bands emptier for a moment.'],
