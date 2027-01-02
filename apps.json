@@ -3816,7 +3816,48 @@
       "published": "2027-01-02T03:25:54Z",
       "page": "https://github.com/cerniera-studio/sveglia/releases/tag/build-119",
       "apk": "https://github.com/cerniera-studio/sveglia/releases/download/build-119/Sveglia.apk",
-      "shots": []
+      "shots": [
+        {
+          "name": "shot-deroga-later-turned.png",
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-119/shot-deroga-later-turned.png"
+        },
+        {
+          "name": "shot-deroga-later.png",
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-119/shot-deroga-later.png"
+        },
+        {
+          "name": "shot-deroga-sheet.png",
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-119/shot-deroga-sheet.png"
+        },
+        {
+          "name": "shot-home-lower.png",
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-119/shot-home-lower.png"
+        },
+        {
+          "name": "shot-home-morning.png",
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-119/shot-home-morning.png"
+        },
+        {
+          "name": "shot-home-with-alarm.png",
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-119/shot-home-with-alarm.png"
+        },
+        {
+          "name": "shot-home.png",
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-119/shot-home.png"
+        },
+        {
+          "name": "shot-new-alarm-scrolled.png",
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-119/shot-new-alarm-scrolled.png"
+        },
+        {
+          "name": "shot-new-alarm-turned.png",
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-119/shot-new-alarm-turned.png"
+        },
+        {
+          "name": "shot-new-alarm.png",
+          "url": "https://github.com/cerniera-studio/sveglia/releases/download/build-119/shot-new-alarm.png"
+        }
+      ]
     },
     "play": null
   }
